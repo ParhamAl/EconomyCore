@@ -1,39 +1,34 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="EconomyCore Banner" width="100%" />
+<img src="assets/economycore-banner.jpg" alt="EconomyCore — Recommended for DonutSMP-Style Servers" width="100%" />
 
-# ⚡ EconomyCore
+<h3>⚡ Universal, Open-Source, DRM-Free All-in-One EconomySMP Core</h3>
 
-**Universal, Open-Source, DRM-Free All-in-One EconomySMP Core Plugin**  
-Crafted for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · Folia · Canvas** — Minecraft **1.16.5 – 1.21.11+ / 26.x** (Java 17+)
-
-<p>
-  <a href="https://github.com/ParhamAl/EconomyCore/actions/workflows/ci.yml">
-    <img src="https://github.com/ParhamAl/EconomyCore/actions/workflows/ci.yml/badge.svg" alt="CI Build & Test" />
-  </a>
-  <a href="https://github.com/ParhamAl/EconomyCore/releases/latest">
-    <img src="https://img.shields.io/github/v/release/ParhamAl/EconomyCore?style=for-the-badge&color=00b894&label=Release" alt="Latest Release" />
-  </a>
-  <a href="https://github.com/ParhamAl/EconomyCore/releases">
-    <img src="https://img.shields.io/github/downloads/ParhamAl/EconomyCore/total?style=for-the-badge&color=0984e3&label=Downloads" alt="Total Downloads" />
-  </a>
-  <img src="https://img.shields.io/badge/Style-DonutSMP%20Ready-9b59b6?style=for-the-badge" alt="DonutSMP Style" />
-  <img src="https://img.shields.io/badge/Tests-30%2F30%20Passing-2ecc71?style=for-the-badge" alt="Tests 30/30 Passing" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Minecraft-1.16.5%20--%201.21.11%2B%20%2F%2026.x-5865F2?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft Versions" />
-  <img src="https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 17+" />
-  <img src="https://img.shields.io/badge/Storage-MariaDB%20%E2%80%A2%20MySQL%20%E2%80%A2%20SQLite%20%E2%80%A2%20MongoDB-003545?style=for-the-badge" alt="Storage Backends" />
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License" />
-  </a>
-</p>
-
-🇬🇧 **English** · [🇮🇷 فارسی (Persian)](README_FA.md) · [⬇️ Download v1.0.0](https://github.com/ParhamAl/EconomyCore/releases/latest) · [🐛 Report Bug](https://github.com/ParhamAl/EconomyCore/issues/new?template=bug_report.md) · [✨ Request Feature](https://github.com/ParhamAl/EconomyCore/issues/new?template=feature_request.md)
+Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · Folia · Canvas**
 
 <br />
 
-[GUI Showcase](#-in-game-gui-showcase) • [Overview](#-why-economycore) • [Comparison](#-comparison) • [Features](#-core-feature-modules) • [Shop Layout](#-video-accurate-shop-layout) • [Commands](#-commands--permissions-all-62-commands) • [Placeholders](#-placeholderapi-placeholders) • [Database](#-database--cross-server-sync) • [Build & Install](#-build-audit--installation)
+[![Release](https://img.shields.io/github/v/release/ParhamAl/EconomyCore?style=for-the-badge&color=00b894&label=Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ParhamAl/EconomyCore/total?style=for-the-badge&color=0984e3&label=Downloads)](https://github.com/ParhamAl/EconomyCore/releases)
+![DonutSMP Ready](https://img.shields.io/badge/Style-DonutSMP%20Ready-8e44ad?style=for-the-badge)
+![Tests Passing](https://img.shields.io/badge/Tests-30%2F30%20Passing-2ecc71?style=for-the-badge)
+
+![Minecraft](https://img.shields.io/badge/Minecraft-1.16.5%20--%201.21.11%2B%20%2F%2026.x-5865F2?style=for-the-badge&logo=minecraft&logoColor=white)
+![Java 17+](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Storage](https://img.shields.io/badge/DB-MariaDB%20%E2%80%A2%20MySQL%20%E2%80%A2%20SQLite%20%E2%80%A2%20MongoDB-0f4c75?style=for-the-badge)
+[![MIT License](https://img.shields.io/badge/License-MIT-2980b9?style=for-the-badge)](LICENSE)
+
+<br />
+
+[![English](https://img.shields.io/badge/Lang-English-1f6feb?style=flat-square)](README.md)
+[![Persian](https://img.shields.io/badge/%D8%B2%D8%A8%D8%A7%D9%86-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-238636?style=flat-square)](README_FA.md)
+[![Download v1.0.0](https://img.shields.io/badge/Download-v1.0.0%20JAR-8957e5?style=flat-square&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
+[![Report Bug](https://img.shields.io/badge/Report-Bug-da3633?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=bug_report.md)
+[![Request Feature](https://img.shields.io/badge/Request-Feature-d29922?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=feature_request.md)
+
+<br />
+
+[GUIs](#-in-game-gui-showcase) · [Overview](#-why-economycore) · [Comparison](#-comparison) · [Features](#-core-feature-modules) · [Shop](#-video-accurate-shop-layout) · [Commands](#-commands--permissions-all-62-commands) · [Placeholders](#-placeholderapi-placeholders) · [Database](#-database--cross-server-sync) · [Install](#-build-audit--installation)
 
 </div>
 
