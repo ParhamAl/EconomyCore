@@ -1,6 +1,7 @@
 package com.economycore.compat;
 
 import org.bukkit.Bukkit;
+import org.bukkit.ChatColor;
 import org.bukkit.Material;
 import org.bukkit.NamespacedKey;
 import org.bukkit.OfflinePlayer;
@@ -21,6 +22,8 @@ import org.bukkit.inventory.meta.SkullMeta;
 import org.bukkit.potion.PotionData;
 import org.bukkit.potion.PotionType;
 import org.bukkit.scoreboard.Objective;
+import org.bukkit.scoreboard.Scoreboard;
+import org.bukkit.scoreboard.Team;
 
 import java.lang.reflect.Method;
 import java.util.ArrayList;
@@ -28,6 +31,8 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Locale;
 import java.util.UUID;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 /**
  * Cross-version compatibility helpers for MC 1.16.5 - 1.21.11+ / 26.x.
@@ -43,6 +48,18 @@ public final class CompatUtil {
     private static volatile Method cachedNumberFormatMethod;
     private static volatile Object cachedBlankNumberFormat;
     private static volatile boolean numberFormatChecked;
+    private static volatile boolean adventureChecked;
+    private static volatile Object cachedLegacySerializer;
+    private static volatile Method cachedDeserializeMethod;
+    private static volatile Class<?> cachedAdventureComponentClass;
+    private static volatile Object cachedDummyCriteria;
+    private static volatile Method cachedRegisterObjectiveAdv;
+    private static volatile Method cachedObjectiveDisplayNameAdv;
+    private static volatile Method cachedTeamPrefixAdv;
+    private static volatile Method cachedTeamSuffixAdv;
+    private static volatile Method cachedSendTabAdv;
+    private static final Pattern SECTION_HEX_PATTERN = Pattern.compile("§x(?:§[0-9a-fA-F]){6}");
+    private static final Pattern SECTION_STYLE_PATTERN = Pattern.compile("§[k-oK-O]");
 
     private CompatUtil() {
     }
@@ -143,6 +160,213 @@ public final class CompatUtil {
             }
         } catch (Throwable ignored) {
         }
+    }
+
+    private static void ensureAdventureScoreboardReflection() {
+        if (adventureChecked) return;
+        adventureChecked = true;
+        try {
+            Class<?> compClass = Class.forName("net.kyori.adventure.text.Component");
+            Class<?> serClass = Class.forName("net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer");
+            Object serializer = serClass.getMethod("legacySection").invoke(null);
+            Method deserialize = serClass.getMethod("deserialize", String.class);
+            cachedAdventureComponentClass = compClass;
+            cachedLegacySerializer = serializer;
+            cachedDeserializeMethod = deserialize;
+            try {
+                Class<?> criteriaClass = Class.forName("org.bukkit.scoreboard.Criteria");
+                cachedDummyCriteria = criteriaClass.getField("DUMMY").get(null);
+                cachedRegisterObjectiveAdv = Scoreboard.class.getMethod("registerNewObjective", String.class, criteriaClass, compClass);
+            } catch (Throwable ignored) {
+            }
+            try {
+                cachedObjectiveDisplayNameAdv = Objective.class.getMethod("displayName", compClass);
+            } catch (Throwable ignored) {
+            }
+            try {
+                cachedTeamPrefixAdv = Team.class.getMethod("prefix", compClass);
+                cachedTeamSuffixAdv = Team.class.getMethod("suffix", compClass);
+            } catch (Throwable ignored) {
+            }
+            try {
+                cachedSendTabAdv = Player.class.getMethod("sendPlayerListHeaderAndFooter", compClass, compClass);
+            } catch (Throwable ignored) {
+            }
+        } catch (Throwable ignored) {
+        }
+    }
+
+    public static Object toAdventureComponent(String legacySection) {
+        if (legacySection == null) legacySection = "";
+        ensureAdventureScoreboardReflection();
+        if (cachedLegacySerializer == null || cachedDeserializeMethod == null) {
+            return null;
+        }
+        try {
+            return cachedDeserializeMethod.invoke(cachedLegacySerializer, legacySection);
+        } catch (Throwable ignored) {
+            return null;
+        }
+    }
+
+    @SuppressWarnings("deprecation")
+    public static Objective createSidebarObjective(Scoreboard sb, String name, String legacyTitle) {
+        ensureAdventureScoreboardReflection();
+        if (cachedRegisterObjectiveAdv != null && cachedDummyCriteria != null) {
+            Object comp = toAdventureComponent(legacyTitle);
+            if (comp != null) {
+                try {
+                    return (Objective) cachedRegisterObjectiveAdv.invoke(sb, name, cachedDummyCriteria, comp);
+                } catch (Throwable ignored) {
+                }
+            }
+        }
+        return sb.registerNewObjective(name, "dummy", safeLegacyTitle(legacyTitle, 128));
+    }
+
+    @SuppressWarnings("deprecation")
+    public static void setObjectiveTitle(Objective obj, String legacyTitle) {
+        if (obj == null) return;
+        ensureAdventureScoreboardReflection();
+        if (cachedObjectiveDisplayNameAdv != null) {
+            Object comp = toAdventureComponent(legacyTitle);
+            if (comp != null) {
+                try {
+                    cachedObjectiveDisplayNameAdv.invoke(obj, comp);
+                    return;
+                } catch (Throwable ignored) {
+                }
+            }
+        }
+        obj.setDisplayName(safeLegacyTitle(legacyTitle, 128));
+    }
+
+    @SuppressWarnings("deprecation")
+    public static void setTeamLine(Team team, String legacyLine) {
+        if (team == null) return;
+        String safeLine = legacyLine != null ? legacyLine : "";
+        ensureAdventureScoreboardReflection();
+        if (cachedTeamPrefixAdv != null && cachedTeamSuffixAdv != null) {
+            Object prefixComp = toAdventureComponent(safeLine);
+            Object emptyComp = toAdventureComponent("");
+            if (prefixComp != null && emptyComp != null) {
+                try {
+                    cachedTeamPrefixAdv.invoke(team, prefixComp);
+                    cachedTeamSuffixAdv.invoke(team, emptyComp);
+                    return;
+                } catch (Throwable ignored) {
+                }
+            }
+        }
+        String[] parts = splitLegacyPrefixSuffix(safeLine, 64);
+        if (!parts[0].equals(team.getPrefix())) {
+            team.setPrefix(parts[0]);
+        }
+        if (!parts[1].equals(team.getSuffix())) {
+            team.setSuffix(parts[1]);
+        }
+    }
+
+    @SuppressWarnings("deprecation")
+    public static void sendTabHeaderFooter(Player player, String legacyHeader, String legacyFooter) {
+        if (player == null) return;
+        ensureAdventureScoreboardReflection();
+        if (cachedSendTabAdv != null) {
+            Object hComp = toAdventureComponent(legacyHeader);
+            Object fComp = toAdventureComponent(legacyFooter);
+            if (hComp != null && fComp != null) {
+                try {
+                    cachedSendTabAdv.invoke(player, hComp, fComp);
+                    return;
+                } catch (Throwable ignored) {
+                }
+            }
+        }
+        try {
+            player.setPlayerListHeaderFooter(legacyHeader, legacyFooter);
+        } catch (Throwable ignored) {
+        }
+    }
+
+    /**
+     * Ensures a legacy scoreboard objective title never exceeds Bukkit's max length (128 chars on 1.13+)
+     * and never slices inside a §x hex or § formatting sequence.
+     */
+    public static String safeLegacyTitle(String legacy, int maxLen) {
+        if (legacy == null || legacy.isEmpty() || maxLen <= 0) {
+            return "";
+        }
+        if (legacy.length() <= maxLen) {
+            return legacy;
+        }
+        // Collapse repeated per-character hex gradients into the first hex color + style + plain text
+        Matcher hexMatcher = SECTION_HEX_PATTERN.matcher(legacy);
+        String firstHex = hexMatcher.find() ? hexMatcher.group() : "";
+        Matcher styleMatcher = SECTION_STYLE_PATTERN.matcher(legacy);
+        String firstStyle = styleMatcher.find() ? styleMatcher.group() : "";
+        String stripped = ChatColor.stripColor(legacy);
+        if (stripped == null) stripped = "";
+        String collapsed = firstHex + firstStyle + stripped;
+        if (collapsed.length() <= maxLen) {
+            return collapsed;
+        }
+        return clampLegacy(collapsed, maxLen);
+    }
+
+    /**
+     * Splits a legacy line cleanly into [prefix, suffix], each <= maxPartLen,
+     * never splitting inside a § / §x sequence and carrying over active colors.
+     */
+    public static String[] splitLegacyPrefixSuffix(String legacy, int maxPartLen) {
+        if (legacy == null || legacy.isEmpty() || maxPartLen <= 0) {
+            return new String[]{"", ""};
+        }
+        if (legacy.length() <= maxPartLen) {
+            return new String[]{legacy, ""};
+        }
+        String prefix = clampLegacy(legacy, maxPartLen);
+        String remainder = legacy.substring(prefix.length());
+        String lastColors = ChatColor.getLastColors(prefix);
+        int availSuffix = Math.max(0, maxPartLen - lastColors.length());
+        String suffix = lastColors + clampLegacy(remainder, availSuffix);
+        if (suffix.length() > maxPartLen) {
+            suffix = clampLegacy(remainder, maxPartLen);
+        }
+        return new String[]{prefix, suffix};
+    }
+
+    private static String clampLegacy(String input, int maxLen) {
+        if (input == null || input.isEmpty() || maxLen <= 0) return "";
+        if (input.length() <= maxLen) return input;
+        int end = maxLen;
+        // Avoid trailing dangling '§'
+        if (input.charAt(end - 1) == '§') {
+            end--;
+        }
+        // Avoid cutting in the middle of a 14-char §x§R§R§G§G§B§B sequence
+        for (int back = 1; back <= 13 && end - back >= 0; back++) {
+            int idx = end - back;
+            if (input.charAt(idx) == '§' && idx + 1 < input.length()
+                    && (input.charAt(idx + 1) == 'x' || input.charAt(idx + 1) == 'X')) {
+                if (idx + 14 > end) {
+                    end = idx;
+                }
+                break;
+            }
+        }
+        // Also avoid cutting a 2-char §<code> sequence right at the end
+        if (end >= 2 && input.charAt(end - 2) == '§' && !isHexPart(input, end - 2)) {
+            end -= 2;
+        }
+        while (end > 0 && input.charAt(end - 1) == '§') {
+            end--;
+        }
+        return input.substring(0, Math.max(0, end));
+    }
+
+    private static boolean isHexPart(String s, int sectionIdx) {
+        return sectionIdx >= 0 && sectionIdx + 1 < s.length()
+                && (s.charAt(sectionIdx + 1) == 'x' || s.charAt(sectionIdx + 1) == 'X');
     }
 
     public static Material matchMaterial(String name, Material fallback) {

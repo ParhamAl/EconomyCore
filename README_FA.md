@@ -11,7 +11,7 @@
 [![Release](https://img.shields.io/github/v/release/ParhamAl/EconomyCore?style=for-the-badge&color=00b894&label=Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/ParhamAl/EconomyCore/total?style=for-the-badge&color=0984e3&label=Downloads)](https://github.com/ParhamAl/EconomyCore/releases)
 ![DonutSMP Ready](https://img.shields.io/badge/Style-DonutSMP%20Ready-8e44ad?style=for-the-badge)
-![Tests Passing](https://img.shields.io/badge/Tests-30%2F30%20Passing-2ecc71?style=for-the-badge)
+![Tests Passing](https://img.shields.io/badge/Tests-33%2F33%20Passing-2ecc71?style=for-the-badge)
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.16.5%20--%201.21.11%2B%20%2F%2026.x-5865F2?style=for-the-badge&logo=minecraft&logoColor=white)
 ![Java 17+](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -22,9 +22,62 @@
 
 [![English](https://img.shields.io/badge/Lang-English-1f6feb?style=flat-square)](README.md)
 [![Persian](https://img.shields.io/badge/%D8%B2%D8%A8%D8%A7%D9%86-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-238636?style=flat-square)](README_FA.md)
-[![Download v1.0.0](https://img.shields.io/badge/Download-v1.0.0%20JAR-8957e5?style=flat-square&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
+[![Download v1.1.0](https://img.shields.io/badge/Download-v1.1.0%20JAR-8957e5?style=flat-square&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
+[![Changelog](https://img.shields.io/badge/Changelog-v1.1.0-0ea5e9?style=flat-square)](CHANGELOG.md)
 [![Report Bug](https://img.shields.io/badge/Report-Bug-da3633?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=bug_report.md)
 [![Request Feature](https://img.shields.io/badge/Request-Feature-d29922?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=feature_request.md)
+
+</div>
+
+---
+
+<div dir="rtl">
+
+## 📸 پیش‌نمایش واقعی منوهای داخل بازی
+
+> تمام تصاویر زیر **اسکرین‌شات‌های کاملاً واقعی** از اجرای **EconomyCore v1.1.0** روی سرور Paper 1.20.4 هستند.
+
+</div>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/gui_shop.png" alt="EconomyCore /shop Main Menu" width="100%" /><br />
+      <sub><b>منوی اصلی <code>/shop</code></b> — چیدمان ۲۷ اسلاته تمیز سبک DonutSMP (End, Nether, Gear, Food, Shard Shop)</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/gui_shard_shop.png" alt="EconomyCore Shard Shop (Page 1/2)" width="100%" /><br />
+      <sub><b>Shard Shop (صفحه ۱/۲)</b> — خرید اسپانرها (تا Iron Golem) و ابزارهای Amethyst با شارد</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/gui_confirm.png" alt="EconomyCore Confirmation Menu" width="100%" /><br />
+      <sub><b>منوی تأیید خرید</b> — بدون بسته شدن بعد از خرید، مناسب خرید سریع توتم</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/gui_auction.png" alt="EconomyCore /ah Auction House" width="100%" /><br />
+      <sub><b>حراجی <code>/ah</code></b> — دارای Claim Box، مرتب‌سازی، دسته‌بندی و جستجوی داخلی</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/gui_orders.png" alt="EconomyCore /orders Buy Orders" width="100%" /><br />
+      <sub><b>سفارش‌های خرید <code>/orders</code></b> — سیستم Escrow، بخش My Orders و Claim Box</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/gui_team.png" alt="EconomyCore /team Menu" width="100%" /><br />
+      <sub><b>منوی تیم <code>/team</code></b> — اعضا، جستجو، فیلتر، دسترسی‌ها، بنر هوم و خاموش/روشن PvP</sub>
+    </td>
+  </tr>
+</table>
+
+<p>
+  <img src="assets/gui_clearlag.png" alt="EconomyCore ClearLag Countdown" width="100%" /><br />
+  <sub><b>اعلان‌های ClearLag</b> — شمارش معکوس قابل تنظیم پاکسازی آیتم‌ها و موجودات</sub>
+</p>
 
 </div>
 
@@ -43,13 +96,13 @@
 - **ضد-دوپ و اقتصاد اتمی** — مقاوم در برابر باگ‌های دوپ در `/sell`، تبر فروش Amethyst، Billford، حراجی `/ah`، سفارش خرید `/orders` و انتقال‌های اتمی پول.
 - **پشتیبانی از ۸ زبان زنده دنیا** — منوی `/language` اختصاصی برای هر بازیکن: **انگلیسی (`en`)، فارسی (`fa`)، روسی (`ru`)، چینی (`zh`)، اسپانیایی (`es`)، آلمانی (`de`)، ترکی (`tr`) و عربی (`ar`)**.
 - **اقتصاد متعادل و ضدآربیتراژ** — تمامی آیتم‌های پولی `/shop` به صورت ریاضی بالاتر از سقف ضریب فروش (`4.8x = 3.0x × 1.6x`) قیمت‌گذاری شده‌اند.
-- **تست‌شده و آماده پروداکشن** — **۳۰/۳۰ تست خودکار JUnit 5 موفق** + **تست استرس زنده ۱۰۰ بازیکن فیک روی Paper 1.20.4** با **TPS ثابت 20.0** و **صفر خطا**.
+- **تست‌شده و آماده پروداکشن** — **۳۳/۳۳ تست خودکار JUnit 5 موفق** + **تست استرس زنده ۱۰۰ بازیکن فیک روی Paper 1.20.4** با **TPS ثابت 20.0** و **صفر خطا**.
 
 ---
 
 ## 📊 مقایسه با نسخه‌های تجاری بسته
 
-| قابلیت | نسخه‌های تجاری استاندارد | EconomyCore v1.0.0 |
+| قابلیت | نسخه‌های تجاری استاندارد | EconomyCore v1.1.0 |
 | :--- | :--- | :--- |
 | **لایسنس و قفل (DRM)** | نیازمند لودر و کلید | **۱۰۰٪ متن‌باز (MIT) و بدون DRM** |
 | **پشتیبانی از Folia** | ناقص / محدود | **اسکجولر کامل و بومی Global / Region / Entity / Async** |
@@ -249,7 +302,7 @@
 - **افزونه‌های پیشنهادی:** `Vault`، `LuckPerms`، `PlaceholderAPI`، `PacketEvents`
 
 ### نصب روی سرور
-1. فایل `EconomyCore-1.0.0.jar` را از **[آخرین نسخه (Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)** دانلود کنید.
+1. فایل `EconomyCore-1.1.0.jar` را از **[آخرین نسخه (Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)** دانلود کنید.
 2. فایل را داخل پوشه `plugins/` سرور قرار دهید.
 3. سرور را یک بار اجرا کنید تا تمام **۲۱ فایل کانفیگ و زبان** ساخته شوند.
 4. فایل‌های `database.yml`، `config.yml`، `shop.yml`، `worth.yml` و `scoreboard.yml` را تنظیم کنید.
@@ -271,7 +324,7 @@ mvn clean test package
 
 <div dir="rtl">
 
-خروجی نهایی در مسیر `target/EconomyCore-1.0.0.jar` ساخته می‌شود. (**۳۰/۳۰ تست JUnit 5 موفق** + **تست زنده ۱۰۰ بازیکن فیک با TPS ثابت 20.0 و صفر خطا**)
+خروجی نهایی در مسیر `target/EconomyCore-1.1.0.jar` ساخته می‌شود. (**۳۳/۳۳ تست JUnit 5 موفق** + **تست زنده ۱۰۰ بازیکن فیک با TPS ثابت 20.0 و صفر خطا**)
 
 </div>
 
@@ -280,7 +333,7 @@ mvn clean test package
 <div align="center">
 
 <p>
-  <a href="CONTRIBUTING.md">راهنمای مشارکت (CONTRIBUTING)</a> · <a href="SECURITY.md">گزارش امنیتی (SECURITY)</a> · <a href="LICENSE">لایسنس MIT</a>
+  <a href="CHANGELOG.md">تاریخچه تغییرات (CHANGELOG)</a> · <a href="CONTRIBUTING.md">راهنمای مشارکت (CONTRIBUTING)</a> · <a href="SECURITY.md">گزارش امنیتی (SECURITY)</a> · <a href="LICENSE">لایسنس MIT</a>
 </p>
 
 <br />

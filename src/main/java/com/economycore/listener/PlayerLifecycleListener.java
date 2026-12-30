@@ -80,8 +80,14 @@ public final class PlayerLifecycleListener implements Listener {
             scheduler.runEntity(player, () -> {
                 scoreboardTabManager.updateScoreboard(player);
                 for (Player online : Bukkit.getOnlinePlayers()) {
-                    scoreboardTabManager.updateTablist(online);
+                    scheduler.runEntity(online, () -> scoreboardTabManager.updateTablist(online));
                 }
+                scheduler.runEntityLater(player, () -> {
+                    if (player.isOnline()) {
+                        scoreboardTabManager.updateScoreboard(player);
+                        scoreboardTabManager.updateTablist(player);
+                    }
+                }, 20L);
                 if (shardAfkManager != null) {
                     shardAfkManager.recordActivity(player.getUniqueId());
                 }

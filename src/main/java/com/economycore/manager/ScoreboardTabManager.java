@@ -14,16 +14,21 @@ import org.bukkit.scoreboard.Objective;
 import org.bukkit.scoreboard.Scoreboard;
 import org.bukkit.scoreboard.Team;
 
+import java.lang.reflect.Method;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.atomic.AtomicBoolean;
 
 /**
  * Animated EconomySMP Core Scoreboard & Tablist manager.
- * Folia-safe: updates each player on their EntityScheduler and safely handles
- * Folia scoreboard limitations with try/catch guards.
+ * Universal across CraftBukkit, Bukkit, Spigot, Paper, Purpur, Pufferfish, Folia, and Canvas:
+ * - On Paper/Purpur/Spigot: uses Adventure Component scoreboard (unlimited hex gradient length)
+ *   with safe 128-char title & 64/64 prefix-suffix legacy fallback.
+ * - On Folia (or if Bukkit scoreboard rejects mutation): seamlessly delegates to PacketEvents
+ *   packet scoreboard & tablist backend when PacketEvents is installed.
  */
 public final class ScoreboardTabManager {
 
@@ -37,6 +42,14 @@ public final class ScoreboardTabManager {
     private final Map<UUID, List<String>> lastLines = new ConcurrentHashMap<>();
     private volatile int titleFrame = 0;
     private volatile int tabTickCounter = 0;
+
+    private volatile Object packetBackend;
+    private volatile boolean packetBackendChecked;
+    private volatile Method peUpdateScoreboard;
+    private volatile Method peRemoveScoreboard;
+    private volatile Method peRemoveUuid;
+    private volatile Method peUpdateTab;
+    private final AtomicBoolean loggedScoreboardError = new AtomicBoolean(false);
 
     public ScoreboardTabManager(ConfigManager configManager, ProfileManager profileManager,
                                 ShardAfkManager shardAfkManager, TaskScheduler scheduler) {
@@ -54,6 +67,25 @@ public final class ScoreboardTabManager {
         this.luckPermsHook = luckPermsHook;
     }
 
+    private Object getPacketBackend() {
+        if (packetBackendChecked) return packetBackend;
+        packetBackendChecked = true;
+        try {
+            if (Bukkit.getPluginManager().getPlugin("packetevents") != null) {
+                Class<?> cls = Class.forName("com.economycore.hook.PacketEventsScoreboardBackend");
+                Object instance = cls.getDeclaredConstructor().newInstance();
+                peUpdateScoreboard = cls.getMethod("updateScoreboard", Player.class, String.class, List.class);
+                peRemoveScoreboard = cls.getMethod("removeScoreboard", Player.class);
+                peRemoveUuid = cls.getMethod("remove", UUID.class);
+                peUpdateTab = cls.getMethod("updateTabHeaderFooter", Player.class, String.class, String.class);
+                packetBackend = instance;
+            }
+        } catch (Throwable t) {
+            Bukkit.getLogger().warning("[EconomyCore] Could not initialize PacketEvents scoreboard backend: " + t.getMessage());
+        }
+        return packetBackend;
+    }
+
     public void startTasks() {
         long titleTicks = Math.max(2L, configManager.scoreboard().getLong("SCOREBOARD.TITLE-UPDATE-TICKS", 20L));
         scheduler.runGlobalTimer(() -> {
@@ -61,7 +93,7 @@ public final class ScoreboardTabManager {
             if (!titles.isEmpty()) {
                 titleFrame = (titleFrame + 1) % titles.size();
             }
-            boolean refreshTab = (++tabTickCounter % 5 == 0);
+            boolean refreshTab = (tabTickCounter++ % 5 == 0);
             for (Player p : Bukkit.getOnlinePlayers()) {
                 scheduler.runEntity(p, () -> {
                     updateScoreboard(p);
@@ -76,9 +108,17 @@ public final class ScoreboardTabManager {
     public void remove(UUID uuid) {
         boards.remove(uuid);
         lastLines.remove(uuid);
+        Object backend = packetBackend;
+        if (backend != null && peRemoveUuid != null) {
+            try {
+                peRemoveUuid.invoke(backend, uuid);
+            } catch (Throwable ignored) {
+            }
+        }
     }
 
     public void updateScoreboard(Player player) {
+        if (player == null || !player.isOnline()) return;
         if (!configManager.scoreboard().getBoolean("SCOREBOARD.ENABLED", true)) return;
         PlayerProfile profile = profileManager.getProfile(player);
         if (!profile.getSetting("SCOREBOARD_VISIBILITY")) {
@@ -89,36 +129,67 @@ public final class ScoreboardTabManager {
                 }
                 boards.remove(player.getUniqueId());
             }
+            lastLines.remove(player.getUniqueId());
+            Object backend = packetBackend;
+            if (backend != null && peRemoveScoreboard != null) {
+                try {
+                    peRemoveScoreboard.invoke(backend, player);
+                } catch (Throwable ignored) {
+                }
+            }
             return;
         }
+
+        String title = getCurrentTitle();
+        List<String> rawLines = buildLines(player, profile);
+        int maxLines = Math.min(rawLines.size(), 15);
+        List<String> colorizedLines = new ArrayList<>(maxLines);
+        for (int i = 0; i < maxLines; i++) {
+            colorizedLines.add(ColorUtil.colorize(rawLines.get(i)));
+        }
+
+        // On Folia, prefer native PacketEvents packet scoreboard directly
+        if (TaskScheduler.isFolia()) {
+            Object backend = getPacketBackend();
+            if (backend != null && peUpdateScoreboard != null) {
+                try {
+                    peUpdateScoreboard.invoke(backend, player, title, colorizedLines);
+                    return;
+                } catch (Throwable t) {
+                    if (loggedScoreboardError.compareAndSet(false, true)) {
+                        Bukkit.getLogger().warning("[EconomyCore] Folia packet scoreboard error: " + t.getMessage());
+                    }
+                }
+            }
+            return;
+        }
+
         try {
             Scoreboard sb = boards.computeIfAbsent(player.getUniqueId(), u -> {
                 Scoreboard created = Bukkit.getScoreboardManager().getNewScoreboard();
-                Objective obj = created.registerNewObjective("economycore", "dummy", getCurrentTitle());
+                Objective obj = CompatUtil.createSidebarObjective(created, "economycore", title);
                 obj.setDisplaySlot(DisplaySlot.SIDEBAR);
                 return created;
             });
             Objective obj = sb.getObjective("economycore");
             if (obj == null) {
-                obj = sb.registerNewObjective("economycore", "dummy", getCurrentTitle());
+                obj = CompatUtil.createSidebarObjective(sb, "economycore", title);
                 obj.setDisplaySlot(DisplaySlot.SIDEBAR);
             } else {
-                obj.setDisplayName(getCurrentTitle());
+                CompatUtil.setObjectiveTitle(obj, title);
             }
             // Hide red sidebar numbers on Paper/Purpur/Folia 1.20.3+ (reflection-safe for Spigot & 26.x)
             CompatUtil.hideScoreboardNumbers(obj);
 
-            List<String> lines = buildLines(player, profile);
-            int maxLines = Math.min(lines.size(), 15);
             List<String> prev = lastLines.get(player.getUniqueId());
-            if (prev == null || !prev.equals(lines.subList(0, maxLines))) {
+            if (prev == null || !prev.equals(colorizedLines)) {
                 int oldSize = prev != null ? prev.size() : 0;
                 for (int i = maxLines; i < oldSize; i++) {
                     sb.resetScores("§" + Integer.toHexString(i) + "§r");
                 }
                 int score = maxLines;
                 for (int i = 0; i < maxLines; i++) {
-                    String line = ColorUtil.colorize(lines.get(i));
+                    String line = colorizedLines.get(i);
                     String entry = "§" + Integer.toHexString(i) + "§r";
                     String teamName = "ec_l_" + i;
                     Team team = sb.getTeam(teamName);
@@ -126,34 +197,54 @@ public final class ScoreboardTabManager {
                         team = sb.registerNewTeam(teamName);
                         team.addEntry(entry);
                     }
-                    if (!line.equals(team.getPrefix())) {
-                        team.setPrefix(line);
-                    }
+                    CompatUtil.setTeamLine(team, line);
                     obj.getScore(entry).setScore(score--);
                 }
-                lastLines.put(player.getUniqueId(), new ArrayList<>(lines.subList(0, maxLines)));
+                lastLines.put(player.getUniqueId(), colorizedLines);
             }
             if (player.getScoreboard() != sb) {
                 player.setScoreboard(sb);
             }
-        } catch (Throwable ignored) {
-            // Folia servers may reject Bukkit scoreboard mutations gracefully
+        } catch (Throwable t) {
+            // Fallback to PacketEvents packet scoreboard if Bukkit scoreboard throws (e.g. Folia fork)
+            Object backend = getPacketBackend();
+            if (backend != null && peUpdateScoreboard != null) {
+                try {
+                    peUpdateScoreboard.invoke(backend, player, title, colorizedLines);
+                    return;
+                } catch (Throwable ignored) {
+                }
+            }
+            if (loggedScoreboardError.compareAndSet(false, true)) {
+                Bukkit.getLogger().warning("[EconomyCore] Failed to update scoreboard for " + player.getName()
+                        + ": " + t.getClass().getSimpleName() + ": " + t.getMessage());
+            }
         }
     }
 
     public void updateTablist(Player player) {
+        if (player == null || !player.isOnline()) return;
         if (!configManager.config().getBoolean("TABLIST.ENABLED", true)) return;
         String header = configManager.config().getString("TABLIST.HEADER", "");
         String footer = configManager.config().getString("TABLIST.FOOTER", "");
         String online = String.valueOf(Bukkit.getOnlinePlayers().size());
         String parsedHeader = ColorUtil.colorize(header.replace("%online%", online).replace("{online}", online));
         String parsedFooter = ColorUtil.colorize(footer.replace("%online%", online).replace("{online}", online));
-        try {
-            player.setPlayerListHeaderFooter(parsedHeader, parsedFooter);
-        } catch (Throwable ignored) {
+
+        if (TaskScheduler.isFolia()) {
+            Object backend = getPacketBackend();
+            if (backend != null && peUpdateTab != null) {
+                try {
+                    peUpdateTab.invoke(backend, player, parsedHeader, parsedFooter);
+                    return;
+                } catch (Throwable ignored) {
+                }
+            }
         }
-        // LuckPerms weight-based tablist sorting + optional team tag
-        if (!configManager.config().getBoolean("TABLIST.LUCKPERMS-PRIORITY", true)) return;
+        CompatUtil.sendTabHeaderFooter(player, parsedHeader, parsedFooter);
+
+        // LuckPerms weight-based tablist sorting + optional team tag (non-Folia Bukkit scoreboards)
+        if (TaskScheduler.isFolia() || !configManager.config().getBoolean("TABLIST.LUCKPERMS-PRIORITY", true)) return;
         boolean showTeam = configManager.config().getBoolean("TABLIST.SHOW-TEAM-NAME", false);
         try {
             Scoreboard sb = player.getScoreboard();

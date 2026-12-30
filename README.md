@@ -11,7 +11,7 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 [![Release](https://img.shields.io/github/v/release/ParhamAl/EconomyCore?style=for-the-badge&color=00b894&label=Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/ParhamAl/EconomyCore/total?style=for-the-badge&color=0984e3&label=Downloads)](https://github.com/ParhamAl/EconomyCore/releases)
 ![DonutSMP Ready](https://img.shields.io/badge/Style-DonutSMP%20Ready-8e44ad?style=for-the-badge)
-![Tests Passing](https://img.shields.io/badge/Tests-30%2F30%20Passing-2ecc71?style=for-the-badge)
+![Tests Passing](https://img.shields.io/badge/Tests-33%2F33%20Passing-2ecc71?style=for-the-badge)
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.16.5%20--%201.21.11%2B%20%2F%2026.x-5865F2?style=for-the-badge&logo=minecraft&logoColor=white)
 ![Java 17+](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -22,13 +22,62 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 
 [![English](https://img.shields.io/badge/Lang-English-1f6feb?style=flat-square)](README.md)
 [![Persian](https://img.shields.io/badge/%D8%B2%D8%A8%D8%A7%D9%86-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-238636?style=flat-square)](README_FA.md)
-[![Download v1.0.0](https://img.shields.io/badge/Download-v1.0.0%20JAR-8957e5?style=flat-square&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
+[![Download v1.1.0](https://img.shields.io/badge/Download-v1.1.0%20JAR-8957e5?style=flat-square&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
+[![Changelog](https://img.shields.io/badge/Changelog-v1.1.0-0ea5e9?style=flat-square)](CHANGELOG.md)
 [![Report Bug](https://img.shields.io/badge/Report-Bug-da3633?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=bug_report.md)
 [![Request Feature](https://img.shields.io/badge/Request-Feature-d29922?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=feature_request.md)
 
 <br />
 
-[Overview](#-why-economycore) · [Comparison](#-comparison) · [Features](#-core-feature-modules) · [Shop](#-video-accurate-shop-layout) · [Commands](#-commands--permissions-all-62-commands) · [Placeholders](#-placeholderapi-placeholders) · [Database](#-database--cross-server-sync) · [Install](#-build-audit--installation)
+[GUIs](#-in-game-gui-showcase) · [Overview](#-why-economycore) · [Comparison](#-comparison) · [Features](#-core-feature-modules) · [Shop](#-video-accurate-shop-layout) · [Commands](#-commands--permissions-all-62-commands) · [Placeholders](#-placeholderapi-placeholders) · [Database](#-database--cross-server-sync) · [Install](#-build-audit--installation)
+
+</div>
+
+---
+
+## 📸 In-Game GUI Showcase
+
+<div align="center">
+
+> All screenshots below are **100% real in-game captures** from **EconomyCore v1.1.0** running on Paper 1.20.4.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/gui_shop.png" alt="EconomyCore /shop Main Menu" width="100%" /><br />
+      <sub><b><code>/shop</code> Main Menu</b> — Clean 27-slot DonutSMP layout (End, Nether, Gear, Food, Shard Shop)</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/gui_shard_shop.png" alt="EconomyCore Shard Shop (Page 1/2)" width="100%" /><br />
+      <sub><b>Shard Shop (Page 1/2)</b> — Spawners (up to Iron Golem) &amp; timed Amethyst Tools via Shards</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/gui_confirm.png" alt="EconomyCore Confirmation Menu" width="100%" /><br />
+      <sub><b>Confirmation Menu</b> — Stay-open confirmation dialog for rapid Totem &amp; item buying</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/gui_auction.png" alt="EconomyCore /ah Auction House" width="100%" /><br />
+      <sub><b><code>/ah</code> Auction House</b> — Built-in marketplace with Claim Box, Sort, Category &amp; Search</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/gui_orders.png" alt="EconomyCore /orders Buy Orders" width="100%" /><br />
+      <sub><b><code>/orders</code> Buy Orders</b> — Escrow-protected orders, My Orders progress &amp; Claim Box</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/gui_team.png" alt="EconomyCore /team Menu" width="100%" /><br />
+      <sub><b><code>/team</code> Team Menu</b> — Roster, Search, Filter, Permissions, Home Banner &amp; PvP Toggle</sub>
+    </td>
+  </tr>
+</table>
+
+<p>
+  <img src="assets/gui_clearlag.png" alt="EconomyCore ClearLag Countdown" width="100%" /><br />
+  <sub><b>ClearLag Broadcasts</b> — Configurable entity cleanup countdown notifications in chat</sub>
+</p>
 
 </div>
 
@@ -45,13 +94,13 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 - **Anti-Dupe & Atomic Economy** — Hardened against dupes across `/sell`, Amethyst Sell Axe, Billford, Auction House, Buy Orders, and canonical-lock currency transfers.
 - **8 Built-in Languages** — Per-player `/language` GUI picker for **English (`en`), Persian (`fa`), Russian (`ru`), Chinese (`zh`), Spanish (`es`), German (`de`), Turkish (`tr`), and Arabic (`ar`)**.
 - **Mathematically Balanced Economy** — Every money shop item is verified above the maximum theoretical sell multiplier (`4.8x = 3.0x Sell Level × 1.6x Dynamic Swing`) to prevent buy/sell arbitrage.
-- **Stress-Tested & Verified** — **30/30 JUnit 5 automated tests passing** + live **100-fake-player Paper 1.20.4 stress test** at stable **20.0 TPS** with **zero errors**.
+- **Stress-Tested & Verified** — **33/33 JUnit 5 automated tests passing** + live **100-fake-player Paper 1.20.4 stress test** at stable **20.0 TPS** with **zero errors**.
 
 ---
 
 ## 📊 Comparison
 
-| Feature | Closed Commercial Alternatives | EconomyCore v1.0.0 |
+| Feature | Closed Commercial Alternatives | EconomyCore v1.1.0 |
 | :--- | :--- | :--- |
 | **Licensing / DRM** | External loader + license key | **100% Open-Source (MIT), Zero DRM** |
 | **Folia Support** | Partial / limited | **Native Global / Region / Entity / Async Scheduler** |
@@ -259,7 +308,7 @@ Configure your storage backend in `database.yml`:
 
 ---
 
-## 🏗️ Architecture (68 Java Classes)
+## 🏗️ Architecture (69 Java Classes)
 
 <details>
 <summary><strong>Click to expand project source structure</strong></summary>
@@ -304,7 +353,7 @@ src/main/java/com/economycore/
 - **Recommended Soft Dependencies:** `Vault`, `LuckPerms`, `PlaceholderAPI`, `PacketEvents`
 
 ### Quick Install
-1. Download `EconomyCore-1.0.0.jar` from the **[Latest Release](https://github.com/ParhamAl/EconomyCore/releases/latest)**.
+1. Download `EconomyCore-1.1.0.jar` from the **[Latest Release](https://github.com/ParhamAl/EconomyCore/releases/latest)**.
 2. Drop it into your server's `plugins/` folder.
 3. Start the server once to auto-generate all **21 configuration & language files**.
 4. Configure `database.yml`, `config.yml`, `shop.yml`, `worth.yml`, and `scoreboard.yml`.
@@ -316,12 +365,12 @@ git clone https://github.com/ParhamAl/EconomyCore.git
 cd EconomyCore
 mvn clean test package
 ```
-Output JAR: `target/EconomyCore-1.0.0.jar`
+Output JAR: `target/EconomyCore-1.1.0.jar`
 
 ### Release Audit Summary
-- **68 Java source files** compiled cleanly with Java 17
+- **69 Java source files** compiled cleanly with Java 17
 - **Zero direct** `InventoryView.getTopInventory()` / `org.bukkit.Sound` / `net.md_5.bungee` bytecode references
-- **30/30 JUnit 5 tests passing** (`0 Failures, 0 Errors, 0 Skipped`)
+- **33/33 JUnit 5 tests passing** (`0 Failures, 0 Errors, 0 Skipped`)
 - **Live 100-fake-player Paper 1.20.4 stress test:** stable **20.0 TPS**, **0 errors**
 
 ---
@@ -329,7 +378,7 @@ Output JAR: `target/EconomyCore-1.0.0.jar`
 <div align="center">
 
 <p>
-  <a href="CONTRIBUTING.md">Contributing Guide</a> · <a href="SECURITY.md">Security Policy</a> · <a href="LICENSE">MIT License</a>
+  <a href="CHANGELOG.md">Changelog</a> · <a href="CONTRIBUTING.md">Contributing Guide</a> · <a href="SECURITY.md">Security Policy</a> · <a href="LICENSE">MIT License</a>
 </p>
 
 <br />
