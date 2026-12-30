@@ -16,14 +16,14 @@
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.16.5%20--%201.21.11%2B%20%2F%2026.x-5865F2?style=for-the-badge&logo=minecraft&logoColor=white)
 ![Java 17+](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Storage](https://img.shields.io/badge/DB-MariaDB%20%E2%80%A2%20MySQL%20%E2%80%A2%20SQLite%20%E2%80%A2%20MongoDB-0f4c75?style=for-the-badge)
-[![MIT License](https://img.shields.io/badge/License-MIT-2980b9?style=for-the-badge)](LICENSE)
+[![AGPL-3.0 License](https://img.shields.io/badge/License-AGPL--3.0-2980b9?style=for-the-badge)](LICENSE)
 
 <br />
 
 [![English](https://img.shields.io/badge/Lang-English-1f6feb?style=flat-square)](README.md)
 [![Persian](https://img.shields.io/badge/%D8%B2%D8%A8%D8%A7%D9%86-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-238636?style=flat-square)](README_FA.md)
-[![Download v1.1.0](https://img.shields.io/badge/Download-v1.1.0%20JAR-8957e5?style=flat-square&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
-[![Changelog](https://img.shields.io/badge/Changelog-v1.1.0-0ea5e9?style=flat-square)](CHANGELOG.md)
+[![Download v1.1.1](https://img.shields.io/badge/Download-v1.1.1%20JAR-8957e5?style=flat-square&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
+[![Changelog](https://img.shields.io/badge/Changelog-v1.1.1-0ea5e9?style=flat-square)](CHANGELOG.md)
 [![Report Bug](https://img.shields.io/badge/Report-Bug-da3633?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=bug_report.md)
 [![Request Feature](https://img.shields.io/badge/Request-Feature-d29922?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=feature_request.md)
 
@@ -35,7 +35,7 @@
 
 ## 📸 پیش‌نمایش واقعی منوهای داخل بازی
 
-> تمام تصاویر زیر **اسکرین‌شات‌های کاملاً واقعی** از اجرای **EconomyCore v1.1.0** روی سرور Paper 1.20.4 هستند.
+> تمام تصاویر زیر **اسکرین‌شات‌های کاملاً واقعی** از اجرای **EconomyCore v1.1.1** روی سرور Paper 1.20.4 هستند.
 
 </div>
 
@@ -102,9 +102,9 @@
 
 ## 📊 مقایسه با نسخه‌های تجاری بسته
 
-| قابلیت | نسخه‌های تجاری استاندارد | EconomyCore v1.1.0 |
+| قابلیت | نسخه‌های تجاری استاندارد | EconomyCore v1.1.1 |
 | :--- | :--- | :--- |
-| **لایسنس و قفل (DRM)** | نیازمند لودر و کلید | **۱۰۰٪ متن‌باز (MIT) و بدون DRM** |
+| **لایسنس و قفل (DRM)** | نیازمند لودر و کلید | **۱۰۰٪ متن‌باز (AGPL-3.0) و بدون DRM** |
 | **پشتیبانی از Folia** | ناقص / محدود | **اسکجولر کامل و بومی Global / Region / Entity / Async** |
 | **چندزبانه‌بودن** | تک‌زبانه | **۸ زبان داخلی + منوی `/language`** |
 | **حراجی (`/ah`)** | نیازمند پلاگین جدا | **داخلی و کامل** (دسته‌بندی، جستجو، مالیات، Claim Box) |
@@ -302,7 +302,7 @@
 - **افزونه‌های پیشنهادی:** `Vault`، `LuckPerms`، `PlaceholderAPI`، `PacketEvents`
 
 ### نصب روی سرور
-1. فایل `EconomyCore-1.1.0.jar` را از **[آخرین نسخه (Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)** دانلود کنید.
+1. فایل `EconomyCore-1.1.1.jar` را از **[آخرین نسخه (Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)** دانلود کنید.
 2. فایل را داخل پوشه `plugins/` سرور قرار دهید.
 3. سرور را یک بار اجرا کنید تا تمام **۲۱ فایل کانفیگ و زبان** ساخته شوند.
 4. فایل‌های `database.yml`، `config.yml`، `shop.yml`، `worth.yml` و `scoreboard.yml` را تنظیم کنید.
@@ -324,7 +324,7 @@ mvn clean test package
 
 <div dir="rtl">
 
-خروجی نهایی در مسیر `target/EconomyCore-1.1.0.jar` ساخته می‌شود. (**۳۳/۳۳ تست JUnit 5 موفق** + **تست زنده ۱۰۰ بازیکن فیک با TPS ثابت 20.0 و صفر خطا**)
+خروجی نهایی در مسیر `target/EconomyCore-1.1.1.jar` ساخته می‌شود. (**۳۳/۳۳ تست JUnit 5 موفق** + **تست زنده ۱۰۰ بازیکن فیک با TPS ثابت 20.0 و صفر خطا**)
 
 </div>
 
@@ -333,7 +333,7 @@ mvn clean test package
 <div align="center">
 
 <p>
-  <a href="CHANGELOG.md">تاریخچه تغییرات (CHANGELOG)</a> · <a href="CONTRIBUTING.md">راهنمای مشارکت (CONTRIBUTING)</a> · <a href="SECURITY.md">گزارش امنیتی (SECURITY)</a> · <a href="LICENSE">لایسنس MIT</a>
+  <a href="CHANGELOG.md">تاریخچه تغییرات (CHANGELOG)</a> · <a href="CONTRIBUTING.md">راهنمای مشارکت (CONTRIBUTING)</a> · <a href="SECURITY.md">گزارش امنیتی (SECURITY)</a> · <a href="LICENSE">لایسنس AGPL-3.0</a>
 </p>
 
 <br />

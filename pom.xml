@@ -6,11 +6,18 @@
 
     <groupId>com.economycore</groupId>
     <artifactId>EconomyCore</artifactId>
-    <version>1.1.0</version>
+    <version>1.1.1</version>
     <packaging>jar</packaging>
 
     <name>EconomyCore</name>
     <description>Universal, open, DRM-free EconomySMP Core plugin supporting Spigot, Paper, Purpur, Pufferfish, Folia, and Canvas (1.16.5 - 1.21.11+ / 26.x)</description>
+
+    <licenses>
+        <license>
+            <name>GNU Affero General Public License v3.0</name>
+            <url>https://www.gnu.org/licenses/agpl-3.0.txt</url>
+        </license>
+    </licenses>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

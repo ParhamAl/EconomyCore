@@ -6,6 +6,20 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ---
 
+## [1.1.1] - 2026-12-31
+
+### Added
+- Official `<licenses>` metadata (`GNU Affero General Public License v3.0`) in `pom.xml`.
+
+### Changed
+- Switched project license from MIT to **GNU Affero General Public License v3.0 (`AGPL-3.0`)** across `LICENSE`, `README.md`, and `README_FA.md`.
+- Bumped release version from `1.1.0` to **`1.1.1`** (`EconomyCore-1.1.1.jar`).
+
+### Removed
+- Removed previous MIT License text and MIT badge references.
+
+---
+
 ## [1.1.0] - 2026-12-31
 
 ### Added

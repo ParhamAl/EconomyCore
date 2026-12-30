@@ -16,14 +16,14 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.16.5%20--%201.21.11%2B%20%2F%2026.x-5865F2?style=for-the-badge&logo=minecraft&logoColor=white)
 ![Java 17+](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Storage](https://img.shields.io/badge/DB-MariaDB%20%E2%80%A2%20MySQL%20%E2%80%A2%20SQLite%20%E2%80%A2%20MongoDB-0f4c75?style=for-the-badge)
-[![MIT License](https://img.shields.io/badge/License-MIT-2980b9?style=for-the-badge)](LICENSE)
+[![AGPL-3.0 License](https://img.shields.io/badge/License-AGPL--3.0-2980b9?style=for-the-badge)](LICENSE)
 
 <br />
 
 [![English](https://img.shields.io/badge/Lang-English-1f6feb?style=flat-square)](README.md)
 [![Persian](https://img.shields.io/badge/%D8%B2%D8%A8%D8%A7%D9%86-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-238636?style=flat-square)](README_FA.md)
-[![Download v1.1.0](https://img.shields.io/badge/Download-v1.1.0%20JAR-8957e5?style=flat-square&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
-[![Changelog](https://img.shields.io/badge/Changelog-v1.1.0-0ea5e9?style=flat-square)](CHANGELOG.md)
+[![Download v1.1.1](https://img.shields.io/badge/Download-v1.1.1%20JAR-8957e5?style=flat-square&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
+[![Changelog](https://img.shields.io/badge/Changelog-v1.1.1-0ea5e9?style=flat-square)](CHANGELOG.md)
 [![Report Bug](https://img.shields.io/badge/Report-Bug-da3633?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=bug_report.md)
 [![Request Feature](https://img.shields.io/badge/Request-Feature-d29922?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=feature_request.md)
 
@@ -39,7 +39,7 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 
 <div align="center">
 
-> All screenshots below are **100% real in-game captures** from **EconomyCore v1.1.0** running on Paper 1.20.4.
+> All screenshots below are **100% real in-game captures** from **EconomyCore v1.1.1** running on Paper 1.20.4.
 
 <table>
   <tr>
@@ -100,9 +100,9 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 
 ## 📊 Comparison
 
-| Feature | Closed Commercial Alternatives | EconomyCore v1.1.0 |
+| Feature | Closed Commercial Alternatives | EconomyCore v1.1.1 |
 | :--- | :--- | :--- |
-| **Licensing / DRM** | External loader + license key | **100% Open-Source (MIT), Zero DRM** |
+| **Licensing / DRM** | External loader + license key | **100% Open-Source (AGPL-3.0), Zero DRM** |
 | **Folia Support** | Partial / limited | **Native Global / Region / Entity / Async Scheduler** |
 | **Multi-Language** | Single language | **8 built-in locales + per-player `/language` GUI** |
 | **Auction House (`/ah`)** | Requires extra plugin | **Built-in** (categories, sort, search, tax, claim box) |
@@ -353,7 +353,7 @@ src/main/java/com/economycore/
 - **Recommended Soft Dependencies:** `Vault`, `LuckPerms`, `PlaceholderAPI`, `PacketEvents`
 
 ### Quick Install
-1. Download `EconomyCore-1.1.0.jar` from the **[Latest Release](https://github.com/ParhamAl/EconomyCore/releases/latest)**.
+1. Download `EconomyCore-1.1.1.jar` from the **[Latest Release](https://github.com/ParhamAl/EconomyCore/releases/latest)**.
 2. Drop it into your server's `plugins/` folder.
 3. Start the server once to auto-generate all **21 configuration & language files**.
 4. Configure `database.yml`, `config.yml`, `shop.yml`, `worth.yml`, and `scoreboard.yml`.
@@ -365,7 +365,7 @@ git clone https://github.com/ParhamAl/EconomyCore.git
 cd EconomyCore
 mvn clean test package
 ```
-Output JAR: `target/EconomyCore-1.1.0.jar`
+Output JAR: `target/EconomyCore-1.1.1.jar`
 
 ### Release Audit Summary
 - **69 Java source files** compiled cleanly with Java 17
@@ -378,7 +378,7 @@ Output JAR: `target/EconomyCore-1.1.0.jar`
 <div align="center">
 
 <p>
-  <a href="CHANGELOG.md">Changelog</a> · <a href="CONTRIBUTING.md">Contributing Guide</a> · <a href="SECURITY.md">Security Policy</a> · <a href="LICENSE">MIT License</a>
+  <a href="CHANGELOG.md">Changelog</a> · <a href="CONTRIBUTING.md">Contributing Guide</a> · <a href="SECURITY.md">Security Policy</a> · <a href="LICENSE">AGPL-3.0 License</a>
 </p>
 
 <br />
