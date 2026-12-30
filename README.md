@@ -8,15 +8,16 @@
 Crafted for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · Folia · Canvas** — Minecraft **1.16.5 – 1.21.11+ / 26.x** (Java 17+)
 
 <p>
-  <a href="https://github.com/craftlolo18-ctrl/EconomyCore/actions/workflows/ci.yml">
-    <img src="https://github.com/craftlolo18-ctrl/EconomyCore/actions/workflows/ci.yml/badge.svg" alt="CI Build & Test" />
+  <a href="https://github.com/ParhamAl/EconomyCore/actions/workflows/ci.yml">
+    <img src="https://github.com/ParhamAl/EconomyCore/actions/workflows/ci.yml/badge.svg" alt="CI Build & Test" />
   </a>
-  <a href="https://github.com/craftlolo18-ctrl/EconomyCore/releases/latest">
-    <img src="https://img.shields.io/github/v/release/craftlolo18-ctrl/EconomyCore?style=for-the-badge&color=00b894&label=Release" alt="Latest Release" />
+  <a href="https://github.com/ParhamAl/EconomyCore/releases/latest">
+    <img src="https://img.shields.io/github/v/release/ParhamAl/EconomyCore?style=for-the-badge&color=00b894&label=Release" alt="Latest Release" />
   </a>
-  <a href="https://github.com/craftlolo18-ctrl/EconomyCore/releases">
-    <img src="https://img.shields.io/github/downloads/craftlolo18-ctrl/EconomyCore/total?style=for-the-badge&color=0984e3&label=Downloads" alt="Total Downloads" />
+  <a href="https://github.com/ParhamAl/EconomyCore/releases">
+    <img src="https://img.shields.io/github/downloads/ParhamAl/EconomyCore/total?style=for-the-badge&color=0984e3&label=Downloads" alt="Total Downloads" />
   </a>
+  <img src="https://img.shields.io/badge/Style-DonutSMP%20Ready-9b59b6?style=for-the-badge" alt="DonutSMP Style" />
   <img src="https://img.shields.io/badge/Tests-30%2F30%20Passing-2ecc71?style=for-the-badge" alt="Tests 30/30 Passing" />
 </p>
 <p>
@@ -28,11 +29,42 @@ Crafted for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish �
   </a>
 </p>
 
-🇬🇧 **English** · [🇮🇷 فارسی (Persian)](README_FA.md) · [⬇️ Download v1.0.0](https://github.com/craftlolo18-ctrl/EconomyCore/releases/latest) · [🐛 Report Bug](https://github.com/craftlolo18-ctrl/EconomyCore/issues/new?template=bug_report.md) · [✨ Request Feature](https://github.com/craftlolo18-ctrl/EconomyCore/issues/new?template=feature_request.md)
+🇬🇧 **English** · [🇮🇷 فارسی (Persian)](README_FA.md) · [⬇️ Download v1.0.0](https://github.com/ParhamAl/EconomyCore/releases/latest) · [🐛 Report Bug](https://github.com/ParhamAl/EconomyCore/issues/new?template=bug_report.md) · [✨ Request Feature](https://github.com/ParhamAl/EconomyCore/issues/new?template=feature_request.md)
 
 <br />
 
-[Overview](#-why-economycore) • [Comparison](#-comparison) • [Features](#-core-feature-modules) • [Shop Layout](#-video-accurate-shop-layout) • [Commands](#-commands--permissions-all-62-commands) • [Placeholders](#-placeholderapi-placeholders) • [Database](#-database--cross-server-sync) • [Build & Install](#-build-audit--installation) • [Contributors](#-contributors)
+[GUI Showcase](#-in-game-gui-showcase) • [Overview](#-why-economycore) • [Comparison](#-comparison) • [Features](#-core-feature-modules) • [Shop Layout](#-video-accurate-shop-layout) • [Commands](#-commands--permissions-all-62-commands) • [Placeholders](#-placeholderapi-placeholders) • [Database](#-database--cross-server-sync) • [Build & Install](#-build-audit--installation)
+
+</div>
+
+---
+
+## 📸 In-Game GUI Showcase
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/gui_shop.jpg" alt="EconomyCore /shop Main Menu" width="100%" /><br />
+      <sub><b><code>/shop</code> Main Menu</b> — Clean 27-slot DonutSMP-style layout</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/gui_shard_shop.jpg" alt="EconomyCore Shard Shop & Amethyst Tools" width="100%" /><br />
+      <sub><b>Shard Shop</b> — Timed 24h Amethyst Tools &amp; Spawners</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/gui_confirm.jpg" alt="EconomyCore Stay-Open Confirm Purchase" width="100%" /><br />
+      <sub><b>Confirm Purchase</b> — Stays open for rapid Totem buying</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/gui_market.jpg" alt="EconomyCore Built-in Auction House" width="100%" /><br />
+      <sub><b><code>/ah</code> Auction House</b> — Built-in search, sort &amp; claim box</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
 
@@ -308,7 +340,7 @@ src/main/java/com/economycore/
 - **Recommended Soft Dependencies:** `Vault`, `LuckPerms`, `PlaceholderAPI`, `PacketEvents`
 
 ### Quick Install
-1. Download `EconomyCore-1.0.0.jar` from the **[Latest Release](https://github.com/craftlolo18-ctrl/EconomyCore/releases/latest)**.
+1. Download `EconomyCore-1.0.0.jar` from the **[Latest Release](https://github.com/ParhamAl/EconomyCore/releases/latest)**.
 2. Drop it into your server's `plugins/` folder.
 3. Start the server once to auto-generate all **21 configuration & language files**.
 4. Configure `database.yml`, `config.yml`, `shop.yml`, `worth.yml`, and `scoreboard.yml`.
@@ -316,7 +348,7 @@ src/main/java/com/economycore/
 
 ### Build From Source
 ```bash
-git clone https://github.com/craftlolo18-ctrl/EconomyCore.git
+git clone https://github.com/ParhamAl/EconomyCore.git
 cd EconomyCore
 mvn clean test package
 ```
@@ -330,35 +362,14 @@ Output JAR: `target/EconomyCore-1.0.0.jar`
 
 ---
 
-## 👥 Contributors
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/craftlolo18-ctrl">
-        <img src="https://avatars.githubusercontent.com/u/302313835?v=4" width="90px;" alt="Parham Al"/><br />
-        <sub><b>Parham Al</b></sub>
-      </a><br />
-      <sub>Creator & Lead Developer</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/apps/gemini-code-assist">
-        <img src="https://avatars.githubusercontent.com/in/956858?v=4" width="90px;" alt="Google Gemini"/><br />
-        <sub><b>Google Gemini</b></sub>
-      </a><br />
-      <sub>AI Co-Author & Engineering Partner</sub>
-    </td>
-  </tr>
-</table>
-
-Want to help improve EconomyCore? Check out our **[Contributing Guide](CONTRIBUTING.md)** and **[Security Policy](SECURITY.md)**, or open an issue!
-
----
-
 <div align="center">
 
-Made with ❤️ by **Parham Al** & **Google Gemini** · Licensed under the **[MIT License](LICENSE)**
+<p>
+  <a href="CONTRIBUTING.md">Contributing Guide</a> · <a href="SECURITY.md">Security Policy</a> · <a href="LICENSE">MIT License</a>
+</p>
 
-⭐ **If EconomyCore helps your server, consider giving it a star!**
+<br />
+
+⭐ **If EconomyCore helps your server, give it a Star to help others discover it!**
 
 </div>

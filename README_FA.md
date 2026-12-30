@@ -8,15 +8,16 @@
 سازگار با **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · Folia · Canvas** — نسخه‌های **1.16.5 تا 1.21.11+ / 26.x** (جاوا 17+)
 
 <p>
-  <a href="https://github.com/craftlolo18-ctrl/EconomyCore/actions/workflows/ci.yml">
-    <img src="https://github.com/craftlolo18-ctrl/EconomyCore/actions/workflows/ci.yml/badge.svg" alt="CI Build & Test" />
+  <a href="https://github.com/ParhamAl/EconomyCore/actions/workflows/ci.yml">
+    <img src="https://github.com/ParhamAl/EconomyCore/actions/workflows/ci.yml/badge.svg" alt="CI Build & Test" />
   </a>
-  <a href="https://github.com/craftlolo18-ctrl/EconomyCore/releases/latest">
-    <img src="https://img.shields.io/github/v/release/craftlolo18-ctrl/EconomyCore?style=for-the-badge&color=00b894&label=Release" alt="Latest Release" />
+  <a href="https://github.com/ParhamAl/EconomyCore/releases/latest">
+    <img src="https://img.shields.io/github/v/release/ParhamAl/EconomyCore?style=for-the-badge&color=00b894&label=Release" alt="Latest Release" />
   </a>
-  <a href="https://github.com/craftlolo18-ctrl/EconomyCore/releases">
-    <img src="https://img.shields.io/github/downloads/craftlolo18-ctrl/EconomyCore/total?style=for-the-badge&color=0984e3&label=Downloads" alt="Total Downloads" />
+  <a href="https://github.com/ParhamAl/EconomyCore/releases">
+    <img src="https://img.shields.io/github/downloads/ParhamAl/EconomyCore/total?style=for-the-badge&color=0984e3&label=Downloads" alt="Total Downloads" />
   </a>
+  <img src="https://img.shields.io/badge/Style-DonutSMP%20Ready-9b59b6?style=for-the-badge" alt="DonutSMP Style" />
   <img src="https://img.shields.io/badge/Tests-30%2F30%20Passing-2ecc71?style=for-the-badge" alt="Tests 30/30 Passing" />
 </p>
 <p>
@@ -28,7 +29,42 @@
   </a>
 </p>
 
-[🇬🇧 English](README.md) · 🇮🇷 **فارسی** · [⬇️ دانلود v1.0.0](https://github.com/craftlolo18-ctrl/EconomyCore/releases/latest) · [🐛 گزارش باگ](https://github.com/craftlolo18-ctrl/EconomyCore/issues/new?template=bug_report.md) · [✨ پیشنهاد قابلیت](https://github.com/craftlolo18-ctrl/EconomyCore/issues/new?template=feature_request.md)
+[🇬🇧 English](README.md) · 🇮🇷 **فارسی** · [⬇️ دانلود v1.0.0](https://github.com/ParhamAl/EconomyCore/releases/latest) · [🐛 گزارش باگ](https://github.com/ParhamAl/EconomyCore/issues/new?template=bug_report.md) · [✨ پیشنهاد قابلیت](https://github.com/ParhamAl/EconomyCore/issues/new?template=feature_request.md)
+
+</div>
+
+---
+
+<div dir="rtl">
+
+## 📸 پیش‌نمایش منوها و GUIهای پلاگین
+
+</div>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/gui_shop.jpg" alt="EconomyCore /shop Main Menu" width="100%" /><br />
+      <sub><b><code>/shop</code> منوی اصلی</b> — چیدمان تمیز ۲۷ اسلاته سبک DonutSMP</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/gui_shard_shop.jpg" alt="EconomyCore Shard Shop & Amethyst Tools" width="100%" /><br />
+      <sub><b>Shard Shop</b> — ابزارهای ۲۴ ساعته Amethyst و اسپانرها</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/gui_confirm.jpg" alt="EconomyCore Stay-Open Confirm Purchase" width="100%" /><br />
+      <sub><b>Confirm Purchase</b> — خرید پشت‌سرهم توتم بدون بسته شدن منو</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/gui_market.jpg" alt="EconomyCore Built-in Auction House" width="100%" /><br />
+      <sub><b><code>/ah</code> حراجی</b> — جستجو، مرتب‌سازی و Claim Box داخلی</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
 
@@ -253,7 +289,7 @@
 - **افزونه‌های پیشنهادی:** `Vault`، `LuckPerms`، `PlaceholderAPI`، `PacketEvents`
 
 ### نصب روی سرور
-1. فایل `EconomyCore-1.0.0.jar` را از **[آخرین نسخه (Release)](https://github.com/craftlolo18-ctrl/EconomyCore/releases/latest)** دانلود کنید.
+1. فایل `EconomyCore-1.0.0.jar` را از **[آخرین نسخه (Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)** دانلود کنید.
 2. فایل را داخل پوشه `plugins/` سرور قرار دهید.
 3. سرور را یک بار اجرا کنید تا تمام **۲۱ فایل کانفیگ و زبان** ساخته شوند.
 4. فایل‌های `database.yml`، `config.yml`، `shop.yml`، `worth.yml` و `scoreboard.yml` را تنظیم کنید.
@@ -266,7 +302,7 @@
 <div dir="ltr">
 
 ```bash
-git clone https://github.com/craftlolo18-ctrl/EconomyCore.git
+git clone https://github.com/ParhamAl/EconomyCore.git
 cd EconomyCore
 mvn clean test package
 ```
@@ -277,41 +313,18 @@ mvn clean test package
 
 خروجی نهایی در مسیر `target/EconomyCore-1.0.0.jar` ساخته می‌شود. (**۳۰/۳۰ تست JUnit 5 موفق** + **تست زنده ۱۰۰ بازیکن فیک با TPS ثابت 20.0 و صفر خطا**)
 
----
-
-## 👥 مشارکت‌کنندگان (Contributors)
-
 </div>
+
+---
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/craftlolo18-ctrl">
-        <img src="https://avatars.githubusercontent.com/u/302313835?v=4" width="90px;" alt="Parham Al"/><br />
-        <sub><b>Parham Al</b></sub>
-      </a><br />
-      <sub>سازنده و توسعه‌دهنده اصلی</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/apps/gemini-code-assist">
-        <img src="https://avatars.githubusercontent.com/in/956858?v=4" width="90px;" alt="Google Gemini"/><br />
-        <sub><b>Google Gemini</b></sub>
-      </a><br />
-      <sub>هم‌توسعه‌دهنده هوش مصنوعی (Co-Author)</sub>
-    </td>
-  </tr>
-</table>
-
 <p>
-  <a href="CONTRIBUTING.md">راهنمای مشارکت (CONTRIBUTING)</a> · <a href="SECURITY.md">گزارش امنیتی (SECURITY)</a>
+  <a href="CONTRIBUTING.md">راهنمای مشارکت (CONTRIBUTING)</a> · <a href="SECURITY.md">گزارش امنیتی (SECURITY)</a> · <a href="LICENSE">لایسنس MIT</a>
 </p>
 
 <br />
 
-ساخته‌شده با ❤️ توسط **Parham Al** و **Google Gemini** · منتشرشده تحت **[لایسنس MIT](LICENSE)**
-
-⭐ **اگر این پروژه به کارتان آمد، لطفاً به آن ستاره (Star) بدهید!**
+⭐ **اگر این پروژه به کارتان آمد، لطفاً با دادن ستاره (Star) از آن حمایت کنید!**
 
 </div>
