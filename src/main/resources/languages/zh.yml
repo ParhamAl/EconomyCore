@@ -1,0 +1,84 @@
+META:
+  NAME: "中文 (Chinese)"
+
+GENERAL:
+  NO-PERMISSION: "&c你没有权限执行此操作。"
+
+LANGUAGE:
+  CHANGED: "&a语言已切换为 &b{language}&a。"
+
+SCOREBOARD:
+  MONEY: "金钱"
+  SHARDS: "碎片"
+  KILLS: "击杀"
+  DEATHS: "死亡"
+  KEYALL: "全服钥匙"
+  PLAYTIME: "在线时长"
+  TEAM: "队伍"
+  BOOSTER: "加成"
+
+GUI:
+  CANCEL: "取消"
+  CONFIRM: "确认"
+  CLICK-CANCEL: "&f点击取消"
+  CLICK-CONFIRM: "&f点击确认"
+  BACK: "返回"
+  NEXT: "下一页"
+  SELL-TITLE: "&8将物品放入此处出售"
+  SELL-MULTI-TITLE: "&8出售倍率"
+  SELL-HISTORY-TITLE: "&8出售记录"
+  WORTH-TITLE: "&8物品价格"
+  SHOP-TITLE: "&8商店"
+  CONFIRM-TITLE: "&8确认菜单"
+  BILLFORD-TITLE: "&8比尔福德"
+  AUCTION-TITLE: "&8拍卖行"
+  AH-MINE-TITLE: "&8我的上架"
+  ORDERS-TITLE: "&8求购订单"
+  CLAIM-TITLE: "&8领取箱"
+  TEAM-TITLE: "&8队伍"
+  HOMES-TITLE: "&8家园"
+  SETTINGS-TITLE: "&8设置"
+  LANGUAGE-TITLE: "&8选择语言"
+  LANGUAGE-BUTTON: "语言"
+  LEADERBOARDS-TITLE: "&8排行榜"
+  BOUNTIES-TITLE: "&8悬赏榜"
+  RTP-TITLE: "&8随机传送"
+  AFK-TITLE: "&8挂机区域"
+  SPAWN-TITLE: "&8出生点区域"
+  INFO-TITLE: "&8服务器信息"
+  RULES-TITLE: "&8规则"
+  MEDIA-TITLE: "&8媒体等级"
+
+TEAM:
+  NO-TEAM: "&c你还没有队伍。请输入 /team create <名称>。"
+  ALREADY-EXISTS: "&c该队伍名称已被占用。"
+  TEAM-CREATED: "&a队伍创建成功。"
+  TEAM-DISBANDED: "&7队伍已解散。"
+  ALREADY-IN-TEAM: "&c你已经在一个队伍中了。"
+  TEAM-HOME-SET: "&7队伍家已设置。"
+  SEARCH-PROMPT: "&7请在聊天框输入玩家名进行搜索（或输入 clear）："
+
+TELEPORT:
+  SUCCESS: "&7传送成功。"
+  COUNTDOWN: "&7将在 &b{seconds}&7 秒后传送。"
+  CANCELED: "&c因移动已取消传送。"
+
+AUCTION:
+  LISTED: "&a物品已以 &e${price}&a 上架至拍卖行。"
+  BOUGHT: "&a已从 &b{seller}&a 处以 &e${price}&a 购买 &e{item}&a。"
+  SOLD: "&a你的 &e{item}&a 已以 &e${price}&a 出售给 &b{buyer}&a！"
+  CANCELLED: "&7拍卖已取消。"
+
+ORDERS:
+  CREATED: "&a已创建求购订单：&b{amount}x {item}&a，单价 &e${price}&a（总计 &e${total}&a）。"
+  DELIVERED: "&a已交付 &b{amount}x {item}&a，获得 &e${payout}&a！"
+  CANCELLED: "&7订单已取消，已退款 &a${refund}&7。"
+
+BALANCE:
+  YOUR-BALANCE: "&7你的余额：&a${amount}"
+  OTHER-BALANCE: "&b{player} &7的余额：&a${amount}"
+  YOUR-SHARDS: "&7你的碎片：&#A303F9{amount}"
+  OTHER-SHARDS: "&7{player} 的碎片：&#A303F9{amount}"
+
+COMMANDS:
+  NO-PLAYERS-FOUND: "&c未找到该玩家。"

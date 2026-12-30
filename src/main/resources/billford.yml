@@ -1,0 +1,30 @@
+ACTIVE-INDEX: 0
+INTERVAL-DAYS: 3
+NEXT-ROTATE-AT: 0
+
+TRADES:
+  "1":
+    REQUIRED:
+      - "DIAMOND:16"
+      - "GOLD_INGOT:32"
+    REWARD:
+      MATERIAL: "NETHERITE_INGOT"
+      AMOUNT: 2
+      GIVE-ITEM: true
+      NAME: "&#6BF18Dʙɪʟʟꜰᴏʀᴅ ʀᴇᴡᴀʀᴅ"
+      LORE:
+        - "&7Traded with Billford!"
+      # EconomyCore enhancement: Billford can ALSO execute reward commands!
+      COMMANDS: []
+  "2":
+    REQUIRED:
+      - "ENDER_PEARL:32"
+      - "OBSIDIAN:64"
+    REWARD:
+      MATERIAL: "TOTEM_OF_UNDYING"
+      AMOUNT: 3
+      GIVE-ITEM: true
+      NAME: "&#6BF18Dᴘᴠᴘ ʙᴜɴᴅʟᴇ"
+      LORE:
+        - "&73x Totem of Undying"
+      COMMANDS: []

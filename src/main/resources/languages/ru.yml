@@ -1,0 +1,85 @@
+META:
+  NAME: "Русский (Russian)"
+
+GENERAL:
+  NO-PERMISSION: "&cУ вас нет прав для этого действия."
+
+LANGUAGE:
+  CHANGED: "&aЯзык изменён на &b{language}&a."
+
+SCOREBOARD:
+  MONEY: "Баланс"
+  SHARDS: "Шарды"
+  KILLS: "Убийства"
+  DEATHS: "Смерти"
+  KEYALL: "Ключи"
+  PLAYTIME: "Время"
+  TEAM: "Команда"
+  BOOSTER: "Бустер"
+
+GUI:
+  CANCEL: "Отмена"
+  CONFIRM: "Подтвердить"
+  CLICK-CANCEL: "&fНажмите для отмены"
+  CLICK-CONFIRM: "&fНажмите для подтверждения"
+  BACK: "Назад"
+  NEXT: "Далее"
+  SELL-TITLE: "&8Положите предметы для продажи"
+  SELL-MULTI-TITLE: "&8Множители продажи"
+  SELL-HISTORY-TITLE: "&8История продаж"
+  WORTH-TITLE: "&8Цены предметов"
+  SHOP-TITLE: "&8Магазин"
+  CONFIRM-TITLE: "&8Подтверждение"
+  BILLFORD-TITLE: "&8Биллфорд"
+  AUCTION-TITLE: "&8Аукцион"
+  AH-MINE-TITLE: "&8Мои лоты"
+  ORDERS-TITLE: "&8Заказы на покупку"
+  CLAIM-TITLE: "&8Хранилище наград"
+  TEAM-TITLE: "&8Команда"
+  HOMES-TITLE: "&8Дома"
+  SETTINGS-TITLE: "&8Настройки"
+  LANGUAGE-TITLE: "&8Выбор языка"
+  LANGUAGE-BUTTON: "Язык"
+  LEADERBOARDS-TITLE: "&8Таблица лидеров"
+  BOUNTIES-TITLE: "&8Награды за голову"
+  RTP-TITLE: "&8Случайный телепорт"
+  AFK-TITLE: "&8AFK зоны"
+  SPAWN-TITLE: "&8Спавн зоны"
+  INFO-TITLE: "&8Информация о сервере"
+  RULES-TITLE: "&8Правила"
+  MEDIA-TITLE: "&8Медиа ранг"
+
+TEAM:
+  NO-TEAM: "&cУ вас нет команды. Используйте /team create <имя>."
+  ALREADY-EXISTS: "&cЭто название команды уже занято."
+  TEAM-CREATED: "&aКоманда создана."
+  TEAM-DISBANDED: "&7Команда распущена."
+  ALREADY-IN-TEAM: "&cВы уже в команде."
+  NOT-LEADER: "&cУ вас нет прав в команде."
+  TEAM-HOME-SET: "&7Дом команды установлен."
+  SEARCH-PROMPT: "&7Введите имя игрока в чат (или 'clear'):"
+
+TELEPORT:
+  SUCCESS: "&7Вы успешно телепортированы."
+  COUNTDOWN: "&7Телепортация через &b{seconds}&7 сек."
+  CANCELED: "&cТелепортация отменена из-за движения."
+
+AUCTION:
+  LISTED: "&aПредмет выставлен на аукцион за &e${price}&a."
+  BOUGHT: "&aКуплено &e{item}&a у &b{seller}&a за &e${price}&a."
+  SOLD: "&aВаш &e{item}&a продан игроку &b{buyer}&a за &e${price}&a!"
+  CANCELLED: "&7Лот отменён."
+
+ORDERS:
+  CREATED: "&aСоздан заказ на &b{amount}x {item}&a по &e${price}&a (всего &e${total}&a)."
+  DELIVERED: "&aДоставлено &b{amount}x {item}&a! Получено &e${payout}&a."
+  CANCELLED: "&7Заказ отменён. Возврат: &a${refund}&7."
+
+BALANCE:
+  YOUR-BALANCE: "&7Ваш баланс: &a${amount}"
+  OTHER-BALANCE: "&7Баланс &b{player}&7: &a${amount}"
+  YOUR-SHARDS: "&7Ваши шарды: &#A303F9{amount}"
+  OTHER-SHARDS: "&7Шарды {player}: &#A303F9{amount}"
+
+COMMANDS:
+  NO-PLAYERS-FOUND: "&cИгрок не найден."

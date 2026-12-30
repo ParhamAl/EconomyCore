@@ -1,0 +1,82 @@
+MENUS:
+  OPEN: "minecraft:block.amethyst_block.chime|0.45|1.35"
+  BUTTON-CLICK: "minecraft:ui.button.click|1.0|1.0"
+  PAGE-TURN: "minecraft:item.book.page_turn|2.0|0.1"
+  TOGGLE-ON: "minecraft:block.amethyst_block.chime|0.7|1.6"
+  TOGGLE-OFF: "minecraft:block.amethyst_cluster.break|0.5|0.85"
+
+SPAWN:
+  SLIME-JUMP: "minecraft:entity.slime.jump|1.0|1.0"
+
+SELL:
+  SUCCESS: "minecraft:entity.experience_orb.pickup|0.8|1.3"
+  AMETHYST-CHIME: "minecraft:block.amethyst_block.chime|0.65|1.5"
+  LEVEL-UP: "minecraft:entity.player.levelup|1.0|2.0"
+
+SHARDS:
+  EARN: "minecraft:block.amethyst_block.chime|0.85|1.4"
+
+AMETHYST:
+  EXPIRED: "minecraft:entity.item.break|1.0|1.0"
+  BREAK: "minecraft:block.amethyst_block.break|1.0|1.0"
+
+BOOSTER:
+  ERROR: "minecraft:entity.villager.no|1.0|1.0"
+  SUCCESS: "minecraft:entity.player.levelup|1.0|1.0"
+
+HOME:
+  SET: "minecraft:block.amethyst_block.place|0.9|1.2"
+  DELETE: "minecraft:block.amethyst_cluster.break|0.8|0.9"
+
+TEAM:
+  ACTION: "minecraft:block.amethyst_block.resonate|0.8|1.2"
+
+BOUNTY:
+  SET: "minecraft:block.anvil.use|0.6|1.3"
+  CLAIM: "minecraft:ui.toast.challenge_complete|0.8|1.2"
+
+LANGUAGE:
+  CHANGED: "minecraft:block.amethyst_block.chime|0.9|1.5"
+
+COMMANDS:
+  ERROR: "minecraft:entity.villager.no|1.0|1.0"
+
+PAY:
+  SUCCESS-SENDER: "minecraft:entity.experience_orb.pickup|0.5|1.0"
+  SUCCESS-RECEIVER: "minecraft:entity.experience_orb.pickup|0.5|1.0"
+
+BUCKET:
+  FILL: "minecraft:item.bucket.fill|1.0|1.0"
+
+TPAUTO:
+  ACTIVATE: "minecraft:block.beacon.activate|1.0|1.0"
+  DEACTIVATE: "minecraft:block.beacon.deactivate|1.0|1.0"
+
+TPA:
+  REQUEST-RECEIVED: "minecraft:block.note_block.chime|1.0|1.0"
+  REQUEST-SENT: "minecraft:block.note_block.bit|1.0|1.0"
+  REQUEST-SENT-EXTRA: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+  NO-REQUEST: "minecraft:entity.ender_pearl.throw|1.0|1.0"
+  CONFIRM: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+
+TELEPORT:
+  SUCCESS: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+  ARRIVE-CHIME: "minecraft:block.amethyst_block.chime|0.65|1.35"
+  COUNTDOWN: "minecraft:entity.enderman.teleport|1.0|1.0"
+  CANCELLED: "minecraft:entity.villager.no|1.0|1.0"
+
+SHOP:
+  NO-MONEY: "minecraft:entity.villager.no|1.0|1.0"
+  BUY-SUCCESS: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+
+AUCTION:
+  LIST: "minecraft:block.amethyst_block.chime|0.75|1.4"
+  CANCEL: "minecraft:block.amethyst_cluster.break|0.6|0.9"
+
+ORDER:
+  CREATE: "minecraft:block.amethyst_block.resonate|0.75|1.3"
+  DELIVER: "minecraft:entity.experience_orb.pickup|0.8|1.4"
+
+DRILL:
+  ITEM-BREAK: "minecraft:entity.item.break|1.0|1.0"
+  AMETHYST-BREAK: "minecraft:block.amethyst_block.break|1.0|1.0"

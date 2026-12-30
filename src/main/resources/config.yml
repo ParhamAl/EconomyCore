@@ -1,0 +1,286 @@
+LANGUAGE:
+  DEFAULT: "en"
+  AUTO-DETECT-CLIENT: false
+
+ECONOMY:
+  STARTING-BALANCE: 0.0
+  PAY-TAX-PERCENT: 0.0
+
+SHARDS:
+  STARTING-SHARDS: 0
+  KILL-REWARD: 1
+  KILL-COOLDOWN-SECONDS: 300
+  EVERYWHERE-INTERVAL-SECONDS: 300
+  BOOSTER-MULTIPLIER: 4
+  BOOSTER-HOURS: 24
+  EXCLUDED-WORLDS: []
+  COUNTDOWN: "&7Next shard in &#A303F9%time%s"
+  RECEIVED: "&#A303F9+%amount% Shard"
+
+AFK:
+  INTERVAL-SECONDS: 60
+  SHARDS-PER-INTERVAL: 1
+
+AFK-SYSTEM:
+  ENABLED: true
+  TIME: 180
+  END-PORTAL-TO-AFK: true
+
+SETTINGS:
+  SHARDS-KILL-MESSAGE: "&#A303F9+{shards} Shard"
+  SELL-MESSAGE: "&a+$%price%"
+  MOB-SPAWN-RADIUS: 48
+  PHANTOM-SPAWN-RADIUS: 40
+
+PROFILES:
+  AUTO-SAVE-SECONDS: 300
+
+SPAWN:
+  WORLD: "world"
+  DOUBLE-JUMP: true
+
+RESPAWN:
+  RESPAWN-ON-BED: true
+  CHAINMAIL-KIT: true
+  CHAINMAIL-ITEMS:
+    - { MATERIAL: "STONE_SWORD", AMOUNT: 1 }
+    - { MATERIAL: "CHAINMAIL_HELMET", NAME: "&eChainmail Helmet", AMOUNT: 1 }
+    - { MATERIAL: "CHAINMAIL_CHESTPLATE", NAME: "&eChainmail Chestplate", AMOUNT: 1 }
+    - { MATERIAL: "CHAINMAIL_LEGGINGS", NAME: "&eChainmail Leggings", AMOUNT: 1 }
+    - { MATERIAL: "CHAINMAIL_BOOTS", NAME: "&eChainmail Boots", AMOUNT: 1 }
+    - { MATERIAL: "COOKED_BEEF", AMOUNT: 16 }
+
+ENDERCHEST:
+  SIX-ROWS: true
+
+HOMES:
+  DEFAULT-SLOTS: 2
+  RESTRICTED-WORLDS: []
+
+TEAMS:
+  MAX-MEMBERS: 10
+  MAX-NAME-LENGTH: 12
+  RESTRICTED-NAMES: ["admin", "staff", "owner", "mod"]
+
+BOUNTY:
+  MIN-PRICE: 1.0
+  EXCLUDED-WORLDS: []
+
+TELEPORT:
+  WARMUP-SECONDS: 5
+  TPA-WARMUP-SECONDS: 5
+  COUNTDOWN-MESSAGE: true
+  COUNTDOWN-ACTIONBAR: true
+
+RTP-ZONE:
+  INTERVAL-SECONDS: 30
+  TITLE: "&c&lʀᴛᴘ ᴢᴏɴᴇ"
+  SUB-TITLE: "&fTeleporting in %countdown%"
+
+KEYALL:
+  ENABLED: true
+  INTERVAL-SECONDS: 3600
+  BROADCAST: "&#00A4FC⌛ &fKeyall rewards have been distributed!"
+  COMMANDS: []
+
+LEADERBOARDS:
+  REFRESH-SECONDS: 120
+
+CLEAR-LAG:
+  ENABLED: true
+  INTERVAL-SECONDS: 300
+  ITEMS: true
+  MONSTERS: false
+  ANIMALS: false
+  MINECARTS: false
+  EXCLUDED-WORLDS: []
+
+COMBAT-MANAGER:
+  ENABLED: true
+  COOLDOWN-SECONDS: 16
+  KILL-ON-LOGOUT: true
+  BLOCK-FIREWORK-IN-COMBAT: false
+  ENDER-CRYSTAL: true
+  ENDER-PEARL: true
+  RESPAWN-ANCHOR: true
+  WIND-CHARGE: true
+  SPEAR: true
+  BLOCKED-ITEMS: ["FIREWORK_ROCKET"]
+  ANTI-STASIS-CHAMBER:
+    ENABLED: true
+    MAX-DISTANCE: 500
+    PREVENT-WORLD-CHANGE: true
+  EXCLUDED-WORLDS: []
+  ACTION-BAR: "&fCombat: &b${time}s"
+  BLOCK-MESSAGE: "&cYou can't use this command in your current status."
+  BLOCKED-COMMANDS: ["spawn", "home", "homes", "tpa", "tpahere", "tpaccept", "tpaaccept", "rtp", "warp", "afk"]
+
+PVP:
+  END-CRYSTAL-ENABLED: true
+  END-CRYSTAL-DAMAGE-MULTIPLIER: 1.0
+  RESPAWN-ANCHOR-ENABLED: true
+  RESPAWN-ANCHOR-DAMAGE-MULTIPLIER: 1.0
+
+DYNAMIC-PRICING:
+  ENABLED: true
+  MIN-MULTIPLIER: 0.20
+  MAX-MULTIPLIER: 1.60
+  SELL-IMPACT: 0.00005
+  RECOVERY-PER-MINUTE: 0.015
+  NOISE: 0.01
+
+WORTH-LORE:
+  ENABLED: true
+  FORMAT: "&7Worth: &a$%price%"
+
+CHAT-FORMAT:
+  ENABLED: true
+  CHAT: "&f%prefix%%player%&7: &f%message%"
+  CLICK-COMMAND: "/stats %player%"
+  HOVER-LORE:
+    - "%prefix%%player%"
+    - "&7&m----------"
+    - "&#00FC00&l$ &fᴍᴏɴᴇʏ &#00FC00%money%"
+    - "&#FC0000⚔ &fᴋɪʟʟѕ &#FC0000%kills%"
+    - "&#FCE300⌚ &fᴘʟᴀʏᴛɪᴍᴇ &#FCE300%playtime%"
+    - "&#F97603☠ &fᴅᴇᴀᴛʜѕ &#F97603%deaths%"
+    - "&#A303F9★ &fѕʜᴀʀᴅѕ &#A303F9%shards%"
+    - "&7&m----------"
+    - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ѕᴛᴀᴛѕ"
+
+TABLIST:
+  ENABLED: true
+  LUCKPERMS-PRIORITY: true
+  SHOW-TEAM-NAME: false
+  HEADER: |
+
+    &#3391b9&lE&#3a98c0&lc&#409fc8&lo&#47a6cf&ln&#4eadd6&lo&#55b4dd&lm&#5bbbe5&ly &#62c2ec&lS&#6bc8f0&lM&#74cef4&lP
+    &f%online% Players
+
+  FOOTER: |
+
+    &#00A4FC/ᴅɪѕᴄᴏʀᴅ  &#00A4FC/ɪɴꜰᴏ  &#00A4FC/ѕʜᴏᴘ
+
+LUNAR-CLIENT:
+  RICH-PRESENCE:
+    ENABLED: true
+    UPDATE: 1
+    GAME-NAME: "EconomySMP"
+    VARIANT: "%economy_username% ($%economy_nicestMoney%)"
+  TEAM-VIEW:
+    ENABLED: true
+    UPDATE: 20
+
+AMETHYST-TOOLS:
+  EXCLUDED-WORLDS: []
+  PICKAXE:
+    DISABLED-BLOCKS: ["GRASS_BLOCK", "DIRT_PATH", "DIRT", "COARSE_DIRT", "ROOTED_DIRT", "CLAY", "FARMLAND", "SAND", "RED_SAND", "GRAVEL", "SPAWNER"]
+    NAME: "&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ᴅʀɪʟʟ"
+    LORE:
+      - "&79 Blocks Per Break"
+      - "&8Self Destruct"
+      - "&8{time}"
+    ENCHANTMENTS: ["MENDING:1", "EFFICIENCY:5", "UNBREAKING:3"]
+  AXE:
+    BLOCKS-LIMIT: 64
+    BREAK-LEAVES: true
+    NAME: "&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ᴛʀᴇᴇ ᴄʜᴏᴘᴘᴇʀ"
+    LORE:
+      - "&7Breaks Trees Instantly"
+      - "&8Self Destruct"
+      - "&8{time}"
+    ENCHANTMENTS: ["MENDING:1", "EFFICIENCY:5", "UNBREAKING:3", "SILK_TOUCH:1"]
+  SELLAXE:
+    NAME: "&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ѕᴇʟʟ ᴀxᴇ"
+    LORE:
+      - "&7Instantly Sells All Items in A Chest"
+      - "&8Self Destruct"
+      - "&8{time}"
+    ENCHANTMENTS: ["MENDING:1", "EFFICIENCY:5", "UNBREAKING:3"]
+  SHOVEL:
+    ALLOWED-BLOCKS: ["GRASS_BLOCK", "DIRT_PATH", "DIRT", "COARSE_DIRT", "ROOTED_DIRT", "CLAY", "FARMLAND", "SAND", "RED_SAND", "GRAVEL"]
+    NAME: "&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ѕʜᴏᴠᴇʟ"
+    LORE:
+      - "&79 Blocks Per Break"
+      - "&8Self Destruct"
+      - "&8{time}"
+    ENCHANTMENTS: ["MENDING:1", "EFFICIENCY:5", "UNBREAKING:3"]
+  BUCKET:
+    NAME: "&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ʙᴜᴄᴋᴇᴛ"
+    LORE:
+      - "&7Drains 27 Water At Once"
+      - "&8Self Destruct"
+      - "&8{time}"
+    ENCHANTMENTS: []
+  BOOSTER:
+    NAME: "&#A303F9ѕʜᴀʀᴅ ʙᴏᴏѕᴛᴇʀ"
+    LORE:
+      - "&74x Shard Production for 24 hours"
+      - "&8Self Destruct"
+      - "&8{time}"
+    ENCHANTMENTS: []
+
+# Every command can be toggled and given custom aliases!
+COMMANDS:
+  BALANCE: { ENABLED: true, ALIASES: ["bal", "money"] }
+  PAY: { ENABLED: true, ALIASES: [] }
+  BALTOP: { ENABLED: true, ALIASES: ["balancetop"] }
+  SHARDS: { ENABLED: true, ALIASES: [] }
+  SHARDPAY: { ENABLED: true, ALIASES: [] }
+  SELL: { ENABLED: true, ALIASES: [] }
+  SELLMULTI: { ENABLED: true, ALIASES: ["sellmultiplier", "multi"] }
+  SELLHISTORY: { ENABLED: true, ALIASES: [] }
+  WORTH: { ENABLED: true, ALIASES: ["price", "prices"] }
+  SHOP: { ENABLED: true, ALIASES: [] }
+  STORE: { ENABLED: true, ALIASES: [] }
+  HELP: { ENABLED: true, ALIASES: ["?"] }
+  KEYALL: { ENABLED: true, ALIASES: [] }
+  TRANSACTIONS: { ENABLED: true, ALIASES: [] }
+  KILLHISTORY: { ENABLED: true, ALIASES: ["kds"] }
+  BILLFORD: { ENABLED: true, ALIASES: [] }
+  AH: { ENABLED: true, ALIASES: ["auction", "auctionhouse"] }
+  ORDERS: { ENABLED: true, ALIASES: ["order"] }
+  TEAM: { ENABLED: true, ALIASES: ["teams", "clan"] }
+  BOUNTY: { ENABLED: true, ALIASES: ["bounties"] }
+  STATS: { ENABLED: true, ALIASES: ["profile"] }
+  LEADERBOARDS: { ENABLED: true, ALIASES: ["lb", "top"] }
+  SETTINGS: { ENABLED: true, ALIASES: ["prefs"] }
+  LANGUAGE: { ENABLED: true, ALIASES: ["lang", "locale"] }
+  RTP: { ENABLED: true, ALIASES: ["randomtp"] }
+  SPAWN: { ENABLED: true, ALIASES: [] }
+  AFK: { ENABLED: true, ALIASES: [] }
+  HOMES: { ENABLED: true, ALIASES: ["home"] }
+  SETHOME: { ENABLED: true, ALIASES: [] }
+  DELHOME: { ENABLED: true, ALIASES: [] }
+  TPA: { ENABLED: true, ALIASES: [] }
+  TPAHERE: { ENABLED: true, ALIASES: [] }
+  TPACCEPT: { ENABLED: true, ALIASES: ["tpaaccept"] }
+  TPADENY: { ENABLED: true, ALIASES: ["tpdeny"] }
+  TPACANCEL: { ENABLED: true, ALIASES: [] }
+  TPAUTO: { ENABLED: true, ALIASES: [], PERMISSION: "economy.command.tpauto" }
+  WARP: { ENABLED: true, ALIASES: ["warps"] }
+  FINDPLAYER: { ENABLED: true, ALIASES: ["fp"], PERMISSION: "economy.command.findplayer" }
+  NIGHTVISION: { ENABLED: true, ALIASES: ["nv"], PERMISSION: "economy.command.nightvision" }
+  PHANTOM: { ENABLED: true, ALIASES: [], PERMISSION: "economy.command.phantom" }
+  RULES: { ENABLED: true, ALIASES: [] }
+  INFO: { ENABLED: true, ALIASES: ["guide"] }
+  MEDIA: { ENABLED: true, ALIASES: [] }
+  DISCORD: { ENABLED: true, ALIASES: [] }
+  TWITTER: { ENABLED: true, ALIASES: [] }
+  ECONOMYCORE: { ENABLED: true, ALIASES: ["ec", "donutcore"], PERMISSION: "economy.admin" }
+  SETSPAWN: { ENABLED: true, ALIASES: [], PERMISSION: "economy.admin" }
+  SETAFK: { ENABLED: true, ALIASES: [], PERMISSION: "economy.admin" }
+  SETAFKARENA: { ENABLED: true, ALIASES: ["setafkloc", "setafklocation"], PERMISSION: "economy.admin" }
+  PORTAL: { ENABLED: true, ALIASES: ["portals"], PERMISSION: "economy.admin" }
+  SETRTPZONE: { ENABLED: true, ALIASES: [], PERMISSION: "economy.admin" }
+  SETNOHOME: { ENABLED: true, ALIASES: [], PERMISSION: "economy.admin" }
+  ECONOMY: { ENABLED: true, ALIASES: ["eco", "balmanager", "moneymanager"], PERMISSION: "economy.admin" }
+  PROFILEMANAGER: { ENABLED: true, ALIASES: ["pm"], PERMISSION: "economy.admin" }
+  TEAMMANAGER: { ENABLED: true, ALIASES: ["tm"], PERMISSION: "economy.admin" }
+  BOUNTYMANAGER: { ENABLED: true, ALIASES: ["bm"], PERMISSION: "economy.admin" }
+  SHOPCHEST: { ENABLED: true, ALIASES: [], PERMISSION: "economy.admin" }
+  WARPMANAGER: { ENABLED: true, ALIASES: [], PERMISSION: "economy.admin" }
+  CUBOID: { ENABLED: true, ALIASES: [], PERMISSION: "economy.admin" }
+  SPAWNSTASH: { ENABLED: true, ALIASES: [], PERMISSION: "economy.admin" }
+  ENDERCHESTSEE: { ENABLED: true, ALIASES: ["ecsee"], PERMISSION: "economy.admin" }
+  SHARDMANAGER: { ENABLED: true, ALIASES: [], PERMISSION: "economy.admin" }

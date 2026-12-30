@@ -1,0 +1,59 @@
+META:
+  NAME: "Español (Spanish)"
+
+GENERAL:
+  NO-PERMISSION: "&cNo tienes permiso para hacer esto."
+
+LANGUAGE:
+  CHANGED: "&aIdioma cambiado a &b{language}&a."
+
+SCOREBOARD:
+  MONEY: "Dinero"
+  SHARDS: "Shards"
+  KILLS: "Bajas"
+  DEATHS: "Muertes"
+  KEYALL: "Keyall"
+  PLAYTIME: "Tiempo"
+  TEAM: "Equipo"
+  BOOSTER: "Potenciador"
+
+GUI:
+  CANCEL: "Cancelar"
+  CONFIRM: "Confirmar"
+  CLICK-CANCEL: "&fHaz clic para cancelar"
+  CLICK-CONFIRM: "&fHaz clic para confirmar"
+  BACK: "Atrás"
+  NEXT: "Siguiente"
+  SELL-TITLE: "&8Coloca objetos aquí para vender"
+  SELL-MULTI-TITLE: "&8Multiplicadores de venta"
+  SELL-HISTORY-TITLE: "&8Historial de ventas"
+  WORTH-TITLE: "&8Precios de objetos"
+  SHOP-TITLE: "&8Tienda"
+  CONFIRM-TITLE: "&8Confirmación"
+  BILLFORD-TITLE: "&8Billford"
+  AUCTION-TITLE: "&8Casa de subastas"
+  AH-MINE-TITLE: "&8Mis subastas"
+  ORDERS-TITLE: "&8Órdenes de compra"
+  CLAIM-TITLE: "&8Caja de reclamo"
+  TEAM-TITLE: "&8Equipo"
+  HOMES-TITLE: "&8Hogares"
+  SETTINGS-TITLE: "&8Ajustes"
+  LANGUAGE-TITLE: "&8Idioma"
+  LANGUAGE-BUTTON: "Idioma"
+  LEADERBOARDS-TITLE: "&8Clasificaciones"
+  BOUNTIES-TITLE: "&8Recompensas"
+  RTP-TITLE: "&8Teletransporte aleatorio"
+  AFK-TITLE: "&8Zonas AFK"
+  SPAWN-TITLE: "&8Zonas de spawn"
+  INFO-TITLE: "&8Información del servidor"
+  RULES-TITLE: "&8Reglas"
+  MEDIA-TITLE: "&8Rango Media"
+
+BALANCE:
+  YOUR-BALANCE: "&7Tu saldo: &a${amount}"
+  OTHER-BALANCE: "&7Saldo de &b{player}&7: &a${amount}"
+  YOUR-SHARDS: "&7Tus shards: &#A303F9{amount}"
+  OTHER-SHARDS: "&7Shards de {player}: &#A303F9{amount}"
+
+COMMANDS:
+  NO-PLAYERS-FOUND: "&cJugador no encontrado."

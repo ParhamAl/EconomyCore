@@ -1,0 +1,383 @@
+META:
+  NAME: "فارسی (Persian)"
+
+GENERAL:
+  NO-PERMISSION: "&cشما اجازه انجام این کار را ندارید."
+
+LANGUAGE:
+  CHANGED: "&aزبان شما به &b{language}&a تغییر کرد."
+
+SCOREBOARD:
+  MONEY: "پول"
+  SHARDS: "شارد"
+  KILLS: "کیل"
+  DEATHS: "مرگ"
+  KEYALL: "کی‌ال"
+  PLAYTIME: "پلی‌تایم"
+  TEAM: "تیم"
+  BOOSTER: "بوستر"
+
+GUI:
+  CANCEL: "لغو"
+  CONFIRM: "تایید"
+  CLICK-CANCEL: "&fبرای لغو کلیک کنید"
+  CLICK-CONFIRM: "&fبرای تایید کلیک کنید"
+  BACK: "بازگشت"
+  NEXT: "بعدی"
+  ACTIVE: "&aفعال"
+  CLICK-SELECT: "&fبرای انتخاب کلیک کنید"
+  CLICK-CLAIM: "&aبرای دریافت کلیک کنید"
+  CLAIM-EMPTY: "&7آیتمی برای دریافت نیست"
+  CURRENTLY: "&fوضعیت فعلی: {state}"
+  SORT: "&aمرتب‌سازی: &f{mode}"
+  CLICK-SORT: "&7برای تغییر ترتیب کلیک کنید"
+  CATEGORY: "&#6BF18Dدسته: &f{category}"
+  CLICK-CATEGORY: "&7برای تغییر دسته کلیک کنید"
+  SEARCH: "&#6BF18Dجستجو"
+  SEARCH-ALL: "&7وضعیت فعلی: همه"
+  SEARCH-FILTER: "&7فیلتر: &b{filter}"
+  SELL-TITLE: "&8آیتم‌ها را برای فروش اینجا بگذارید"
+  SELL-MULTI-TITLE: "&8ضریب‌های فروش"
+  SELL-HISTORY-TITLE: "&8تاریخچه فروش"
+  WORTH-TITLE: "&8قیمت آیتم‌ها"
+  SHOP-TITLE: "&8فروشگاه"
+  CONFIRM-TITLE: "&8منوی تایید"
+  BILLFORD-TITLE: "&8بیلفورد"
+  AUCTION-TITLE: "&8حراجی"
+  AH-MINE-TITLE: "&8آگهی‌های من"
+  AH-EMPTY: "&7هیچ آیتمی در حراجی نیست"
+  AH-EMPTY-LORE: "&8با دستور /ah sell <قیمت> آیتم بگذارید"
+  AH-PRICE: "&7قیمت: &a${price}"
+  AH-SELLER: "&7فروشنده: &b{seller}"
+  AH-EXPIRES: "&7انقضا: &e{time}"
+  AH-CLICK-CANCEL: "&cبرای لغو کلیک کنید"
+  AH-CLICK-BUY: "&aبرای خرید کلیک کنید"
+  AH-MY-LISTINGS: "&#6BF18Dآگهی‌های من"
+  AH-ALL-LISTINGS: "&aهمه آگهی‌ها"
+  AH-ACTIVE-COUNT: "&7فعال: &b{count}"
+  AH-CLAIM-BOX: "&#A303F9صندوق دریافت"
+  AH-CLAIM-LORE: "&7دریافت آیتم‌های منقضی یا لغوشده"
+  ORDERS-TITLE: "&8سفارش‌های خرید"
+  MY-ORDERS-TITLE: "&8سفارش‌های من"
+  ORDERS-EMPTY: "&7هیچ سفارش فعالی وجود ندارد"
+  MY-ORDERS-EMPTY: "&7شما هیچ سفارشی ثبت نکرده‌اید"
+  ORDERS-BUYER: "&7خریدار: &b{buyer}"
+  ORDERS-FILLED: "&7تکمیل‌شده: &a{filled}&8/&f{total}"
+  ORDERS-PRICE: "&7قیمت هر عدد: &a${price}"
+  ORDERS-REMAINING: "&7باقی‌مانده: &e{remaining}"
+  ORDERS-REFUNDABLE: "&7قابل بازگشت: &a${amount}"
+  ORDERS-CLICK-CANCEL: "&cکلیک چپ: لغو و بازگشت وجه"
+  ORDERS-RIGHT-CLAIM: "&bکلیک راست: دریافت تحویلی‌ها"
+  ORDERS-CLICK-DELIVER: "&aبرای تحویل از اینونتوری کلیک کنید"
+  ORDERS-MINE: "&#6BF18Dسفارش‌های من"
+  ORDERS-ALL: "&aهمه سفارش‌ها"
+  ORDERS-ACTIVE-COUNT: "&7فعال: &b{count}"
+  ORDERS-CREATE: "&#00FC00ثبت سفارش جدید"
+  ORDERS-CREATE-LORE: "&7برای ساخت سفارش روی دستور کلیک کنید"
+  ORDERS-CLAIM: "&#A303F9دریافت تحویلی‌ها"
+  ORDERS-CLAIM-LORE: "&7دریافت آیتم‌های تحویل داده‌شده"
+  CLAIM-TITLE: "&8صندوق دریافت آیتم"
+  TEAM-TITLE: "&8تیم"
+  TEAM-EDIT-TITLE: "&8مدیریت {player}"
+  TEAM-DISBAND-TITLE: "&8تایید انحلال تیم"
+  TEAM-CLICK-EDIT: "&fبرای مدیریت کلیک کنید"
+  TEAM-INFO: "&#6BF18Dتیم {team}"
+  TEAM-REFRESH: "&fبرای رفرش کلیک کنید"
+  TEAM-MEMBERS: "&7اعضا: {count}/{max}"
+  TEAM-HOME: "&#6BF18Dخانه تیم"
+  TEAM-HOME-SET-LORE: "&aبرای ثبت خانه تیم همین‌جا کلیک کنید"
+  TEAM-HOME-TP-LORE: "&fکلیک چپ: تلپورت به خانه تیم"
+  TEAM-HOME-UPDATE-LORE: "&7کلیک راست: تغییر مکان خانه تیم"
+  TEAM-PVP: "&#6BF18Dدرگیری تیمی (PvP)"
+  TEAM-KICK: "&#FC0000اخراج"
+  TEAM-KICK-LORE: "&fبرای اخراج {player} کلیک کنید"
+  TEAM-DISBAND: "&#FC0000انحلال تیم"
+  TEAM-DISBAND-LORE: "&7برای منحل کردن تیم کلیک کنید"
+  TEAM-LEAVE: "&#FC0000ترک تیم"
+  TEAM-LEAVE-LORE: "&7برای خروج از تیم کلیک کنید"
+  HOMES-TITLE: "&8خانه‌ها"
+  HOME-NO-PERM: "&cعدم دسترسی"
+  HOME-NUM: "&bخانه {num}"
+  HOME-UNSET: "&7ثبت نشده"
+  HOME-NEED-RANK: "&fرنک بالاتر نیاز است"
+  HOME-CLICK-TP: "&fبرای تلپورت کلیک کنید"
+  HOME-CLICK-RENAME: "&7کلیک راست: تغییر نام خانه"
+  HOME-CLICK-SET: "&fبرای ثبت خانه کلیک کنید"
+  HOME-CLICK-DELETE: "&cبرای حذف کلیک کنید"
+  BOUNTY-CONFIRM-TITLE: "&8تایید جایزه سر"
+  SETTINGS-TITLE: "&8تنظیمات"
+  LANGUAGE-TITLE: "&8انتخاب زبان"
+  LANGUAGE-BUTTON: "زبان"
+  LANGUAGE-CURRENT: "&7زبان فعلی: &b{lang}"
+  LANGUAGE-LORE: "&fبرای تغییر زبان کلیک کنید"
+  STATS-TITLE: "&8آمار {player}"
+  LEADERBOARDS-TITLE: "&8رده‌بندی‌ها"
+  LB-VIEW: "&fبرای مشاهده رده‌بندی کلیک کنید"
+  LB-EMPTY: "&7هنوز آماری ثبت نشده است"
+  BOUNTIES-TITLE: "&8جایزه سر"
+  BOUNTIES-EMPTY: "&7هیچ جایزه فعالی نیست"
+  BOUNTY-VALUE: "&fجایزه: &a${price}"
+  RTP-TITLE: "&8تلپورت تصادفی"
+  AFK-TITLE: "&8مناطق AFK"
+  SPAWN-TITLE: "&8مناطق اسپاون"
+  INFO-TITLE: "&8اطلاعات سرور"
+  INFO-CORE: "&7هسته همه‌کاره EconomySMP"
+  RULES-TITLE: "&8قوانین"
+  MEDIA-TITLE: "&8رنک مدیا"
+
+SETTINGS_NAMES:
+  PAY_ALERTS: "&#6BF18Dاعلان پرداخت"
+  HOTBAR_MESSAGES: "&#6BF18Dپیام‌های هات‌بار"
+  CLEAR_ENTITIES_MESSAGES: "&#6BF18Dپیام‌های پاک‌سازی"
+  BOUNTY_ALERTS: "&#6BF18Dاعلان جایزه سر"
+  CHAINMAIL_ON_RESPAWN: "&#6BF18Dزره زنجیری هنگام ری‌اسپاون"
+  SCOREBOARD_VISIBILITY: "&#6BF18Dنمایش اسکربورد"
+  TPA_CONFIRM_MENUS: "&#6BF18Dمنوی تایید تلپورت"
+  LUNAR_TEAMMATES: "&#6BF18Dنمایش یارها در لونار"
+  TPA_REQUESTS: "&#6BF18Dدرخواست‌های TPA"
+  TPA_HERE_REQUESTS: "&#6BF18Dدرخواست‌های TPAHere"
+  TEAM_INVITES: "&#6BF18Dدعوت‌نامه‌های تیم"
+  PAYMENTS: "&#6BF18Dدریافت پول"
+  TEAM_CHAT: "&#6BF18Dچت تیمی"
+  DISABLE_MOB_SPAWN: "&#6BF18Dغیرفعال کردن ماب‌ها"
+  DISABLE_PHANTOM_SPAWN: "&#6BF18Dغیرفعال کردن فانتوم"
+  PAY_CONFIRM_MENUS: "&#6BF18Dمنوی تایید پرداخت"
+  TP_AUTO: "&#6BF18Dقبول خودکار تلپورت"
+  FAST_CRYSTALS: "&#6BF18Dکریستال سریع"
+  WORTH_DISPLAY: "&#6BF18Dنمایش قیمت آیتم"
+  TOTEM_PARTICLES: "&#6BF18Dذرات توتم"
+  DESTROY_PEARL_ON_DEATH: "&#6BF18Dحذف پرل هنگام مرگ"
+  SELL_SHULKERS: "&#6BF18Dفروش شالکر باکس"
+
+STATS_NAMES:
+  MONEY: "&#6BF18Dپول"
+  SHARDS: "&#A303F9شارد"
+  KILLS: "&#FC0000کیل‌ها"
+  DEATHS: "&#F97603مرگ‌ها"
+  PLAYTIME: "&#FCE300زمان بازی"
+  BLOCKS_PLACED: "&#6BF18Dبلوک‌های گذاشته‌شده"
+  BLOCKS_BROKEN: "&#6BF18Dبلوک‌های کنده‌شده"
+  MOBS_KILLED: "&#6BF18Dماب‌های کشته‌شده"
+  KILL_STREAK: "&#6BF18Dکیل استریک"
+  HIGHEST_KILL_STREAK: "&#6BF18Dبیشترین استریک"
+  MONEY_SPENT: "&#6BF18Dپول خرج‌شده"
+  MONEY_MADE: "&#6BF18Dپول به‌دست‌آمده"
+
+TEAM:
+  NO-TEAM: "&cشما عضو هیچ تیمی نیستید. دستور /team create <name> را بزنید."
+  ALREADY-EXISTS: "&cاین نام تیم قبلاً گرفته شده است."
+  TEAM-CREATED: "&aتیم با موفقیت ساخته شد."
+  TEAM-DISBANDED: "&7تیم منحل شد."
+  ALREADY-IN-TEAM: "&cشما هم‌اکنون عضو یک تیم هستید."
+  NOT-LEADER: "&cشما دسترسی لازم در تیم را ندارید."
+  PLAYER-NO-INVITES: "&cاین بازیکن دعوت‌نامه‌ها را بسته است."
+  PLAYER-IN-TEAM: "&c{player} در تیم دیگری عضو است."
+  TEAM-FULL: "&cظرفیت تیم تکمیل است."
+  INVITE-SENT: "&eشما &a{player} &eرا به تیم دعوت کردید."
+  NO-PENDING-INVITES: "&cدعوت‌نامه‌ای از تیم &6{team}&c ندارید."
+  JOIN-SUCCESS: "&aشما به تیم &e{team}&a پیوستید."
+  CANT-EDIT-SELF: "&cنمی‌توانید این کار را روی خودتان انجام دهید!"
+  KICK-SUCCESS: "&aبازیکن &7({player}) با موفقیت اخراج شد."
+  TEAM-CHAT-ENABLED: "&7چت تیمی فعال شد."
+  TEAM-CHAT-DISABLED: "&7چت تیمی غیرفعال شد."
+  TEAM-HOME-SET: "&aخانه تیم در این مکان ذخیره شد!"
+  TEAM-NOT-EXIST: "&cکاربر یا تیم پیدا نشد."
+  RESTRICTED-NAME: "&cاین نام تیم مجاز نیست."
+  INVITED-TO-JOIN: "&7شما به تیم &a{team}&7 دعوت شده‌اید!"
+  CLICK-TO-JOIN: "&b[برای عضویت کلیک کنید]"
+  HOVER-JOIN: "&eکلیک کنید تا به تیم {team} بپیوندید."
+  JOINED-BROADCAST: "&a{player} &eوارد تیم شد."
+  SEARCH-PROMPT: "&7نام بازیکن را در چت بنویسید (یا 'clear' برای پاک کردن):"
+
+TPAUTO:
+  ENABLED: "&7قبول خودکار تلپورت فعال شد."
+  DISABLED: "&7قبول خودکار تلپورت غیرفعال شد."
+  ACTIONBAR: "&aقبول خودکار تلپورت (tpauto) فعال است."
+
+PHANTOM:
+  ENABLED: "&7اسپاون فانتوم نزدیک شما غیرفعال شد."
+  DISABLED: "&7اسپاون فانتوم نزدیک شما فعال شد."
+
+CLEAR-LAG:
+  COUNTDOWN: "&7آیتم‌های روی زمین تا &b{seconds} &7ثانیه دیگر پاک می‌شوند."
+  SUCCESS: "&7مجموعاً &b{total} &7مورد پاک‌سازی شد."
+
+TELEPORT:
+  SUCCESS: "&7با موفقیت تلپورت شدید."
+  COUNTDOWN: "&7تلپورت تا &b{seconds}&7 ثانیه دیگر..."
+  CANCELED: "&cبه دلیل حرکت کردن، تلپورت لغو شد."
+
+RTP:
+  WORLD-DENIED: "&cتلپورت تصادفی در این دنیا غیرفعال است."
+  COOLDOWN: "&cلطفاً &b{seconds} ثانیه &cدیگر دوباره امتحان کنید."
+  WARMUP: "&7تلپورت تصادفی تا &b{seconds} ثانیه &7دیگر... حرکت نکنید!"
+  READY: "&aآماده"
+  QUEUE-FULL: "&cتعداد زیادی بازیکن در حال تلپورت هستند. کمی صبر کنید."
+  FAILED: "&cمکان امن پیدا نشد. لطفاً دوباره امتحان کنید."
+  SUCCESS: "&7به &b{world} &7(&a{x}&7, &a{y}&7, &a{z}&7) تلپورت شدید."
+
+AFK:
+  NO-AREAS: "&cهنوز هیچ منطقه AFK تعریف نشده است. ادمین می‌تواند با /setafkarena [name] [radius] بسازد."
+  MOVED-FROM-SPAWN: "&7به دلیل غیرفعال بودن در اسپاون، به منطقه AFK منتقل شدید."
+
+KEYALL:
+  COUNTDOWN: "&7کی‌ال بعدی تا &#00A4FC{time}"
+
+COMBAT:
+  STASIS-BLOCKED: "&cدر حال مبارزه نمی‌توانید از اندرپرل مسافت دور استفاده کنید!"
+  ITEM-BLOCKED: "&cدر حال مبارزه نمی‌توانید از این آیتم استفاده کنید!"
+
+SHARD-BOOSTER:
+  ACTIVATED: "&aبوستر &5۴ برابری شارد &aبرای ۲۴ ساعت فعال شد."
+  ALREADY-ACTIVATED: "&cشما هم‌اکنون یک بوستر فعال دارید."
+  EXPIRED: "&cبوستر شارد شما منقضی شد."
+
+SELL-MULTIPLIER:
+  LEVEL-UP:
+    - ""
+    - "&#6BF18Dارتقای ضریب فروش"
+    - "&7ضریب فروش شما در دسته &#6BF18D{category} &7ارتقا یافت!"
+    - "&7سطح جدید: &#6BF18D{level} &8| &7ضریب جدید: &#6BF18D{multiplier}x"
+    - ""
+
+TPA:
+  INVITE-SENT: "&eدرخواست تلپورت برای &a{player} &eارسال شد."
+  INVITE-HERE-SENT: "&eدرخواست آمدن به اینجا برای &a{player} &eارسال شد."
+  ALREADY-SENT: "&cشما قبلاً به &6{player} &cدرخواست داده‌اید."
+  REQUEST-RECEIVED: "&e[&d&lدرخواست TPA&e] &a&l{player}&e می‌خواهد به شما تلپورت شود. &a&l(کلیک برای تایید)"
+  REQUEST-HERE-RECEIVED: "&e[&d&lدرخواست TPAHere&e] &a&l{player}&e شما را به پیش خود دعوت کرده. &a&l(کلیک برای تایید)"
+  CLICK-ACCEPT-HOVER: "&aبرای قبول درخواست {player} کلیک کنید"
+  NO-REQUEST: "&cدرخواستی از سمت &a{player} &cندارید."
+  NO-PENDING-REQUEST: "&cهیچ درخواست تلپورتی در انتظار ندارید."
+  NO-SENT-REQUESTS: "&cاین درخواست تلپورت وجود ندارد."
+  CANCELLED-REQUESTS: "&7درخواست‌های تلپورت شما لغو شدند."
+  REQUEST-CANCELLED-TARGET: "&7بازیکن {player} درخواست تلپورت خود را لغو کرد."
+  DENIED: "&cدرخواست تلپورت بازیکن &b{player} &cرد شد."
+  YOUR-REQUEST-DENIED: "&cبازیکن {player} درخواست تلپورت شما را رد کرد."
+  TARGET-OFFLINE: "&cبه دلیل آفلاین شدن بازیکن مقصد، تلپورت لغو شد."
+  ACCEPTED: "&aدرخواست تلپورت &b{player} &aقبول شد."
+  ACCEPTED-HERE: "&aدرخواست TPAHere بازیکن &b{player} &aقبول شد."
+  YOUR-REQUEST-ACCEPTED: "&a{player} درخواست تلپورت شما را قبول کرد."
+  YOUR-REQUEST-HERE-ACCEPTED: "&a{player} درخواست TPAHere شما را قبول کرد."
+  CANNOT-INVITE-YOURSELF: "&cنمی‌توانید به خودتان درخواست بدهید!"
+  NOT-ACCEPTING-REQUESTS: "&cاین بازیکن درخواست‌ها را غیرفعال کرده است."
+
+HOME:
+  SET: "&aخانه ذخیره شد."
+  DELETED: "&7خانه حذف شد."
+  RENAME-PROMPT: "&7نام جدید خانه را در چت بنویسید:"
+  RENAME-SUCCESS: "&7نام خانه به &b{name}&7 تغییر یافت."
+  NO-PERMISSION: "&cشما دسترسی به این اسلات خانه را ندارید."
+  WORLD-RESTRICTED: "&cدر این دنیا نمی‌توانید خانه بسازید."
+  RESTRICTED-AREA: "&cدر این منطقه نمی‌توانید خانه بسازید."
+
+WORTH:
+  HAND-ITEM: "&b{amount} {item} &7به ارزش &a${total}"
+  NO-SELLABLE: "&cاین آیتم قابل فروش نیست."
+
+BOUNTY:
+  NEW: "&aجایزه ${price} روی سر {player} گذاشته شد!"
+  INCREASED: "&aجایزه سر {player} به مقدار ${price} افزایش یافت!"
+  ALERT: "&aبازیکن {who} جایزه ${price} روی سر شما گذاشت."
+  CLAIM-SUCCESS: "&7شما &b${amount}&7 بابت کشتن &c{player}&7 دریافت کردید."
+  PLAYER-HAS-BOUNTY: "&b{player} &7دارای جایزه &c${amount}&7 است."
+  NO-BOUNTY: "&c{player} جایزه‌ای روی سرش ندارد."
+  PLAYER-NOT-EXIST: "&cاین بازیکن وجود ندارد."
+  CANT-SELF-BOUNTY: "&cنمی‌توانید روی خودتان جایزه بگذارید."
+  MINIMUM-PRICE: "&cحداقل مبلغ جایزه $1.00 است."
+
+BILLFORD:
+  REQUIRED-CONTENTS: "&cتمام آیتم‌های تازه مورد نیاز را همراه ندارید."
+  FULL-INVENTORY: "&cاینونتوری شما پر است!"
+  TRADE-COMPLETED: "&aمعامله انجام شد و جایزه خود را دریافت کردید."
+
+PURCHASE:
+  SUCCESS-MONEY: "&7شما &e{quantity} {item}&7 را به مبلغ &a${amount}&7 خریدید."
+  SUCCESS-SHARDS: "&7شما &e{item}&7 را با &5{amount} شارد&7 خریدید."
+  NO-MONEY: "&cپول کافی ندارید."
+  NO-SHARDS: "&cشارد کافی ندارید."
+  FULL-INVENTORY: "&cاینونتوری شما پر است."
+
+AUCTION:
+  HOLD-ITEM: "&cابتدا آیتم را در دست خود بگیرید."
+  INVALID-PRICE: "&cقیمت باید بین ${min} و ${max} باشد."
+  LIMIT-REACHED: "&cبه حداکثر تعداد لیست حراجی ({limit}) رسیده‌اید."
+  LISTED: "&aآیتم شما با قیمت &e${price}&a در حراجی ثبت شد."
+  NOT-FOUND: "&cاین آیتم در حراجی پیدا نشد."
+  BOUGHT: "&aآیتم &e{item}&a از &b{seller}&a به قیمت &e${price}&a خریداری شد."
+  SOLD: "&aآیتم &e{item}&a شما به &b{buyer}&a به قیمت &e${price}&a فروخته شد!"
+  CANCELLED: "&7آگهی حراجی لغو شد."
+  SEARCH-PROMPT: "&7نام آیتم یا فروشنده را در چت بنویسید (یا 'clear' برای پاک کردن):"
+
+ORDERS:
+  INVALID-ORDER: "&cدستور نامعتبر. مثال: /orders create <material> <amount> <price>"
+  LIMIT-REACHED: "&cبه سقف تعداد سفارش ({limit}) رسیده‌اید."
+  CREATED: "&aسفارش خرید &b{amount}x {item}&a با قیمت هر عدد &e${price}&a ثبت شد (کل: &e${total}&a)."
+  NOT-FOUND: "&cسفارش خرید پیدا نشد یا تکمیل شده است."
+  NO-ITEMS: "&cآیتم &b{item}&c برای تحویل ندارید."
+  DELIVERED: "&aتعداد &b{amount}x {item}&a تحویل داده شد و &e${payout}&a دریافت کردید!"
+  RECEIVED: "&b{player}&a تعداد &b{amount}x {item}&a به سفارش شما تحویل داد! دستور /orders claim را بزنید."
+  CANCELLED: "&7سفارش لغو شد و مبلغ &a${refund}&7 بازگشت داده شد."
+  CREATE-SUGGEST: "&a[برای ثبت سریع کلیک کنید: &f/orders create DIAMOND 64 150&a]"
+
+BALANCE:
+  YOUR-BALANCE: "&7موجودی شما: &a${amount}"
+  OTHER-BALANCE: "&7موجودی &b{player}&7: &a${amount}"
+  YOUR-SHARDS: "&7شاردهای شما: &#A303F9{amount}"
+  OTHER-SHARDS: "&7شاردهای {player}: &#A303F9{amount}"
+  PAY:
+    CANT-PAY-SELF: "&cنمی‌توانید به خودتان پول بفرستید."
+    INVALID-AMOUNT: "&cمقدار نامعتبر است (مثال: 100K, 1.5M, 2B)."
+    NOT-ENOUGH-MONEY: "&cپول کافی ندارید."
+    SUCCESS-SENDER: "&7مبلغ &a${amount}&7 به &b{player}&7 پرداخت شد."
+    SUCCESS-RECEIVER: "&7مبلغ &a${amount}&7 از &b{player}&7 دریافت کردید."
+    TARGET-DISABLED-PAYMENTS: "&cاین بازیکن دریافت پول را غیرفعال کرده است."
+
+SHARD_PAY:
+  NOT-ENOUGH-SHARDS: "&cشارد کافی ندارید."
+  SUCCESS-SENDER: "&7تعداد &#A303F9{amount}&7 شارد به &b{player}&7 پرداخت شد."
+
+FINDPLAYER:
+  AFK: "&7{player} در منطقه &#A303F9AFK &7است."
+  SPAWN: "&7{player} در &bاسپاون &7است."
+  OVERWORLD: "&7{player} در &bاورورلد &7است."
+  NETHER: "&7{player} در &bندر &7است."
+  THE_END: "&7{player} در &bاند &7است."
+
+AMETHYST:
+  EXPIRED: "&cابزار آمیتیست شما منقضی شد."
+  INVENTORY-EXPIRED: "&cیک یا چند ابزار آمیتیست در اینونتوری شما منقضی شد!"
+  ENDERCHEST-EXPIRED: "&cیک یا چند ابزار آمیتیست در اندرچست شما منقضی شد!"
+
+COMMANDS:
+  NO-PLAYERS-FOUND: "&cاین بازیکن پیدا نشد."
+
+RULES:
+  SERVER:
+    - "&#00A4FC● &fاستفاده از هرگونه چیت و X-Ray ممنوع است"
+    - "&#00A4FC● &fدوپ و سوءاستفاده از باگ ممنوع است"
+    - "&#00A4FC● &fبه تصمیمات استف احترام بگذارید"
+  CHAT:
+    - "&#00A4FC● &fبه همه بازیکنان احترام بگذارید"
+    - "&#00A4FC● &fاسپم، تبلیغات و بی‌احترامی ممنوع است"
+
+MEDIA:
+  LORE:
+    - "&dشرایط دریافت: (فقط یکی کافی است)"
+    - "&d- &fمیانگین ۲۵ بیننده در استریم"
+    - "&d- &f۵ هزار بازدید در ویدیوی یوتیوب"
+    - "&d- &f۲۵ هزار بازدید در تیک‌تاک"
+
+SOCIAL:
+  DISCORD:
+    - ""
+    - "&fدیسکورد سرور: &#6BF18Ddiscord.gg/yourserver"
+    - ""
+  TWITTER:
+    - ""
+    - "&fما را دنبال کنید: &#6BF18D@YourServer"
+    - ""
+  STORE:
+    - ""
+    - "&fفروشگاه سرور: &#6BF18Dstore.yourserver.com"
+    - ""

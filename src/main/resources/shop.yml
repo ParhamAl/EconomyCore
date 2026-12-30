@@ -1,0 +1,275 @@
+CATEGORIES:
+  MENU-TITLE: "&8ѕʜᴏᴘ"
+  MENU-SIZE: 27
+  END:
+    ENABLED: true
+    MATERIAL: END_STONE
+    DISPLAY-NAME: "&#6BF18Dᴇɴᴅ"
+    TITLE: "&8ѕʜᴏᴘ - ᴇɴᴅ"
+    SIZE: 27
+    BACK-BUTTON-SLOT: 18
+    SLOT: 11
+    LORE: ["&fClick to view the end shop"]
+  NETHER:
+    ENABLED: true
+    MATERIAL: NETHERRACK
+    DISPLAY-NAME: "&#6BF18Dɴᴇᴛʜᴇʀ"
+    TITLE: "&8ѕʜᴏᴘ - ɴᴇᴛʜᴇʀ"
+    SIZE: 27
+    BACK-BUTTON-SLOT: 18
+    SLOT: 12
+    LORE: ["&fClick to view the nether shop"]
+  GEAR:
+    ENABLED: true
+    MATERIAL: TOTEM_OF_UNDYING
+    DISPLAY-NAME: "&#6BF18Dɢᴇᴀʀ"
+    TITLE: "&8ɢᴇᴀʀ - ѕʜᴏᴘ"
+    SIZE: 27
+    BACK-BUTTON-SLOT: 18
+    SLOT: 13
+    LORE: ["&fClick to view the gear shop"]
+  FOOD:
+    ENABLED: true
+    MATERIAL: COOKED_BEEF
+    DISPLAY-NAME: "&#6BF18Dꜰᴏᴏᴅ"
+    TITLE: "&8ꜰᴏᴏᴅ - ѕʜᴏᴘ"
+    SIZE: 27
+    BACK-BUTTON-SLOT: 18
+    SLOT: 14
+    LORE: ["&fClick to view the food shop"]
+  SHARD:
+    ENABLED: true
+    MATERIAL: AMETHYST_SHARD
+    DISPLAY-NAME: "&#A303F9ѕʜᴀʀᴅ ѕʜᴏᴘ"
+    TITLE: "&8ѕʜᴀʀᴅ - ѕʜᴏᴘ ({page}/{max-pages})"
+    SIZE: 27
+    BACK-BUTTON-SLOT: 18
+    SLOT: 15
+    LORE: ["&fBuy Spawners & Amethyst Tools"]
+  BLOCKS:
+    ENABLED: false
+    MATERIAL: GRASS_BLOCK
+    DISPLAY-NAME: "&#6BF18Dʙʟᴏᴄᴋѕ"
+    TITLE: "&8ѕʜᴏᴘ - ʙʟᴏᴄᴋѕ ({page}/{max-pages})"
+    SIZE: 27
+    BACK-BUTTON-SLOT: 18
+    SLOT: 16
+    LORE: ["&fClick to view blocks"]
+
+# Exact EconomySMP Core video-accurate layout (27-slot menus, 9 items in row 2 slots 9-17).
+# All Money buy prices are safely >= 4.8x unit sell worth (even at max 3.0x Sell Multi * 1.6x Dynamic swing)
+# to completely prevent buy/sell arbitrage exploits.
+ITEMS:
+  END:
+    ENDER_CHEST: { MATERIAL: ENDER_CHEST, PRICE: 2500, AMOUNT: 1, SLOT: 9, PAGE: 1 }
+    ENDER_PEARL: { MATERIAL: ENDER_PEARL, PRICE: 150, AMOUNT: 1, MAX-QUANTITY: 16, SLOT: 10, PAGE: 1 }
+    END_STONE: { MATERIAL: END_STONE, PRICE: 20, AMOUNT: 1, SLOT: 11, PAGE: 1 }
+    DRAGON_BREATH: { MATERIAL: DRAGON_BREATH, PRICE: 1000, AMOUNT: 1, SLOT: 12, PAGE: 1 }
+    END_ROD: { MATERIAL: END_ROD, PRICE: 100, AMOUNT: 1, SLOT: 13, PAGE: 1 }
+    CHORUS_FRUIT: { MATERIAL: CHORUS_FRUIT, PRICE: 60, AMOUNT: 1, SLOT: 14, PAGE: 1 }
+    POPPED_CHORUS_FRUIT: { MATERIAL: POPPED_CHORUS_FRUIT, PRICE: 35, AMOUNT: 1, SLOT: 15, PAGE: 1 }
+    SHULKER_SHELL: { MATERIAL: SHULKER_SHELL, PRICE: 800, AMOUNT: 1, SLOT: 16, PAGE: 1 }
+    SHULKER_BOX: { MATERIAL: SHULKER_BOX, PRICE: 1800, AMOUNT: 1, MAX-QUANTITY: 1, SLOT: 17, PAGE: 1 }
+
+  NETHER:
+    BLAZE_ROD: { MATERIAL: BLAZE_ROD, PRICE: 250, AMOUNT: 1, SLOT: 9, PAGE: 1 }
+    NETHER_WART: { MATERIAL: NETHER_WART, PRICE: 70, AMOUNT: 1, SLOT: 10, PAGE: 1 }
+    GLOWSTONE_DUST: { MATERIAL: GLOWSTONE_DUST, PRICE: 50, AMOUNT: 1, SLOT: 11, PAGE: 1 }
+    MAGMA_CREAM: { MATERIAL: MAGMA_CREAM, PRICE: 120, AMOUNT: 1, SLOT: 12, PAGE: 1 }
+    GHAST_TEAR: { MATERIAL: GHAST_TEAR, PRICE: 650, AMOUNT: 1, SLOT: 13, PAGE: 1 }
+    QUARTZ: { MATERIAL: QUARTZ, PRICE: 70, AMOUNT: 1, SLOT: 14, PAGE: 1 }
+    SOUL_SAND: { MATERIAL: SOUL_SAND, PRICE: 50, AMOUNT: 1, SLOT: 15, PAGE: 1 }
+    MAGMA_BLOCK: { MATERIAL: MAGMA_BLOCK, PRICE: 35, AMOUNT: 1, SLOT: 16, PAGE: 1 }
+    CRYING_OBSIDIAN: { MATERIAL: CRYING_OBSIDIAN, PRICE: 350, AMOUNT: 1, SLOT: 17, PAGE: 1 }
+
+  GEAR:
+    OBSIDIAN: { MATERIAL: OBSIDIAN, PRICE: 200, AMOUNT: 1, SLOT: 9, PAGE: 1 }
+    END_CRYSTAL: { MATERIAL: END_CRYSTAL, PRICE: 850, AMOUNT: 1, SLOT: 10, PAGE: 1 }
+    RESPAWN_ANCHOR: { MATERIAL: RESPAWN_ANCHOR, PRICE: 2200, AMOUNT: 1, SLOT: 11, PAGE: 1 }
+    GLOWSTONE: { MATERIAL: GLOWSTONE, PRICE: 200, AMOUNT: 1, SLOT: 12, PAGE: 1 }
+    TOTEM_OF_UNDYING: { MATERIAL: TOTEM_OF_UNDYING, PRICE: 3500, AMOUNT: 1, MAX-QUANTITY: 1, SLOT: 13, PAGE: 1 }
+    ENDER_PEARL: { MATERIAL: ENDER_PEARL, PRICE: 150, AMOUNT: 1, MAX-QUANTITY: 16, SLOT: 14, PAGE: 1 }
+    GOLDEN_APPLE: { MATERIAL: GOLDEN_APPLE, PRICE: 650, AMOUNT: 1, SLOT: 15, PAGE: 1 }
+    EXPERIENCE_BOTTLE: { MATERIAL: EXPERIENCE_BOTTLE, PRICE: 100, AMOUNT: 1, SLOT: 16, PAGE: 1 }
+    DIRT: { MATERIAL: DIRT, PRICE: 500, AMOUNT: 1, SLOT: 17, PAGE: 1 }
+
+  FOOD:
+    POTATO: { MATERIAL: POTATO, PRICE: 75, AMOUNT: 1, SLOT: 9, PAGE: 1 }
+    SWEET_BERRIES: { MATERIAL: SWEET_BERRIES, PRICE: 50, AMOUNT: 1, SLOT: 10, PAGE: 1 }
+    MELON_SLICE: { MATERIAL: MELON_SLICE, PRICE: 20, AMOUNT: 1, SLOT: 11, PAGE: 1 }
+    CARROT: { MATERIAL: CARROT, PRICE: 65, AMOUNT: 1, SLOT: 12, PAGE: 1 }
+    APPLE: { MATERIAL: APPLE, PRICE: 45, AMOUNT: 1, SLOT: 13, PAGE: 1 }
+    COOKED_CHICKEN: { MATERIAL: COOKED_CHICKEN, PRICE: 60, AMOUNT: 1, SLOT: 14, PAGE: 1 }
+    COOKED_BEEF: { MATERIAL: COOKED_BEEF, PRICE: 75, AMOUNT: 1, SLOT: 15, PAGE: 1 }
+    GOLDEN_CARROT: { MATERIAL: GOLDEN_CARROT, PRICE: 150, AMOUNT: 1, SLOT: 16, PAGE: 1 }
+    GOLDEN_APPLE: { MATERIAL: GOLDEN_APPLE, PRICE: 650, AMOUNT: 1, SLOT: 17, PAGE: 1 }
+
+  SHARD:
+    # Page 1: Exact 9 Spawners across row 2 (slots 9-17)
+    PIG_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&#A303F9ᴘɪɢ ѕᴘᴀᴡɴᴇʀ"
+      LORE: ["&7Spawns Pigs", "&8Place anywhere"]
+      PRICE: 250
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      COMMANDS: ["economycore givespawner {player} PIG {amount}"]
+      SLOT: 9
+      PAGE: 1
+    COW_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&#A303F9ᴄᴏᴡ ѕᴘᴀᴡɴᴇʀ"
+      LORE: ["&7Spawns Cows", "&8Place anywhere"]
+      PRICE: 350
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      COMMANDS: ["economycore givespawner {player} COW {amount}"]
+      SLOT: 10
+      PAGE: 1
+    ZOMBIE_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&#A303F9ᴢᴏᴍʙɪᴇ ѕᴘᴀᴡɴᴇʀ"
+      LORE: ["&7Spawns Zombies", "&8Place anywhere"]
+      PRICE: 400
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      COMMANDS: ["economycore givespawner {player} ZOMBIE {amount}"]
+      SLOT: 11
+      PAGE: 1
+    SPIDER_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&#A303F9ѕᴘɪᴅᴇʀ ѕᴘᴀᴡɴᴇʀ"
+      LORE: ["&7Spawns Spiders", "&8Place anywhere"]
+      PRICE: 750
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      COMMANDS: ["economycore givespawner {player} SPIDER {amount}"]
+      SLOT: 12
+      PAGE: 1
+    SKELETON_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&#A303F9ѕᴋᴇʟᴇᴛᴏɴ ѕᴘᴀᴡɴᴇʀ"
+      LORE: ["&7Spawns Skeletons", "&8Place anywhere"]
+      PRICE: 500
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      COMMANDS: ["economycore givespawner {player} SKELETON {amount}"]
+      SLOT: 13
+      PAGE: 1
+    CREEPER_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&#A303F9ᴄʀᴇᴇᴘᴇʀ ѕᴘᴀᴡɴᴇʀ"
+      LORE: ["&7Spawns Creepers", "&8Place anywhere"]
+      PRICE: 625
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      COMMANDS: ["economycore givespawner {player} CREEPER {amount}"]
+      SLOT: 14
+      PAGE: 1
+    ZOMBIFIED_PIGLIN_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&#A303F9ᴢᴏᴍʙɪꜰɪᴇᴅ ᴘɪɢʟɪɴ ѕᴘᴀᴡɴᴇʀ"
+      LORE: ["&7Spawns Zombified Piglins", "&8Place anywhere"]
+      PRICE: 750
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      COMMANDS: ["economycore givespawner {player} ZOMBIFIED_PIGLIN {amount}"]
+      SLOT: 15
+      PAGE: 1
+    BLAZE_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&#A303F9ʙʟᴀᴢᴇ ѕᴘᴀᴡɴᴇʀ"
+      LORE: ["&7Spawns Blazes", "&8Place anywhere"]
+      PRICE: 1000
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      COMMANDS: ["economycore givespawner {player} BLAZE {amount}"]
+      SLOT: 16
+      PAGE: 1
+    IRON_GOLEM_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&#A303F9ɪʀᴏɴ ɢᴏʟᴇᴍ ѕᴘᴀᴡɴᴇʀ"
+      LORE: ["&7Spawns Iron Golems", "&8Place anywhere"]
+      PRICE: 1500
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      COMMANDS: ["economycore givespawner {player} IRON_GOLEM {amount}"]
+      SLOT: 17
+      PAGE: 1
+
+    # Page 2: All 6 Amethyst Tools centered in slots 10-15
+    DRILL:
+      MATERIAL: NETHERITE_PICKAXE
+      DISPLAY-NAME: "&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ᴅʀɪʟʟ"
+      LORE: ["&79 Blocks Per Break", "&8Duration: 24h (Live Timer)"]
+      PRICE: 50
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      MAX-QUANTITY: 1
+      COMMANDS: ["economycore amethyst {player} PICKAXE 86400"]
+      SLOT: 10
+      PAGE: 2
+    AXE:
+      MATERIAL: NETHERITE_AXE
+      DISPLAY-NAME: "&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ᴛʀᴇᴇ ᴄʜᴏᴘᴘᴇʀ"
+      LORE: ["&7Breaks Trees Instantly", "&8Duration: 24h (Live Timer)"]
+      PRICE: 45
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      MAX-QUANTITY: 1
+      COMMANDS: ["economycore amethyst {player} AXE 86400"]
+      SLOT: 11
+      PAGE: 2
+    SELLAXE:
+      MATERIAL: DIAMOND_AXE
+      DISPLAY-NAME: "&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ѕᴇʟʟ ᴀxᴇ"
+      LORE: ["&7Instantly Sells Chest Contents", "&8Duration: 24h (Live Timer)"]
+      PRICE: 60
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      MAX-QUANTITY: 1
+      COMMANDS: ["economycore amethyst {player} SELLAXE 86400"]
+      SLOT: 12
+      PAGE: 2
+    SHOVEL:
+      MATERIAL: NETHERITE_SHOVEL
+      DISPLAY-NAME: "&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ѕʜᴏᴠᴇʟ"
+      LORE: ["&79 Blocks Per Break", "&8Duration: 24h (Live Timer)"]
+      PRICE: 40
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      MAX-QUANTITY: 1
+      COMMANDS: ["economycore amethyst {player} SHOVEL 86400"]
+      SLOT: 13
+      PAGE: 2
+    BUCKET:
+      MATERIAL: BUCKET
+      DISPLAY-NAME: "&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ʙᴜᴄᴋᴇᴛ"
+      LORE: ["&7Drains 27 Water At Once", "&8Duration: 24h (Live Timer)"]
+      PRICE: 30
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      MAX-QUANTITY: 1
+      COMMANDS: ["economycore amethyst {player} BUCKET 86400"]
+      SLOT: 14
+      PAGE: 2
+    BOOSTER:
+      MATERIAL: AMETHYST_SHARD
+      DISPLAY-NAME: "&#A303F9ѕʜᴀʀᴅ ʙᴏᴏѕᴛᴇʀ"
+      LORE: ["&74x Shard Production for 24h", "&8Duration: 24h (Live Timer)"]
+      PRICE: 35
+      CURRENCY: SHARD
+      GIVE-ITEM: false
+      MAX-QUANTITY: 1
+      COMMANDS: ["economycore amethyst {player} BOOSTER 86400"]
+      SLOT: 15
+      PAGE: 2
+
+  BLOCKS:
+    STONE: { MATERIAL: STONE, PRICE: 750, AMOUNT: 64, SLOT: 10, PAGE: 1 }
+    COBBLESTONE: { MATERIAL: COBBLESTONE, PRICE: 400, AMOUNT: 64, SLOT: 11, PAGE: 1 }
+    DIRT: { MATERIAL: DIRT, PRICE: 400, AMOUNT: 64, SLOT: 12, PAGE: 1 }
+    OAK_LOG: { MATERIAL: OAK_LOG, PRICE: 1500, AMOUNT: 32, SLOT: 13, PAGE: 1 }
+    GLASS: { MATERIAL: GLASS, PRICE: 750, AMOUNT: 32, SLOT: 14, PAGE: 1 }
+    SAND: { MATERIAL: SAND, PRICE: 400, AMOUNT: 32, SLOT: 15, PAGE: 1 }
+    GRAVEL: { MATERIAL: GRAVEL, PRICE: 400, AMOUNT: 32, SLOT: 16, PAGE: 1 }

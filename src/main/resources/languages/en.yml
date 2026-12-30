@@ -1,0 +1,383 @@
+META:
+  NAME: "English"
+
+GENERAL:
+  NO-PERMISSION: "&cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪѕѕɪᴏɴ ᴛᴏ ᴅᴏ ᴛʜɪѕ."
+
+LANGUAGE:
+  CHANGED: "&aʟᴀɴɢᴜᴀɢᴇ ᴄʜᴀɴɢᴇᴅ ᴛᴏ &b{language}&a."
+
+SCOREBOARD:
+  MONEY: "ᴍᴏɴᴇʏ"
+  SHARDS: "ѕʜᴀʀᴅѕ"
+  KILLS: "ᴋɪʟʟѕ"
+  DEATHS: "ᴅᴇᴀᴛʜѕ"
+  KEYALL: "ᴋᴇʏᴀʟʟ"
+  PLAYTIME: "ᴘʟᴀʏᴛɪᴍᴇ"
+  TEAM: "ᴛᴇᴀᴍ"
+  BOOSTER: "ʙᴏᴏѕᴛᴇʀ"
+
+GUI:
+  CANCEL: "ᴄᴀɴᴄᴇʟ"
+  CONFIRM: "ᴄᴏɴꜰɪʀᴍ"
+  CLICK-CANCEL: "&fᴄʟɪᴄᴋ ᴛᴏ ᴄᴀɴᴄᴇʟ"
+  CLICK-CONFIRM: "&fᴄʟɪᴄᴋ ᴛᴏ ᴄᴏɴꜰɪʀᴍ"
+  BACK: "ʙᴀᴄᴋ"
+  NEXT: "ɴᴇxᴛ"
+  ACTIVE: "&aᴀᴄᴛɪᴠᴇ"
+  CLICK-SELECT: "&fᴄʟɪᴄᴋ ᴛᴏ ѕᴇʟᴇᴄᴛ"
+  CLICK-CLAIM: "&aᴄʟɪᴄᴋ ᴛᴏ ᴄʟᴀɪᴍ"
+  CLAIM-EMPTY: "&7ɴᴏ ɪᴛᴇᴍѕ ᴛᴏ ᴄʟᴀɪᴍ"
+  CURRENTLY: "&fᴄᴜʀʀᴇɴᴛʟʏ: {state}"
+  SORT: "&aѕᴏʀᴛ: &f{mode}"
+  CLICK-SORT: "&7ᴄʟɪᴄᴋ ᴛᴏ ᴄʏᴄʟᴇ ѕᴏʀᴛ"
+  CATEGORY: "&#6BF18Dᴄᴀᴛᴇɢᴏʀʏ: &f{category}"
+  CLICK-CATEGORY: "&7ᴄʟɪᴄᴋ ᴛᴏ ᴄʏᴄʟᴇ ᴄᴀᴛᴇɢᴏʀʏ"
+  SEARCH: "&#6BF18Dѕᴇᴀʀᴄʜ"
+  SEARCH-ALL: "&7ᴄᴜʀʀᴇɴᴛ: ᴀʟʟ"
+  SEARCH-FILTER: "&7ꜰɪʟᴛᴇʀ: &b{filter}"
+  SELL-TITLE: "&8ᴘʟᴀᴄᴇ ɪᴛᴇᴍѕ ɪɴ ʜᴇʀᴇ ᴛᴏ ѕᴇʟʟ"
+  SELL-MULTI-TITLE: "&8ѕᴇʟʟ ᴍᴜʟᴛɪᴘʟɪᴇʀѕ"
+  SELL-HISTORY-TITLE: "&8ѕᴇʟʟ ʜɪѕᴛᴏʀʏ"
+  WORTH-TITLE: "&8ɪᴛᴇᴍ ᴘʀɪᴄᴇѕ"
+  SHOP-TITLE: "&8ѕʜᴏᴘ"
+  CONFIRM-TITLE: "&8ᴄᴏɴꜰɪʀᴍᴀᴛɪᴏɴ ᴍᴇɴᴜ"
+  BILLFORD-TITLE: "&8ʙɪʟʟꜰᴏʀᴅ"
+  AUCTION-TITLE: "&8ᴀᴜᴄᴛɪᴏɴ ʜᴏᴜѕᴇ"
+  AH-MINE-TITLE: "&8ᴍʏ ʟɪѕᴛɪɴɢѕ"
+  AH-EMPTY: "&7ɴᴏ ᴀᴜᴄᴛɪᴏɴ ʟɪѕᴛɪɴɢѕ"
+  AH-EMPTY-LORE: "&8ᴜѕᴇ /ᴀʜ ѕᴇʟʟ <ᴘʀɪᴄᴇ> ᴛᴏ ʟɪѕᴛ ᴀɴ ɪᴛᴇᴍ"
+  AH-PRICE: "&7ᴘʀɪᴄᴇ: &a${price}"
+  AH-SELLER: "&7ѕᴇʟʟᴇʀ: &b{seller}"
+  AH-EXPIRES: "&7ᴇxᴘɪʀᴇѕ: &e{time}"
+  AH-CLICK-CANCEL: "&cᴄʟɪᴄᴋ ᴛᴏ ᴄᴀɴᴄᴇʟ"
+  AH-CLICK-BUY: "&aᴄʟɪᴄᴋ ᴛᴏ ʙᴜʏ"
+  AH-MY-LISTINGS: "&#6BF18Dᴍʏ ʟɪѕᴛɪɴɢѕ"
+  AH-ALL-LISTINGS: "&aᴀʟʟ ʟɪѕᴛɪɴɢѕ"
+  AH-ACTIVE-COUNT: "&7ᴀᴄᴛɪᴠᴇ: &b{count}"
+  AH-CLAIM-BOX: "&#A303F9ᴄʟᴀɪᴍ ʙᴏx"
+  AH-CLAIM-LORE: "&7ᴄʟᴀɪᴍ ᴇxᴘɪʀᴇᴅ/ʀᴇᴛᴜʀɴᴇᴅ ɪᴛᴇᴍѕ"
+  ORDERS-TITLE: "&8ʙᴜʏ ᴏʀᴅᴇʀѕ"
+  MY-ORDERS-TITLE: "&8ᴍʏ ᴏʀᴅᴇʀѕ"
+  ORDERS-EMPTY: "&7ɴᴏ ᴀᴄᴛɪᴠᴇ ʙᴜʏ ᴏʀᴅᴇʀѕ"
+  MY-ORDERS-EMPTY: "&7ʏᴏᴜ ʜᴀᴠᴇ ɴᴏ ʙᴜʏ ᴏʀᴅᴇʀѕ"
+  ORDERS-BUYER: "&7ʙᴜʏᴇʀ: &b{buyer}"
+  ORDERS-FILLED: "&7ꜰɪʟʟᴇᴅ: &a{filled}&8/&f{total}"
+  ORDERS-PRICE: "&7ᴘʀɪᴄᴇ/ɪᴛᴇᴍ: &a${price}"
+  ORDERS-REMAINING: "&7ʀᴇᴍᴀɪɴɪɴɢ: &e{remaining}"
+  ORDERS-REFUNDABLE: "&7ʀᴇꜰᴜɴᴅᴀʙʟᴇ: &a${amount}"
+  ORDERS-CLICK-CANCEL: "&cʟᴇꜰᴛ-ᴄʟɪᴄᴋ ᴛᴏ ᴄᴀɴᴄᴇʟ & ʀᴇꜰᴜɴᴅ"
+  ORDERS-RIGHT-CLAIM: "&bʀɪɢʜᴛ-ᴄʟɪᴄᴋ ᴛᴏ ᴄʟᴀɪᴍ ᴅᴇʟɪᴠᴇʀɪᴇѕ"
+  ORDERS-CLICK-DELIVER: "&aᴄʟɪᴄᴋ ᴛᴏ ᴅᴇʟɪᴠᴇʀ ꜰʀᴏᴍ ɪɴᴠᴇɴᴛᴏʀʏ"
+  ORDERS-MINE: "&#6BF18Dᴍʏ ᴏʀᴅᴇʀѕ"
+  ORDERS-ALL: "&aᴀʟʟ ᴏʀᴅᴇʀѕ"
+  ORDERS-ACTIVE-COUNT: "&7ᴀᴄᴛɪᴠᴇ: &b{count}"
+  ORDERS-CREATE: "&#00FC00ᴄʀᴇᴀᴛᴇ ᴏʀᴅᴇʀ"
+  ORDERS-CREATE-LORE: "&7ᴄʟɪᴄᴋ ᴛᴏ ѕᴜɢɢᴇѕᴛ /ᴏʀᴅᴇʀѕ ᴄʀᴇᴀᴛᴇ"
+  ORDERS-CLAIM: "&#A303F9ᴄʟᴀɪᴍ ᴅᴇʟɪᴠᴇʀɪᴇѕ"
+  ORDERS-CLAIM-LORE: "&7ᴄʟᴀɪᴍ ᴅᴇʟɪᴠᴇʀᴇᴅ ɪᴛᴇᴍѕ"
+  CLAIM-TITLE: "&8ᴄʟᴀɪᴍ ʙᴏx"
+  TEAM-TITLE: "&8ᴛᴇᴀᴍ"
+  TEAM-EDIT-TITLE: "&8ᴇᴅɪᴛ {player}"
+  TEAM-DISBAND-TITLE: "&8ᴄᴏɴꜰɪʀᴍ ᴅɪѕʙᴀɴᴅ"
+  TEAM-CLICK-EDIT: "&fᴄʟɪᴄᴋ ᴛᴏ ᴇᴅɪᴛ"
+  TEAM-INFO: "&#6BF18Dᴛᴇᴀᴍ {team}"
+  TEAM-REFRESH: "&fᴄʟɪᴄᴋ ᴛᴏ ʀᴇꜰʀᴇѕʜ"
+  TEAM-MEMBERS: "&7ᴍᴇᴍʙᴇʀѕ: {count}/{max}"
+  TEAM-HOME: "&#6BF18Dᴛᴇᴀᴍ ʜᴏᴍᴇ"
+  TEAM-HOME-SET-LORE: "&aᴄʟɪᴄᴋ ᴛᴏ ѕᴇᴛ ᴛᴇᴀᴍ ʜᴏᴍᴇ ʜᴇʀᴇ"
+  TEAM-HOME-TP-LORE: "&fʟᴇꜰᴛ-ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ"
+  TEAM-HOME-UPDATE-LORE: "&7ʀɪɢʜᴛ-ᴄʟɪᴄᴋ ᴛᴏ ᴜᴘᴅᴀᴛᴇ ʟᴏᴄᴀᴛɪᴏɴ"
+  TEAM-PVP: "&#6BF18Dᴘᴠᴘ"
+  TEAM-KICK: "&#FC0000ᴋɪᴄᴋ"
+  TEAM-KICK-LORE: "&fᴄʟɪᴄᴋ ᴛᴏ ᴋɪᴄᴋ {player}"
+  TEAM-DISBAND: "&#FC0000ᴅɪѕʙᴀɴᴅ ᴛᴇᴀᴍ"
+  TEAM-DISBAND-LORE: "&7ᴄʟɪᴄᴋ ᴛᴏ ᴅɪѕʙᴀɴᴅ ʏᴏᴜʀ ᴛᴇᴀᴍ"
+  TEAM-LEAVE: "&#FC0000ʟᴇᴀᴠᴇ ᴛᴇᴀᴍ"
+  TEAM-LEAVE-LORE: "&7ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴀᴠᴇ ʏᴏᴜʀ ᴛᴇᴀᴍ"
+  HOMES-TITLE: "&8ʜᴏᴍᴇѕ"
+  HOME-NO-PERM: "&cɴᴏ ᴘᴇʀᴍɪѕѕɪᴏɴ"
+  HOME-NUM: "&bʜᴏᴍᴇ {num}"
+  HOME-UNSET: "&7ɴᴏ ʜᴏᴍᴇ ѕᴇᴛ"
+  HOME-NEED-RANK: "&fʜɪɢʜᴇʀ ʀᴀɴᴋ ʀᴇǫᴜɪʀᴇᴅ"
+  HOME-CLICK-TP: "&fᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ"
+  HOME-CLICK-RENAME: "&7ʀɪɢʜᴛ-ᴄʟɪᴄᴋ ᴛᴏ ʀᴇɴᴀᴍᴇ"
+  HOME-CLICK-SET: "&fᴄʟɪᴄᴋ ᴛᴏ ѕᴇᴛ ʜᴏᴍᴇ"
+  HOME-CLICK-DELETE: "&cᴄʟɪᴄᴋ ᴛᴏ ᴅᴇʟᴇᴛᴇ"
+  BOUNTY-CONFIRM-TITLE: "&8ᴄᴏɴꜰɪʀᴍ ʙᴏᴜɴᴛʏ"
+  SETTINGS-TITLE: "&8ѕᴇᴛᴛɪɴɢѕ"
+  LANGUAGE-TITLE: "&8ʟᴀɴɢᴜᴀɢᴇ"
+  LANGUAGE-BUTTON: "ʟᴀɴɢᴜᴀɢᴇ"
+  LANGUAGE-CURRENT: "&7ᴄᴜʀʀᴇɴᴛ: &b{lang}"
+  LANGUAGE-LORE: "&fᴄʟɪᴄᴋ ᴛᴏ ᴄʜᴀɴɢᴇ ʟᴀɴɢᴜᴀɢᴇ"
+  STATS-TITLE: "&8{player} ѕᴛᴀᴛѕ"
+  LEADERBOARDS-TITLE: "&8ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅѕ"
+  LB-VIEW: "&fᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ"
+  LB-EMPTY: "&7ɴᴏ ᴅᴀᴛᴀ ʏᴇᴛ"
+  BOUNTIES-TITLE: "&8ʙᴏᴜɴᴛɪᴇѕ"
+  BOUNTIES-EMPTY: "&7ɴᴏ ᴀᴄᴛɪᴠᴇ ʙᴏᴜɴᴛɪᴇѕ"
+  BOUNTY-VALUE: "&fʙᴏᴜɴᴛʏ: &a${price}"
+  RTP-TITLE: "&8ʀᴀɴᴅᴏᴍ ᴛᴇʟᴇᴘᴏʀᴛ"
+  AFK-TITLE: "&8ᴀꜰᴋ ᴀʀᴇᴀѕ"
+  SPAWN-TITLE: "&8ѕᴘᴀᴡɴ ᴀʀᴇᴀѕ"
+  INFO-TITLE: "&8ѕᴇʀᴠᴇʀ ɪɴꜰᴏ"
+  INFO-CORE: "&7ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴇᴄᴏɴᴏᴍʏ ѕᴍᴘ"
+  RULES-TITLE: "&8ʀᴜʟᴇѕ"
+  MEDIA-TITLE: "&8ᴍᴇᴅɪᴀ ʀᴀɴᴋ"
+
+SETTINGS_NAMES:
+  PAY_ALERTS: "&#6BF18Dᴘᴀʏ ᴀʟᴇʀᴛѕ"
+  HOTBAR_MESSAGES: "&#6BF18Dʜᴏᴛʙᴀʀ ᴍᴇѕѕᴀɢᴇѕ"
+  CLEAR_ENTITIES_MESSAGES: "&#6BF18Dᴄʟᴇᴀʀʟᴀɢ ᴍᴇѕѕᴀɢᴇѕ"
+  BOUNTY_ALERTS: "&#6BF18Dʙᴏᴜɴᴛʏ ᴀʟᴇʀᴛѕ"
+  CHAINMAIL_ON_RESPAWN: "&#6BF18Dᴄʜᴀɪɴᴍᴀɪʟ ᴏɴ ʀᴇѕᴘᴀᴡɴ"
+  SCOREBOARD_VISIBILITY: "&#6BF18Dѕᴄᴏʀᴇʙᴏᴀʀᴅ ᴠɪѕɪʙɪʟɪᴛʏ"
+  TPA_CONFIRM_MENUS: "&#6BF18Dᴛᴘᴀ ᴄᴏɴꜰɪʀᴍ ᴍᴇɴᴜѕ"
+  LUNAR_TEAMMATES: "&#6BF18Dʟᴜɴᴀʀ ᴛᴇᴀᴍᴍᴀᴛᴇѕ"
+  TPA_REQUESTS: "&#6BF18Dᴛᴘᴀ ʀᴇǫᴜᴇѕᴛѕ"
+  TPA_HERE_REQUESTS: "&#6BF18Dᴛᴘᴀʜᴇʀᴇ ʀᴇǫᴜᴇѕᴛѕ"
+  TEAM_INVITES: "&#6BF18Dᴛᴇᴀᴍ ɪɴᴠɪᴛᴇѕ"
+  PAYMENTS: "&#6BF18Dᴘᴀʏᴍᴇɴᴛѕ"
+  TEAM_CHAT: "&#6BF18Dᴛᴇᴀᴍ ᴄʜᴀᴛ"
+  DISABLE_MOB_SPAWN: "&#6BF18Dᴅɪѕᴀʙʟᴇ ᴍᴏʙ ѕᴘᴀᴡɴѕ"
+  DISABLE_PHANTOM_SPAWN: "&#6BF18Dᴅɪѕᴀʙʟᴇ ᴘʜᴀɴᴛᴏᴍѕ"
+  PAY_CONFIRM_MENUS: "&#6BF18Dᴘᴀʏ ᴄᴏɴꜰɪʀᴍ ᴍᴇɴᴜѕ"
+  TP_AUTO: "&#6BF18Dᴛᴘ ᴀᴜᴛᴏ"
+  FAST_CRYSTALS: "&#6BF18Dꜰᴀѕᴛ ᴄʀʏѕᴛᴀʟѕ"
+  WORTH_DISPLAY: "&#6BF18Dᴡᴏʀᴛʜ ᴅɪѕᴘʟᴀʏ"
+  TOTEM_PARTICLES: "&#6BF18Dᴛᴏᴛᴇᴍ ᴘᴀʀᴛɪᴄʟᴇѕ"
+  DESTROY_PEARL_ON_DEATH: "&#6BF18Dᴅᴇѕᴛʀᴏʏ ᴘᴇᴀʀʟ ᴏɴ ᴅᴇᴀᴛʜ"
+  SELL_SHULKERS: "&#6BF18Dѕᴇʟʟ ѕʜᴜʟᴋᴇʀѕ"
+
+STATS_NAMES:
+  MONEY: "&#6BF18Dᴍᴏɴᴇʏ"
+  SHARDS: "&#A303F9ѕʜᴀʀᴅѕ"
+  KILLS: "&#FC0000ᴋɪʟʟѕ"
+  DEATHS: "&#F97603ᴅᴇᴀᴛʜѕ"
+  PLAYTIME: "&#FCE300ᴘʟᴀʏᴛɪᴍᴇ"
+  BLOCKS_PLACED: "&#6BF18Dʙʟᴏᴄᴋѕ ᴘʟᴀᴄᴇᴅ"
+  BLOCKS_BROKEN: "&#6BF18Dʙʟᴏᴄᴋѕ ʙʀᴏᴋᴇɴ"
+  MOBS_KILLED: "&#6BF18Dᴍᴏʙѕ ᴋɪʟʟᴇᴅ"
+  KILL_STREAK: "&#6BF18Dᴋɪʟʟ ѕᴛʀᴇᴀᴋ"
+  HIGHEST_KILL_STREAK: "&#6BF18Dʜɪɢʜᴇѕᴛ ѕᴛʀᴇᴀᴋ"
+  MONEY_SPENT: "&#6BF18Dᴍᴏɴᴇʏ ѕᴘᴇɴᴛ"
+  MONEY_MADE: "&#6BF18Dᴍᴏɴᴇʏ ᴍᴀᴅᴇ"
+
+TEAM:
+  NO-TEAM: "&cYou don't have a team. Type /team create (name) to create a team."
+  ALREADY-EXISTS: "&cThis team name is already taken."
+  TEAM-CREATED: "&aTeam created."
+  TEAM-DISBANDED: "&7Team disbanded."
+  ALREADY-IN-TEAM: "&cYou are already in a team."
+  NOT-LEADER: "&cYou do not have permission in your team."
+  PLAYER-NO-INVITES: "&cThis player does not accept invitations."
+  PLAYER-IN-TEAM: "&c{player} is already in a team."
+  TEAM-FULL: "&cTeam has reached the maximum members."
+  INVITE-SENT: "&eYou have invited &a{player} &eto join the team."
+  NO-PENDING-INVITES: "&cYou have no pending invites for &6{team}&c."
+  JOIN-SUCCESS: "&aYou have joined &e{team}&a."
+  CANT-EDIT-SELF: "&cYou can't do this to yourself!"
+  KICK-SUCCESS: "&aSuccessfully kicked &7({player})."
+  TEAM-CHAT-ENABLED: "&7You enabled team chat."
+  TEAM-CHAT-DISABLED: "&7You disabled team chat."
+  TEAM-HOME-SET: "&aTeam home set!"
+  TEAM-NOT-EXIST: "&cUser/team does not exist."
+  RESTRICTED-NAME: "&cThis team name is not allowed."
+  INVITED-TO-JOIN: "&7You have been invited to join the &a{team}&7 team!"
+  CLICK-TO-JOIN: "&b[Click to join]"
+  HOVER-JOIN: "&eClick to join {team}."
+  JOINED-BROADCAST: "&a{player} &ehas joined the team."
+  SEARCH-PROMPT: "&7Type a player name in chat to search (or 'clear'):"
+
+TPAUTO:
+  ENABLED: "&7You turned on tpauto."
+  DISABLED: "&7You turned off tpauto."
+  ACTIONBAR: "&aYou have tpauto on."
+
+PHANTOM:
+  ENABLED: "&7You disabled phantoms spawning close to you."
+  DISABLED: "&7You enabled phantoms spawning close to you."
+
+CLEAR-LAG:
+  COUNTDOWN: "&7Entities will be removed in &b{seconds} &7seconds."
+  SUCCESS: "&7Total of &b{total} &7entities have been cleared."
+
+TELEPORT:
+  SUCCESS: "&7You have been teleported successfully."
+  COUNTDOWN: "&7Teleporting in &b{seconds}&7 seconds."
+  CANCELED: "&cTeleport canceled because you moved."
+
+RTP:
+  WORLD-DENIED: "&cRandom teleport is disabled in this world."
+  COOLDOWN: "&cPlease wait &b{seconds}s &cbefore using RTP again."
+  WARMUP: "&7Random teleporting in &b{seconds}s&7... don't move!"
+  READY: "&aʀᴇᴀᴅʏ"
+  QUEUE-FULL: "&cToo many players are teleporting right now. Try again."
+  FAILED: "&cCould not find a safe location. Please try again."
+  SUCCESS: "&7Teleported to &b{world} &7(&a{x}&7, &a{y}&7, &a{z}&7)."
+
+AFK:
+  NO-AREAS: "&cNo AFK areas are set up yet. Admins can use /setafkarena [name] [radius]."
+  MOVED-FROM-SPAWN: "&7You have been moved to the AFK area for being inactive in spawn."
+
+KEYALL:
+  COUNTDOWN: "&7Next Keyall in &#00A4FC{time}"
+
+COMBAT:
+  STASIS-BLOCKED: "&cYou cannot use an Ender Pearl stasis chamber while in combat!"
+  ITEM-BLOCKED: "&cYou cannot use this item while in combat!"
+
+SHARD-BOOSTER:
+  ACTIVATED: "&aYou have activated your &5Shard Booster &afor 24h."
+  ALREADY-ACTIVATED: "&cYou already have an active Shard Booster."
+  EXPIRED: "&cYour shard booster has expired."
+
+SELL-MULTIPLIER:
+  LEVEL-UP:
+    - ""
+    - "&#6BF18Dѕᴇʟʟ ᴍᴜʟᴛɪᴘʟɪᴇʀ"
+    - "&7Your sell multiplier for &#6BF18D{category} &7has leveled up!"
+    - "&7New Level: &#6BF18D{level} &8| &7New Multiplier: &#6BF18D{multiplier}x"
+    - ""
+
+TPA:
+  INVITE-SENT: "&eʏᴏᴜ ʜᴀᴠᴇ ɪɴᴠɪᴛᴇᴅ &a{player} &eᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ."
+  INVITE-HERE-SENT: "&eʏᴏᴜ ʜᴀᴠᴇ ɪɴᴠɪᴛᴇᴅ &a{player} &eᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ʏᴏᴜ."
+  ALREADY-SENT: "&cYou have already sent a request to &6{player}."
+  REQUEST-RECEIVED: "&e[&d&lᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ&e] &eʏᴏᴜ ʜᴀᴠᴇ ᴀ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &a&l{player}&e. &a&l(ᴄʟɪᴄᴋ ᴛᴏ ᴀᴄᴄᴇᴘᴛ)"
+  REQUEST-HERE-RECEIVED: "&e[&d&lᴛᴘᴀʜᴇʀᴇ ʀᴇǫᴜᴇѕᴛ&e] &eʏᴏᴜ ʜᴀᴠᴇ ᴀ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &a&l{player}&e ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ᴛʜᴇᴍ. &a&l(ᴄʟɪᴄᴋ ᴛᴏ ᴀᴄᴄᴇᴘᴛ)"
+  CLICK-ACCEPT-HOVER: "&aClick to accept request from {player}"
+  NO-REQUEST: "&cʏᴏᴜ ʜᴀᴠᴇ ɴᴏ ᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &a{player}."
+  NO-PENDING-REQUEST: "&cYou have no pending teleport requests."
+  NO-SENT-REQUESTS: "&cThis teleport request does not exist."
+  CANCELLED-REQUESTS: "&7You canceled your tpa requests."
+  REQUEST-CANCELLED-TARGET: "&7{player} canceled their teleport request."
+  DENIED: "&cYou denied the teleport request from &b{player}."
+  YOUR-REQUEST-DENIED: "&c{player} denied your teleport request."
+  TARGET-OFFLINE: "&cTeleport canceled because the target player is no longer online."
+  ACCEPTED: "&aʏᴏᴜ ʜᴀᴠᴇ ᴀᴄᴄᴇᴘᴛᴇᴅ ᴛʜᴇ ᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &a{player}."
+  ACCEPTED-HERE: "&aʏᴏᴜ ʜᴀᴠᴇ ᴀᴄᴄᴇᴘᴛᴇᴅ ᴛʜᴇ ᴛᴘᴀʜᴇʀᴇ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &a{player}."
+  YOUR-REQUEST-ACCEPTED: "&a{player} ʜᴀѕ ᴀᴄᴄᴇᴘᴛᴇᴅ ʏᴏᴜʀ ᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ."
+  YOUR-REQUEST-HERE-ACCEPTED: "&a{player} ʜᴀѕ ᴀᴄᴄᴇᴘᴛᴇᴅ ʏᴏᴜʀ ᴛᴘᴀʜᴇʀᴇ ʀᴇǫᴜᴇѕᴛ."
+  CANNOT-INVITE-YOURSELF: "&cYou cannot invite yourself!"
+  NOT-ACCEPTING-REQUESTS: "&cThis player is not accepting requests."
+
+HOME:
+  SET: "&aHome set."
+  DELETED: "&7Home deleted."
+  RENAME-PROMPT: "&7Type the new home name in chat:"
+  RENAME-SUCCESS: "&7You renamed your home to &b{name}&7."
+  NO-PERMISSION: "&cYou do not have permission to access this home slot."
+  WORLD-RESTRICTED: "&cYou cannot set a home in this world."
+  RESTRICTED-AREA: "&cYou cannot set a home here."
+
+WORTH:
+  HAND-ITEM: "&b{amount} {item} &7is worth &a${total}"
+  NO-SELLABLE: "&cThis item is not sellable."
+
+BOUNTY:
+  NEW: "&aA new bounty of ${price} has been placed on {player}!"
+  INCREASED: "&aThe bounty for {player} has been increased by ${price}!"
+  ALERT: "&aYou have a new bounty from {who} for ${price}."
+  CLAIM-SUCCESS: "&7You received &b${amount}&7 for killing &c{player}&7."
+  PLAYER-HAS-BOUNTY: "&b{player} &7has a bounty of &c${amount}&7."
+  NO-BOUNTY: "&c{player} does not have an active bounty."
+  PLAYER-NOT-EXIST: "&cThat player does not exist."
+  CANT-SELF-BOUNTY: "&cYou can't bounty yourself."
+  MINIMUM-PRICE: "&cMinimum price is $1.00."
+
+BILLFORD:
+  REQUIRED-CONTENTS: "&cYou do not have all required fresh items."
+  FULL-INVENTORY: "&cYour inventory is full!"
+  TRADE-COMPLETED: "&aTrade completed! You received your reward."
+
+PURCHASE:
+  SUCCESS-MONEY: "&7You bought &e{quantity} {item}&7 for &a${amount}"
+  SUCCESS-SHARDS: "&7You bought &e{item}&7 for &5{amount} shards"
+  NO-MONEY: "&cʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴇɴᴏᴜɢʜ ᴍᴏɴᴇʏ."
+  NO-SHARDS: "&cʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴇɴᴏᴜɢʜ ѕʜᴀʀᴅѕ."
+  FULL-INVENTORY: "&cʏᴏᴜʀ ɪɴᴠᴇɴᴛᴏʀʏ ɪѕ ꜰᴜʟʟ."
+
+AUCTION:
+  HOLD-ITEM: "&cHold an item in your hand to list it."
+  INVALID-PRICE: "&cPrice must be between ${min} and ${max}."
+  LIMIT-REACHED: "&cYou reached your auction limit ({limit})."
+  LISTED: "&aItem listed on Auction House for &e${price}&a."
+  NOT-FOUND: "&cAuction listing not found."
+  BOUGHT: "&aBought &e{item}&a from &b{seller}&a for &e${price}&a."
+  SOLD: "&aYour &e{item}&a was sold to &b{buyer}&a for &e${price}&a!"
+  CANCELLED: "&7Auction listing cancelled."
+  SEARCH-PROMPT: "&7Type an item or seller name in chat to search (or 'clear'):"
+
+ORDERS:
+  INVALID-ORDER: "&cInvalid order. Use /orders create <material> <amount> <price>."
+  LIMIT-REACHED: "&cYou reached your order limit ({limit})."
+  CREATED: "&aCreated buy order for &b{amount}x {item}&a at &e${price}&a each (total &e${total}&a)."
+  NOT-FOUND: "&cBuy order not found or completed."
+  NO-ITEMS: "&cYou don't have any fresh &b{item}&c to deliver."
+  DELIVERED: "&aDelivered &b{amount}x {item}&a and earned &e${payout}&a!"
+  RECEIVED: "&b{player}&a delivered &b{amount}x {item}&a to your buy order! Use /orders claim."
+  CANCELLED: "&7Order cancelled. Refunded &a${refund}&7."
+  CREATE-SUGGEST: "&a[Click here to suggest: &f/orders create DIAMOND 64 150&a]"
+
+BALANCE:
+  YOUR-BALANCE: "&7You have &a${amount}&7."
+  OTHER-BALANCE: "&b{player} &7has &a${amount}&7."
+  YOUR-SHARDS: "&7Your shards: &#A303F9{amount}"
+  OTHER-SHARDS: "&7{player}'s shards: &#A303F9{amount}"
+  PAY:
+    CANT-PAY-SELF: "&cYou cannot pay yourself."
+    INVALID-AMOUNT: "&cInvalid amount format (e.g. 100K, 1.5M, 2B)."
+    NOT-ENOUGH-MONEY: "&cYou don't have enough money."
+    SUCCESS-SENDER: "&7You paid &b{player} &a${amount}&7."
+    SUCCESS-RECEIVER: "&7You received &a${amount}&7 from &b{player}&7."
+    TARGET-DISABLED-PAYMENTS: "&cThis player has payments disabled."
+
+SHARD_PAY:
+  NOT-ENOUGH-SHARDS: "&cYou don't have enough shards."
+  SUCCESS-SENDER: "&7You paid &b{player} &#A303F9{amount}&7 shards."
+
+FINDPLAYER:
+  AFK: "&7{player} is in &#A303F9ᴀꜰᴋ"
+  SPAWN: "&7{player} is in &bѕᴘᴀᴡɴ"
+  OVERWORLD: "&7{player} is in &bᴏᴠᴇʀᴡᴏʀʟᴅ"
+  NETHER: "&7{player} is in &bɴᴇᴛʜᴇʀ"
+  THE_END: "&7{player} is in &bᴇɴᴅ"
+
+AMETHYST:
+  EXPIRED: "&cYour Amethyst tool has expired."
+  INVENTORY-EXPIRED: "&cOne or more of your Amethyst tools have expired!"
+  ENDERCHEST-EXPIRED: "&cSome Amethyst tools in your enderchest have expired!"
+
+COMMANDS:
+  NO-PLAYERS-FOUND: "&cThis player was not found."
+
+RULES:
+  SERVER:
+    - "&#00A4FC● &fNo hacking, X-Ray, or unfair modifications"
+    - "&#00A4FC● &fNo duping or exploiting bugs"
+    - "&#00A4FC● &fRespect staff decisions"
+  CHAT:
+    - "&#00A4FC● &fBe respectful to all players"
+    - "&#00A4FC● &fNo spam, ads, or toxicity"
+
+MEDIA:
+  LORE:
+    - "&dRequirements: (only one needed)"
+    - "&d- &f25 average viewers on Stream"
+    - "&d- &f5k views on a YouTube Video"
+    - "&d- &f25k views on a TikTok"
+
+SOCIAL:
+  DISCORD:
+    - ""
+    - "&fJoin our Discord: &#6BF18Ddiscord.gg/yourserver"
+    - ""
+  TWITTER:
+    - ""
+    - "&fFollow us on X: &#6BF18D@YourServer"
+    - ""
+  STORE:
+    - ""
+    - "&fVisit our store: &#6BF18Dstore.yourserver.com"
+    - ""

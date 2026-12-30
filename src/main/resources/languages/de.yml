@@ -1,0 +1,59 @@
+META:
+  NAME: "Deutsch (German)"
+
+GENERAL:
+  NO-PERMISSION: "&cDu hast keine Berechtigung dafür."
+
+LANGUAGE:
+  CHANGED: "&aSprache geändert zu &b{language}&a."
+
+SCOREBOARD:
+  MONEY: "Geld"
+  SHARDS: "Shards"
+  KILLS: "Kills"
+  DEATHS: "Tode"
+  KEYALL: "Keyall"
+  PLAYTIME: "Spielzeit"
+  TEAM: "Team"
+  BOOSTER: "Booster"
+
+GUI:
+  CANCEL: "Abbrechen"
+  CONFIRM: "Bestätigen"
+  CLICK-CANCEL: "&fKlicken zum Abbrechen"
+  CLICK-CONFIRM: "&fKlicken zum Bestätigen"
+  BACK: "Zurück"
+  NEXT: "Weiter"
+  SELL-TITLE: "&8Items hier ablegen zum Verkaufen"
+  SELL-MULTI-TITLE: "&8Verkaufs-Multiplikatoren"
+  SELL-HISTORY-TITLE: "&8Verkaufsverlauf"
+  WORTH-TITLE: "&8Item-Preise"
+  SHOP-TITLE: "&8Shop"
+  CONFIRM-TITLE: "&8Bestätigung"
+  BILLFORD-TITLE: "&8Billford"
+  AUCTION-TITLE: "&8Auktionshaus"
+  AH-MINE-TITLE: "&8Meine Angebote"
+  ORDERS-TITLE: "&8Kaufaufträge"
+  CLAIM-TITLE: "&8Abholbox"
+  TEAM-TITLE: "&8Team"
+  HOMES-TITLE: "&8Homes"
+  SETTINGS-TITLE: "&8Einstellungen"
+  LANGUAGE-TITLE: "&8Sprache"
+  LANGUAGE-BUTTON: "Sprache"
+  LEADERBOARDS-TITLE: "&8Bestenlisten"
+  BOUNTIES-TITLE: "&8Kopfgelder"
+  RTP-TITLE: "&8Zufälliger Teleport"
+  AFK-TITLE: "&8AFK-Bereiche"
+  SPAWN-TITLE: "&8Spawn-Bereiche"
+  INFO-TITLE: "&8Server-Info"
+  RULES-TITLE: "&8Regeln"
+  MEDIA-TITLE: "&8Media-Rang"
+
+BALANCE:
+  YOUR-BALANCE: "&7Dein Guthaben: &a${amount}"
+  OTHER-BALANCE: "&7Guthaben von &b{player}&7: &a${amount}"
+  YOUR-SHARDS: "&7Deine Shards: &#A303F9{amount}"
+  OTHER-SHARDS: "&7Shards von {player}: &#A303F9{amount}"
+
+COMMANDS:
+  NO-PLAYERS-FOUND: "&cSpieler nicht gefunden."

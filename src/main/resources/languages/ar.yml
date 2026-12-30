@@ -1,0 +1,59 @@
+META:
+  NAME: "العربية (Arabic)"
+
+GENERAL:
+  NO-PERMISSION: "&cليس لديك صلاحية للقيام بذلك."
+
+LANGUAGE:
+  CHANGED: "&aتم تغيير اللغة إلى &b{language}&a."
+
+SCOREBOARD:
+  MONEY: "الرصيد"
+  SHARDS: "الشاردز"
+  KILLS: "القتلى"
+  DEATHS: "الوفيات"
+  KEYALL: "المفاتيح"
+  PLAYTIME: "وقت اللعب"
+  TEAM: "الفريق"
+  BOOSTER: "المعزز"
+
+GUI:
+  CANCEL: "إلغاء"
+  CONFIRM: "تأكيد"
+  CLICK-CANCEL: "&fانقر للإلغاء"
+  CLICK-CONFIRM: "&fانقر للتأكيد"
+  BACK: "رجوع"
+  NEXT: "التالي"
+  SELL-TITLE: "&8ضع الأغراض هنا للبيع"
+  SELL-MULTI-TITLE: "&8مضاعفات البيع"
+  SELL-HISTORY-TITLE: "&8سجل المبيعات"
+  WORTH-TITLE: "&8أسعار الأغراض"
+  SHOP-TITLE: "&8المتجر"
+  CONFIRM-TITLE: "&8قائمة التأكيد"
+  BILLFORD-TITLE: "&8بيلفورد"
+  AUCTION-TITLE: "&8دار المزاد"
+  AH-MINE-TITLE: "&8عروضي"
+  ORDERS-TITLE: "&8طلبات الشراء"
+  CLAIM-TITLE: "&8صندوق الاستلام"
+  TEAM-TITLE: "&8الفريق"
+  HOMES-TITLE: "&8المنازل"
+  SETTINGS-TITLE: "&8الإعدادات"
+  LANGUAGE-TITLE: "&8اختيار اللغة"
+  LANGUAGE-BUTTON: "اللغة"
+  LEADERBOARDS-TITLE: "&8لوحة الصدارة"
+  BOUNTIES-TITLE: "&8المكافآت"
+  RTP-TITLE: "&8نقل عشوائي"
+  AFK-TITLE: "&8مناطق AFK"
+  SPAWN-TITLE: "&8مناطق السباون"
+  INFO-TITLE: "&8معلومات السيرفر"
+  RULES-TITLE: "&8القوانين"
+  MEDIA-TITLE: "&8رتبة الميديا"
+
+BALANCE:
+  YOUR-BALANCE: "&7رصيدك: &a${amount}"
+  OTHER-BALANCE: "&7رصيد &b{player}&7: &a${amount}"
+  YOUR-SHARDS: "&7الشاردز الخاصة بك: &#A303F9{amount}"
+  OTHER-SHARDS: "&7شاردز {player}: &#A303F9{amount}"
+
+COMMANDS:
+  NO-PLAYERS-FOUND: "&cلم يتم العثور على اللاعب."

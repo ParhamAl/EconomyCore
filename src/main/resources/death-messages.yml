@@ -1,0 +1,7 @@
+ENABLED: true
+CHUNKS: 5
+PVP:
+  - "&c{victim} &7was slain by &b{killer} &7using &f{weapon}"
+  - "&b{killer} &7defeated &c{victim} &7with &f{weapon}"
+NORMAL:
+  - "&c{victim} &7died."

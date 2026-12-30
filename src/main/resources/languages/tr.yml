@@ -1,0 +1,59 @@
+META:
+  NAME: "Türkçe (Turkish)"
+
+GENERAL:
+  NO-PERMISSION: "&cBunu yapmak için yetkiniz yok."
+
+LANGUAGE:
+  CHANGED: "&aDil &b{language}&a olarak değiştirildi."
+
+SCOREBOARD:
+  MONEY: "Para"
+  SHARDS: "Shard"
+  KILLS: "Öldürme"
+  DEATHS: "Ölüm"
+  KEYALL: "Keyall"
+  PLAYTIME: "Süre"
+  TEAM: "Takım"
+  BOOSTER: "Güçlendirici"
+
+GUI:
+  CANCEL: "İptal"
+  CONFIRM: "Onayla"
+  CLICK-CANCEL: "&fİptal etmek için tıkla"
+  CLICK-CONFIRM: "&fOnaylamak için tıkla"
+  BACK: "Geri"
+  NEXT: "İleri"
+  SELL-TITLE: "&8Satmak için eşyaları buraya koy"
+  SELL-MULTI-TITLE: "&8Satış Çarpanları"
+  SELL-HISTORY-TITLE: "&8Satış Geçmişi"
+  WORTH-TITLE: "&8Eşya Fiyatları"
+  SHOP-TITLE: "&8Mağaza"
+  CONFIRM-TITLE: "&8Onay Menüsü"
+  BILLFORD-TITLE: "&8Billford"
+  AUCTION-TITLE: "&8Müzayede Evi"
+  AH-MINE-TITLE: "&8İlanlarım"
+  ORDERS-TITLE: "&8Alım Siparişleri"
+  CLAIM-TITLE: "&8Teslim Kutusu"
+  TEAM-TITLE: "&8Takım"
+  HOMES-TITLE: "&8Evler"
+  SETTINGS-TITLE: "&8Ayarlar"
+  LANGUAGE-TITLE: "&8Dil Seçimi"
+  LANGUAGE-BUTTON: "Dil"
+  LEADERBOARDS-TITLE: "&8Sıralamalar"
+  BOUNTIES-TITLE: "&8Ödüller"
+  RTP-TITLE: "&8Rastgele Işınlanma"
+  AFK-TITLE: "&8AFK Alanları"
+  SPAWN-TITLE: "&8Spawn Alanları"
+  INFO-TITLE: "&8Sunucu Bilgisi"
+  RULES-TITLE: "&8Kurallar"
+  MEDIA-TITLE: "&8Medya Rütbesi"
+
+BALANCE:
+  YOUR-BALANCE: "&7Bakiyeniz: &a${amount}"
+  OTHER-BALANCE: "&b{player} &7bakiyesi: &a${amount}"
+  YOUR-SHARDS: "&7Shard sayınız: &#A303F9{amount}"
+  OTHER-SHARDS: "&7{player} shardları: &#A303F9{amount}"
+
+COMMANDS:
+  NO-PLAYERS-FOUND: "&cOyuncu bulunamadı."

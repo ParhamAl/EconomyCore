@@ -1,0 +1,54 @@
+name: EconomyCore
+version: ${project.version}
+main: com.economycore.EconomyCorePlugin
+api-version: '1.16'
+folia-supported: true
+load: POSTWORLD
+authors: [EconomyCore]
+description: Universal, open, DRM-free All-In-One EconomySMP Core plugin supporting CraftBukkit, Bukkit, Spigot, Paper, Purpur, Pufferfish, Folia, and Canvas (1.16.5 - 1.21.11+ / 26.x) with MariaDB, MySQL, SQLite & MongoDB
+libraries:
+  - org.mariadb.jdbc:mariadb-java-client:3.3.3
+  - com.mysql:mysql-connector-j:8.3.0
+softdepend:
+  - Vault
+  - PlaceholderAPI
+  - LuckPerms
+  - packetevents
+  - Apollo-Bukkit
+  - Apollo
+  - SmartSpawner
+  - FancyNPCs
+permissions:
+  economy.admin:
+    description: Full access to EconomyCore administrative commands
+    default: op
+  economy.combat.bypass:
+    description: Bypass combat tag
+    default: op
+  economy.teleport.instant:
+    description: Bypass teleport warmup countdown
+    default: false
+  economy.rtp.bypass:
+    description: Bypass RTP cooldowns
+    default: false
+  economy.command.nightvision:
+    description: Allow using /nightvision (assign to LuckPerms ranks)
+    default: false
+  economy.command.phantom:
+    description: Allow using /phantom (assign to LuckPerms ranks)
+    default: false
+  economy.command.tpauto:
+    description: Allow using /tpauto (assign to LuckPerms ranks)
+    default: false
+  economy.command.findplayer:
+    description: Allow using /findplayer (assign to LuckPerms ranks)
+    default: false
+  economy.home.slot.2:
+    description: Allow 2 home slots
+    default: true
+  economy.home.slot.5:
+    description: Allow 5 home slots
+    default: false
+  economy.home.slot.10:
+    description: Allow 10 home slots
+    default: false

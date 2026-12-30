@@ -1,0 +1,14 @@
+.tools/
+target/
+server/
+.idea/
+.vscode/
+*.iml
+*.jar
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.swp
+.DS_Store
+Thumbs.db

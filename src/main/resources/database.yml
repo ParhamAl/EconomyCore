@@ -1,0 +1,37 @@
+# Database backend: SQLITE, MARIADB, MYSQL, or MONGODB
+# Recommended for production networks: MARIADB
+# Default for single-server plug-and-play: SQLITE (with WAL mode enabled)
+DATABASE: "SQLITE"
+
+SQLITE:
+  FILE: "database.db"
+
+MARIADB:
+  HOST: "localhost"
+  PORT: 3306
+  DATABASE: "economycore"
+  USERNAME: "root"
+  PASSWORD: ""
+  SSL: false
+  POOL-SIZE: 10
+
+MYSQL:
+  HOST: "localhost"
+  PORT: 3306
+  DATABASE: "economycore"
+  USERNAME: "root"
+  PASSWORD: ""
+  SSL: false
+  POOL-SIZE: 10
+
+MONGODB:
+  URI: "mongodb://localhost:27017"
+  DATABASE: "economycore"
+
+# Optional free Redis Pub/Sub cross-server sync
+REDIS:
+  ENABLED: false
+  HOST: "127.0.0.1"
+  PORT: 6379
+  PASSWORD: ""
+  CHANNEL: "economycore:sync"
