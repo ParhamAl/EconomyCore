@@ -32,41 +32,6 @@
 
 <div dir="rtl">
 
-## 📸 پیش‌نمایش منوها و GUIهای پلاگین
-
-</div>
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="assets/gui_shop.jpg" alt="EconomyCore /shop Main Menu" width="100%" /><br />
-      <sub><b><code>/shop</code> منوی اصلی</b> — چیدمان تمیز ۲۷ اسلاته سبک DonutSMP</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="assets/gui_shard_shop.jpg" alt="EconomyCore Shard Shop & Amethyst Tools" width="100%" /><br />
-      <sub><b>Shard Shop</b> — ابزارهای ۲۴ ساعته Amethyst و اسپانرها</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="assets/gui_confirm.jpg" alt="EconomyCore Stay-Open Confirm Purchase" width="100%" /><br />
-      <sub><b>Confirm Purchase</b> — خرید پشت‌سرهم توتم بدون بسته شدن منو</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="assets/gui_market.jpg" alt="EconomyCore Built-in Auction House" width="100%" /><br />
-      <sub><b><code>/ah</code> حراجی</b> — جستجو، مرتب‌سازی و Claim Box داخلی</sub>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<div dir="rtl">
-
 ## ✨ چرا EconomyCore؟
 
 پلاگین **EconomyCore** یک هسته همه‌کاره و کاملاً حرفه‌ای در قالب یک فایل JAR برای سرورهای **EconomySMP / DonutSMP** است. تمامی منوها و GUIهای تمیز ۲۷ اسلاته، رنگ‌بندی Hex، اسکوربورد انیمیشنی، تب‌لیست رتبه‌بندی‌شده، افکت‌های صوتی Namespaced، قیمت‌گذاری پویا و ابزارهای PvP را به دقیق‌ترین شکل ارائه می‌دهد و در عین حال **کاملاً متن‌باز، بدون DRM و بدون بک‌دور** است.

@@ -28,38 +28,7 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 
 <br />
 
-[GUIs](#-in-game-gui-showcase) · [Overview](#-why-economycore) · [Comparison](#-comparison) · [Features](#-core-feature-modules) · [Shop](#-video-accurate-shop-layout) · [Commands](#-commands--permissions-all-62-commands) · [Placeholders](#-placeholderapi-placeholders) · [Database](#-database--cross-server-sync) · [Install](#-build-audit--installation)
-
-</div>
-
----
-
-## 📸 In-Game GUI Showcase
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="assets/gui_shop.jpg" alt="EconomyCore /shop Main Menu" width="100%" /><br />
-      <sub><b><code>/shop</code> Main Menu</b> — Clean 27-slot DonutSMP-style layout</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="assets/gui_shard_shop.jpg" alt="EconomyCore Shard Shop & Amethyst Tools" width="100%" /><br />
-      <sub><b>Shard Shop</b> — Timed 24h Amethyst Tools &amp; Spawners</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="assets/gui_confirm.jpg" alt="EconomyCore Stay-Open Confirm Purchase" width="100%" /><br />
-      <sub><b>Confirm Purchase</b> — Stays open for rapid Totem buying</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="assets/gui_market.jpg" alt="EconomyCore Built-in Auction House" width="100%" /><br />
-      <sub><b><code>/ah</code> Auction House</b> — Built-in search, sort &amp; claim box</sub>
-    </td>
-  </tr>
-</table>
+[Overview](#-why-economycore) · [Comparison](#-comparison) · [Features](#-core-feature-modules) · [Shop](#-video-accurate-shop-layout) · [Commands](#-commands--permissions-all-62-commands) · [Placeholders](#-placeholderapi-placeholders) · [Database](#-database--cross-server-sync) · [Install](#-build-audit--installation)
 
 </div>
 
