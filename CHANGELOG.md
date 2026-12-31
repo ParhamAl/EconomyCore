@@ -6,6 +6,23 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ---
 
+## [1.1.3] - 2027-01-01
+
+### Added
+- **Comprehensive Bilingual Documentation** in both `README.md` (English) and `README_FA.md` (Persian):
+  - **Server Software & Version Compatibility Matrix** (`Paper`, `Purpur`, `Pufferfish`, `Folia`, `Canvas`, `Spigot`, `CraftBukkit/Bukkit` across `1.16.5 – 26.x`).
+  - **Amethyst Tools, Dynamic Pricing & Anti-Dupe Deep Dive** (all 6 timed tools, 9×20 sell multipliers, `4.8x` zero-arbitrage math, and dupe-prevention locks).
+  - **5-Minute Admin Quick-Setup & LuckPerms Guide** (copy-pasteable setup & rank commands).
+  - **All 21 YAML Configuration Files Reference** + collapsible copy-paste examples (`database.yml`, `billford.yml`, `auction.yml`, `orders.yml`, `rtp.yml`).
+  - **Soft Dependencies & Integrations Table** (`Vault`, `LuckPerms`, `PlaceholderAPI`, `PacketEvents`, `Lunar Client Apollo`, `SmartSpawner`, `FancyNPCs`).
+  - **FAQ & Troubleshooting** covering Folia Scoreboards, `$0` starting balance, SQLite → MariaDB migration, command toggles, and GNU AGPL-3.0 terms.
+
+### Changed
+- Bumped version from `1.1.2` to **`1.1.3`** (`EconomyCore-1.1.3.jar`).
+- Recorded direct primary-author commits for **Google Gemini (`gemini-code-assist[bot]`)** and **Google Antigravity (`antigravity-for-github[bot]`)** alongside **ParhamAl**.
+
+---
+
 ## [1.1.2] - 2026-12-31
 
 ### Added
