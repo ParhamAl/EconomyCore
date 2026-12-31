@@ -1122,7 +1122,7 @@ public final class EconomyCorePlugin extends JavaPlugin {
         reg.register("economycore", List.of("ec", "donutcore"), "economy.admin", (s, a) -> {
             if (a.length == 0) {
                 s.sendMessage(ColorUtil.colorize("&#00A4FCEconomyCore v" + getDescription().getVersion()
-                        + " &7| reload, wand, amethyst, givespawner, setworth, nextbillford, keyall, clearlag, wipe, transactions, kds, eco, crystalDamage, anchorDamage, saveProfiles, saveTeams, setSpawnLocation, setAfkLocation, spawnnpc"));
+                        + " &7| reload, debugscoreboard, wand, amethyst, givespawner, setworth, nextbillford, keyall, clearlag, wipe, transactions, kds, eco, crystalDamage, anchorDamage, saveProfiles, saveTeams, setSpawnLocation, setAfkLocation, spawnnpc"));
                 return;
             }
             switch (a[0].toLowerCase(Locale.ROOT)) {
@@ -1132,7 +1132,18 @@ public final class EconomyCorePlugin extends JavaPlugin {
                     worthManager.reload();
                     shopManager.reload();
                     billfordManager.reload();
-                    s.sendMessage(ColorUtil.colorize("&aEconomyCore reloaded!"));
+                    scoreboardTabManager.clearCaches();
+                    s.sendMessage(ColorUtil.colorize("&aEconomyCore reloaded! &7(" + scoreboardTabManager.getBackendSummary() + ")"));
+                }
+                case "debugscoreboard" -> {
+                    Player target = a.length >= 2 ? Bukkit.getPlayerExact(a[1]) : (s instanceof Player p ? p : null);
+                    if (target == null) {
+                        s.sendMessage(ColorUtil.colorize("&e" + scoreboardTabManager.getBackendSummary()));
+                        s.sendMessage(ColorUtil.colorize("&7Usage: /economycore debugscoreboard <player>"));
+                    } else {
+                        String diag = scoreboardTabManager.debugInspectAndRefresh(target);
+                        s.sendMessage(ColorUtil.colorize("&b[DebugScoreboard] &f" + diag));
+                    }
                 }
                 case "wand" -> {
                     if (s instanceof Player p) {
@@ -1283,8 +1294,9 @@ public final class EconomyCorePlugin extends JavaPlugin {
             }
         }, (s, a) -> {
             if (a.length == 1) return CommandRegistry.filterPrefix(
-                    List.of("reload", "wand", "amethyst", "givespawner", "setworth", "nextbillford", "keyall", "clearlag", "wipe", "transactions", "kds", "eco", "crystalDamage", "anchorDamage", "saveProfiles", "saveTeams", "setSpawnLocation", "setAfkLocation", "spawnnpc"), a[0]);
+                    List.of("reload", "debugscoreboard", "wand", "amethyst", "givespawner", "setworth", "nextbillford", "keyall", "clearlag", "wipe", "transactions", "kds", "eco", "crystalDamage", "anchorDamage", "saveProfiles", "saveTeams", "setSpawnLocation", "setAfkLocation", "spawnnpc"), a[0]);
             String sub = a[0].toLowerCase(Locale.ROOT);
+            if (sub.equals("debugscoreboard") && a.length == 2) return CommandRegistry.onlinePlayerNames(a[1]);
             if (sub.equals("spawnnpc") && a.length == 2) return CommandRegistry.filterPrefix(List.of("billford"), a[1]);
             if ((sub.equals("crystaldamage") || sub.equals("anchordamage")) && a.length == 2) return CommandRegistry.filterPrefix(List.of("0.5", "1.0", "1.5", "2.0"), a[1]);
             if (sub.equals("amethyst")) {

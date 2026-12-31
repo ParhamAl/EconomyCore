@@ -8,24 +8,26 @@
 
 <br />
 
-[![Release](https://img.shields.io/github/v/release/ParhamAl/EconomyCore?style=for-the-badge&color=00b894&label=Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ParhamAl/EconomyCore/total?style=for-the-badge&color=0984e3&label=Downloads)](https://github.com/ParhamAl/EconomyCore/releases)
-![DonutSMP Ready](https://img.shields.io/badge/Style-DonutSMP%20Ready-8e44ad?style=for-the-badge)
-![Tests Passing](https://img.shields.io/badge/Tests-33%2F33%20Passing-2ecc71?style=for-the-badge)
+[![Release](https://img.shields.io/github/v/release/ParhamAl/EconomyCore?style=for-the-badge&labelColor=161b22&color=10b981&label=Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ParhamAl/EconomyCore/total?style=for-the-badge&labelColor=161b22&color=06b6d4&label=Downloads)](https://github.com/ParhamAl/EconomyCore/releases)
+![Minecraft](https://img.shields.io/badge/MC-1.16.5--26.x-8b5cf6?style=for-the-badge&labelColor=161b22&logo=minecraft&logoColor=white)
+[![AGPL-3.0 License](https://img.shields.io/badge/License-AGPL--3.0-6366f1?style=for-the-badge&labelColor=161b22)](LICENSE)
 
-![Minecraft](https://img.shields.io/badge/Minecraft-1.16.5%20--%201.21.11%2B%20%2F%2026.x-5865F2?style=for-the-badge&logo=minecraft&logoColor=white)
-![Java 17+](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Storage](https://img.shields.io/badge/DB-MariaDB%20%E2%80%A2%20MySQL%20%E2%80%A2%20SQLite%20%E2%80%A2%20MongoDB-0f4c75?style=for-the-badge)
-[![AGPL-3.0 License](https://img.shields.io/badge/License-AGPL--3.0-2980b9?style=for-the-badge)](LICENSE)
+![Java 17+](https://img.shields.io/badge/Java-17%2B-f59e0b?style=for-the-badge&labelColor=161b22&logo=openjdk&logoColor=white)
+![DonutSMP Style](https://img.shields.io/badge/Style-DonutSMP-a855f7?style=for-the-badge&labelColor=161b22)
+![Storage](https://img.shields.io/badge/DB-MariaDB%20%7C%20SQLite%20%7C%20Mongo-0ea5e9?style=for-the-badge&labelColor=161b22)
+![Tests Passing](https://img.shields.io/badge/Tests-35%2F35-10b981?style=for-the-badge&labelColor=161b22)
 
 <br />
 
-[![English](https://img.shields.io/badge/Lang-English-1f6feb?style=flat-square)](README.md)
-[![Persian](https://img.shields.io/badge/%D8%B2%D8%A8%D8%A7%D9%86-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-238636?style=flat-square)](README_FA.md)
-[![Download v1.1.1](https://img.shields.io/badge/Download-v1.1.1%20JAR-8957e5?style=flat-square&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
-[![Changelog](https://img.shields.io/badge/Changelog-v1.1.1-0ea5e9?style=flat-square)](CHANGELOG.md)
-[![Report Bug](https://img.shields.io/badge/Report-Bug-da3633?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=bug_report.md)
-[![Request Feature](https://img.shields.io/badge/Request-Feature-d29922?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=feature_request.md)
+[![Download v1.1.2](https://img.shields.io/badge/Download-v1.1.2%20JAR-8b5cf6?style=flat-square&labelColor=161b22&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
+[![Changelog](https://img.shields.io/badge/Changelog-v1.1.2-06b6d4?style=flat-square&labelColor=161b22)](CHANGELOG.md)
+[![Report Bug](https://img.shields.io/badge/Report-Bug-ef4444?style=flat-square&labelColor=161b22)](https://github.com/ParhamAl/EconomyCore/issues/new?template=bug_report.md)
+[![Request Feature](https://img.shields.io/badge/Request-Feature-f59e0b?style=flat-square&labelColor=161b22)](https://github.com/ParhamAl/EconomyCore/issues/new?template=feature_request.md)
+
+<br />
+
+🌐 [English](README.md) · **فارسی**
 
 </div>
 
@@ -35,7 +37,7 @@
 
 ## 📸 پیش‌نمایش واقعی منوهای داخل بازی
 
-> تمام تصاویر زیر **اسکرین‌شات‌های کاملاً واقعی** از اجرای **EconomyCore v1.1.1** روی سرور Paper 1.20.4 هستند.
+> تمام تصاویر زیر **اسکرین‌شات‌های کاملاً واقعی** از اجرای **EconomyCore v1.1.2** روی سرور Paper 1.20.4 هستند.
 
 </div>
 
@@ -96,13 +98,13 @@
 - **ضد-دوپ و اقتصاد اتمی** — مقاوم در برابر باگ‌های دوپ در `/sell`، تبر فروش Amethyst، Billford، حراجی `/ah`، سفارش خرید `/orders` و انتقال‌های اتمی پول.
 - **پشتیبانی از ۸ زبان زنده دنیا** — منوی `/language` اختصاصی برای هر بازیکن: **انگلیسی (`en`)، فارسی (`fa`)، روسی (`ru`)، چینی (`zh`)، اسپانیایی (`es`)، آلمانی (`de`)، ترکی (`tr`) و عربی (`ar`)**.
 - **اقتصاد متعادل و ضدآربیتراژ** — تمامی آیتم‌های پولی `/shop` به صورت ریاضی بالاتر از سقف ضریب فروش (`4.8x = 3.0x × 1.6x`) قیمت‌گذاری شده‌اند.
-- **تست‌شده و آماده پروداکشن** — **۳۳/۳۳ تست خودکار JUnit 5 موفق** + **تست استرس زنده ۱۰۰ بازیکن فیک روی Paper 1.20.4** با **TPS ثابت 20.0** و **صفر خطا**.
+- **تست‌شده و آماده پروداکشن** — **۳۵/۳۵ تست خودکار JUnit 5 موفق** + **اسموک‌تست واقعی پکت‌های اسکوربورد و تب‌لیست** + **تست استرس زنده ۱۰۰ بازیکن فیک روی Paper 1.20.4** با **TPS ثابت 20.0** و **صفر خطا**.
 
 ---
 
 ## 📊 مقایسه با نسخه‌های تجاری بسته
 
-| قابلیت | نسخه‌های تجاری استاندارد | EconomyCore v1.1.1 |
+| قابلیت | نسخه‌های تجاری استاندارد | EconomyCore v1.1.2 |
 | :--- | :--- | :--- |
 | **لایسنس و قفل (DRM)** | نیازمند لودر و کلید | **۱۰۰٪ متن‌باز (AGPL-3.0) و بدون DRM** |
 | **پشتیبانی از Folia** | ناقص / محدود | **اسکجولر کامل و بومی Global / Region / Entity / Async** |
@@ -302,7 +304,7 @@
 - **افزونه‌های پیشنهادی:** `Vault`، `LuckPerms`، `PlaceholderAPI`، `PacketEvents`
 
 ### نصب روی سرور
-1. فایل `EconomyCore-1.1.1.jar` را از **[آخرین نسخه (Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)** دانلود کنید.
+1. فایل `EconomyCore-1.1.2.jar` را از **[آخرین نسخه (Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)** دانلود کنید.
 2. فایل را داخل پوشه `plugins/` سرور قرار دهید.
 3. سرور را یک بار اجرا کنید تا تمام **۲۱ فایل کانفیگ و زبان** ساخته شوند.
 4. فایل‌های `database.yml`، `config.yml`، `shop.yml`، `worth.yml` و `scoreboard.yml` را تنظیم کنید.
@@ -324,7 +326,7 @@ mvn clean test package
 
 <div dir="rtl">
 
-خروجی نهایی در مسیر `target/EconomyCore-1.1.1.jar` ساخته می‌شود. (**۳۳/۳۳ تست JUnit 5 موفق** + **تست زنده ۱۰۰ بازیکن فیک با TPS ثابت 20.0 و صفر خطا**)
+خروجی نهایی در مسیر `target/EconomyCore-1.1.2.jar` ساخته می‌شود. (**۳۵/۳۵ تست JUnit 5 موفق** + **اسموک‌تست پکتی زنده** + **تست زنده ۱۰۰ بازیکن فیک با TPS ثابت 20.0 و صفر خطا**)
 
 </div>
 

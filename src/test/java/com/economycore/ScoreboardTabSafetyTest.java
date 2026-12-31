@@ -52,4 +52,21 @@ class ScoreboardTabSafetyTest {
         assertFalse(cfg.getString("TABLIST.HEADER", "").isBlank(), "TABLIST.HEADER must not be blank");
         assertFalse(cfg.getString("TABLIST.FOOTER", "").isBlank(), "TABLIST.FOOTER must not be blank");
     }
+
+    @Test
+    void toAdventureComponentDeserializesMultiHexGradient() {
+        String colorized = ColorUtil.colorize("&#0069d6&lE&#0374da&lc&#067fdf&lo&#0a8be3&ln&#0d96e7&lo&#10a1ec&lm&#13acf0&ly&#17b8f4&lS&#1ac3f9&lM&#1dcefd&lP");
+        Object comp = CompatUtil.toAdventureComponent(colorized);
+        assertNotNull(comp, "Expected Paper Adventure Component deserialization to succeed");
+    }
+
+    @Test
+    void safeLegacyTitleHandlesNullEmptyAndEdgeDanglingCodes() {
+        assertEquals("", CompatUtil.safeLegacyTitle(null, 128));
+        assertEquals("", CompatUtil.safeLegacyTitle("", 128));
+        String veryLong = "§a" + "A".repeat(200) + "§";
+        String safe = CompatUtil.safeLegacyTitle(veryLong, 64);
+        assertTrue(safe.length() <= 64);
+        assertFalse(safe.endsWith("§"));
+    }
 }

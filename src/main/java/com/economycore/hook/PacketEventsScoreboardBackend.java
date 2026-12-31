@@ -1,6 +1,7 @@
 package com.economycore.hook;
 
 import com.github.retrooper.packetevents.PacketEvents;
+import com.github.retrooper.packetevents.protocol.player.User;
 import com.github.retrooper.packetevents.protocol.score.ScoreFormat;
 import com.github.retrooper.packetevents.wrapper.play.server.WrapperPlayServerDisplayScoreboard;
 import com.github.retrooper.packetevents.wrapper.play.server.WrapperPlayServerPlayerListHeaderAndFooter;
@@ -31,13 +32,13 @@ public final class PacketEventsScoreboardBackend {
 
     public void updateScoreboard(Player player, String legacyTitle, List<String> legacyLines) {
         if (player == null || !player.isOnline()) return;
-        Object channel = PacketEvents.getAPI().getProtocolManager().getChannel(player.getUniqueId());
-        if (channel == null) return;
+        User user = PacketEvents.getAPI().getPlayerManager().getUser(player);
+        if (user == null) return;
 
         UUID uuid = player.getUniqueId();
         Component titleComp = LEGACY.deserialize(legacyTitle != null ? legacyTitle : "");
 
-        boolean first = createdObjectives.add(uuid);
+        boolean first = createdObjectives.add(uuid) || !lastLineCount.containsKey(uuid);
         WrapperPlayServerScoreboardObjective objPacket = new WrapperPlayServerScoreboardObjective(
                 OBJECTIVE_NAME,
                 first ? WrapperPlayServerScoreboardObjective.ObjectiveMode.CREATE
@@ -46,11 +47,11 @@ public final class PacketEventsScoreboardBackend {
                 WrapperPlayServerScoreboardObjective.RenderType.INTEGER,
                 ScoreFormat.blankScore()
         );
-        PacketEvents.getAPI().getPlayerManager().sendPacket(player, objPacket);
+        user.sendPacket(objPacket);
 
         if (first) {
             WrapperPlayServerDisplayScoreboard displayPacket = new WrapperPlayServerDisplayScoreboard(1, OBJECTIVE_NAME);
-            PacketEvents.getAPI().getPlayerManager().sendPacket(player, displayPacket);
+            user.sendPacket(displayPacket);
         }
 
         int maxLines = Math.min(legacyLines != null ? legacyLines.size() : 0, 15);
@@ -58,7 +59,10 @@ public final class PacketEventsScoreboardBackend {
 
         for (int i = 0; i < maxLines; i++) {
             String rawLine = legacyLines.get(i);
-            Component lineComp = LEGACY.deserialize(rawLine != null ? rawLine : "");
+            if (rawLine == null || rawLine.isEmpty()) {
+                rawLine = " ".repeat(i + 1);
+            }
+            Component lineComp = LEGACY.deserialize(rawLine);
             WrapperPlayServerUpdateScore scorePacket = new WrapperPlayServerUpdateScore(
                     "ec_l_" + i,
                     WrapperPlayServerUpdateScore.Action.CREATE_OR_UPDATE_ITEM,
@@ -67,12 +71,12 @@ public final class PacketEventsScoreboardBackend {
                     lineComp,
                     ScoreFormat.blankScore()
             );
-            PacketEvents.getAPI().getPlayerManager().sendPacket(player, scorePacket);
+            user.sendPacket(scorePacket);
         }
 
         for (int i = maxLines; i < prevCount; i++) {
             WrapperPlayServerResetScore resetPacket = new WrapperPlayServerResetScore("ec_l_" + i, OBJECTIVE_NAME);
-            PacketEvents.getAPI().getPlayerManager().sendPacket(player, resetPacket);
+            user.sendPacket(resetPacket);
         }
 
         lastLineCount.put(uuid, maxLines);
@@ -83,13 +87,16 @@ public final class PacketEventsScoreboardBackend {
         UUID uuid = player.getUniqueId();
         if (createdObjectives.remove(uuid) && player.isOnline()) {
             try {
-                WrapperPlayServerScoreboardObjective removePacket = new WrapperPlayServerScoreboardObjective(
-                        OBJECTIVE_NAME,
-                        WrapperPlayServerScoreboardObjective.ObjectiveMode.REMOVE,
-                        Component.empty(),
-                        WrapperPlayServerScoreboardObjective.RenderType.INTEGER
-                );
-                PacketEvents.getAPI().getPlayerManager().sendPacket(player, removePacket);
+                User user = PacketEvents.getAPI().getPlayerManager().getUser(player);
+                if (user != null) {
+                    WrapperPlayServerScoreboardObjective removePacket = new WrapperPlayServerScoreboardObjective(
+                            OBJECTIVE_NAME,
+                            WrapperPlayServerScoreboardObjective.ObjectiveMode.REMOVE,
+                            Component.empty(),
+                            WrapperPlayServerScoreboardObjective.RenderType.INTEGER
+                    );
+                    user.sendPacket(removePacket);
+                }
             } catch (Throwable ignored) {
             }
         }
@@ -101,13 +108,18 @@ public final class PacketEventsScoreboardBackend {
         lastLineCount.remove(uuid);
     }
 
+    public void clearAll() {
+        createdObjectives.clear();
+        lastLineCount.clear();
+    }
+
     public void updateTabHeaderFooter(Player player, String legacyHeader, String legacyFooter) {
         if (player == null || !player.isOnline()) return;
-        Object channel = PacketEvents.getAPI().getProtocolManager().getChannel(player.getUniqueId());
-        if (channel == null) return;
+        User user = PacketEvents.getAPI().getPlayerManager().getUser(player);
+        if (user == null) return;
         Component hComp = LEGACY.deserialize(legacyHeader != null ? legacyHeader : "");
         Component fComp = LEGACY.deserialize(legacyFooter != null ? legacyFooter : "");
         WrapperPlayServerPlayerListHeaderAndFooter packet = new WrapperPlayServerPlayerListHeaderAndFooter(hComp, fComp);
-        PacketEvents.getAPI().getPlayerManager().sendPacket(player, packet);
+        user.sendPacket(packet);
     }
 }

@@ -48,6 +48,7 @@ public final class ScoreboardTabManager {
     private volatile Method peUpdateScoreboard;
     private volatile Method peRemoveScoreboard;
     private volatile Method peRemoveUuid;
+    private volatile Method peClearAll;
     private volatile Method peUpdateTab;
     private final AtomicBoolean loggedScoreboardError = new AtomicBoolean(false);
 
@@ -77,6 +78,7 @@ public final class ScoreboardTabManager {
                 peUpdateScoreboard = cls.getMethod("updateScoreboard", Player.class, String.class, List.class);
                 peRemoveScoreboard = cls.getMethod("removeScoreboard", Player.class);
                 peRemoveUuid = cls.getMethod("remove", UUID.class);
+                peClearAll = cls.getMethod("clearAll");
                 peUpdateTab = cls.getMethod("updateTabHeaderFooter", Player.class, String.class, String.class);
                 packetBackend = instance;
             }
@@ -86,7 +88,22 @@ public final class ScoreboardTabManager {
         return packetBackend;
     }
 
+    public String getBackendSummary() {
+        boolean folia = TaskScheduler.isFolia();
+        boolean hasPe = getPacketBackend() != null;
+        boolean sbEnabled = configManager.scoreboard().getBoolean("SCOREBOARD.ENABLED", true);
+        boolean tabEnabled = configManager.config().getBoolean("TABLIST.ENABLED", true);
+        return "Folia: " + folia + ", PacketEvents: " + hasPe
+                + ", ScoreboardEnabled: " + sbEnabled + ", TablistEnabled: " + tabEnabled;
+    }
+
     public void startTasks() {
+        boolean folia = TaskScheduler.isFolia();
+        boolean hasPe = getPacketBackend() != null;
+        Bukkit.getLogger().info("[EconomyCore] Scoreboard/Tablist active (" + getBackendSummary() + ")");
+        if (folia && !hasPe) {
+            Bukkit.getLogger().warning("[EconomyCore] Running on Folia without PacketEvents! Install PacketEvents for sidebar Scoreboard on Folia (Tablist works natively).");
+        }
         long titleTicks = Math.max(2L, configManager.scoreboard().getLong("SCOREBOARD.TITLE-UPDATE-TICKS", 20L));
         scheduler.runGlobalTimer(() -> {
             List<String> titles = configManager.scoreboard().getStringList("SCOREBOARD.TITLE");
@@ -105,6 +122,23 @@ public final class ScoreboardTabManager {
         }, Math.max(10L, titleTicks), Math.max(10L, titleTicks));
     }
 
+    public void clearCaches() {
+        lastLines.clear();
+        Object backend = packetBackend;
+        if (backend != null && peClearAll != null) {
+            try {
+                peClearAll.invoke(backend);
+            } catch (Throwable ignored) {
+            }
+        }
+        for (Player p : Bukkit.getOnlinePlayers()) {
+            scheduler.runEntity(p, () -> {
+                updateScoreboard(p);
+                updateTablist(p);
+            });
+        }
+    }
+
     public void remove(UUID uuid) {
         boards.remove(uuid);
         lastLines.remove(uuid);
@@ -115,6 +149,37 @@ public final class ScoreboardTabManager {
             } catch (Throwable ignored) {
             }
         }
+    }
+
+    public String debugInspectAndRefresh(Player player) {
+        if (player == null || !player.isOnline()) {
+            return "Player is offline.";
+        }
+        UUID uuid = player.getUniqueId();
+        lastLines.remove(uuid);
+        updateScoreboard(player);
+        updateTablist(player);
+        PlayerProfile profile = profileManager.getProfile(player);
+        boolean vis = profile != null && profile.getSetting("SCOREBOARD_VISIBILITY");
+        String objName = "none";
+        int lines = buildLines(player, profile != null ? profile : new PlayerProfile(uuid, player.getName())).size();
+        try {
+            Scoreboard sb = player.getScoreboard();
+            if (sb != null && sb.getObjective(DisplaySlot.SIDEBAR) != null) {
+                objName = sb.getObjective(DisplaySlot.SIDEBAR).getName();
+            }
+        } catch (Throwable ignored) {
+        }
+        int hLen = configManager.config().getString("TABLIST.HEADER", "").length();
+        int fLen = configManager.config().getString("TABLIST.FOOTER", "").length();
+        String backend = TaskScheduler.isFolia() && getPacketBackend() != null ? "PacketEvents(Folia)" : "Bukkit+Adventure";
+        return "Player=" + player.getName() + " | " + getBackendSummary()
+                + " | Backend=" + backend
+                + " | VisibilitySetting=" + vis
+                + " | SidebarObj=" + objName
+                + " | Lines=" + lines
+                + " | TabHeaderLen=" + hLen
+                + " | TabFooterLen=" + fLen;
     }
 
     public void updateScoreboard(Player player) {
@@ -161,7 +226,7 @@ public final class ScoreboardTabManager {
                     }
                 }
             }
-            return;
+            // If PacketEvents isn't installed on Folia, try Bukkit API gracefully (some forks support it)
         }
 
         try {
@@ -231,17 +296,22 @@ public final class ScoreboardTabManager {
         String parsedHeader = ColorUtil.colorize(header.replace("%online%", online).replace("{online}", online));
         String parsedFooter = ColorUtil.colorize(footer.replace("%online%", online).replace("{online}", online));
 
-        if (TaskScheduler.isFolia()) {
+        // Always send native Header/Footer first (works on Paper, Purpur, Spigot AND Folia 1.20-26.x without PacketEvents!)
+        boolean sentNative = true;
+        try {
+            CompatUtil.sendTabHeaderFooter(player, parsedHeader, parsedFooter);
+        } catch (Throwable ignored) {
+            sentNative = false;
+        }
+        if (!sentNative && TaskScheduler.isFolia()) {
             Object backend = getPacketBackend();
             if (backend != null && peUpdateTab != null) {
                 try {
                     peUpdateTab.invoke(backend, player, parsedHeader, parsedFooter);
-                    return;
                 } catch (Throwable ignored) {
                 }
             }
         }
-        CompatUtil.sendTabHeaderFooter(player, parsedHeader, parsedFooter);
 
         // LuckPerms weight-based tablist sorting + optional team tag (non-Folia Bukkit scoreboards)
         if (TaskScheduler.isFolia() || !configManager.config().getBoolean("TABLIST.LUCKPERMS-PRIORITY", true)) return;
@@ -260,17 +330,18 @@ public final class ScoreboardTabManager {
                     team = sb.registerNewTeam(teamId);
                 }
                 String prefix = ColorUtil.colorize(luckPermsHook != null ? luckPermsHook.getPrefix(other) : "");
-                if (!prefix.equals(team.getPrefix())) {
-                    team.setPrefix(prefix);
-                }
                 String suffix = "";
                 if (showTeam) {
                     PlayerProfile op = profileManager.getProfile(other);
                     String tName = op != null && op.getTeamName() != null ? op.getTeamName() : "";
                     suffix = tName.isEmpty() ? "" : ColorUtil.colorize(" &8[&#00A4FC" + tName + "&8]");
                 }
-                if (!suffix.equals(team.getSuffix())) {
-                    team.setSuffix(suffix);
+                CompatUtil.setTeamLine(team, prefix);
+                if (!suffix.isEmpty()) {
+                    String safeSuffix = CompatUtil.safeLegacyTitle(suffix, 64);
+                    if (!safeSuffix.equals(team.getSuffix())) {
+                        team.setSuffix(safeSuffix);
+                    }
                 }
                 if (!team.hasEntry(other.getName())) {
                     team.addEntry(other.getName());

@@ -6,6 +6,26 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ---
 
+## [1.1.2] - 2026-12-31
+
+### Added
+- **Diagnostic Command `/economycore debugscoreboard [player]`** — force-refreshes a player's scoreboard & tablist and reports exact backend, enabled flags, `SCOREBOARD_VISIBILITY`, objective name, line count, and tablist header/footer lengths.
+- **Startup Scoreboard/Tablist Diagnostic Log** — clearly logs `Folia`, `PacketEvents`, `ScoreboardEnabled`, and `TablistEnabled` on startup (and warns on Folia if `PacketEvents` is missing).
+- **2 New Unit Tests** (`ScoreboardTabSafetyTest`) — verifying Adventure `Component` hex-gradient deserialization and edge-case `§` safety → **`35/35` JUnit 5 tests passing**.
+
+### Fixed
+- **PacketEvents Offline/Proxy User Lookup (`PacketEventsScoreboardBackend`):** Replaced `getProtocolManager().getChannel(uuid)` with `getPlayerManager().getUser(player)` and `user.sendPacket(...)` so Folia 26.x / offline-mode / proxy sessions always receive Scoreboard & Tablist packets cleanly.
+- **Folia Tablist Native Rendering:** Always sends native `CompatUtil.sendTabHeaderFooter(...)` first on all platforms (including Folia 1.20–26.x without PacketEvents), falling back to PacketEvents only if native throws.
+- **Unique Blank Scoreboard Lines:** Assigned distinct whitespace (`" ".repeat(i + 1)`) to empty PacketEvents lines so clients never collapse blank spacers.
+- **Safe LuckPerms Tablist Prefixes/Suffixes:** Switched `updateTablist` team prefix/suffix mutations to `CompatUtil.setTeamLine` / `safeLegacyTitle(..., 64)` to prevent legacy length exceptions.
+- **Immediate Reload Refresh:** `/economycore reload` now calls `scoreboardTabManager.clearCaches()` to immediately re-render edited `scoreboard.yml` / `config.yml` values for online players.
+- **README Badge Typography & Layout:** Fixed orphan 3rd-row `LICENSE` wrap into 2 tight symmetrical 4+4 `for-the-badge` rows with unified GitHub Dark Obsidian (`#161b22`) + Amethyst/Cyan/Emerald/Indigo palette, and replaced disconnected Persian SVG badge text with clean native-font language switcher links.
+
+### Changed
+- Bumped version from `1.1.1` to **`1.1.2`** (`EconomyCore-1.1.2.jar`).
+
+---
+
 ## [1.1.1] - 2026-12-31
 
 ### Added

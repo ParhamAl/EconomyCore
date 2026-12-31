@@ -8,24 +8,26 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 
 <br />
 
-[![Release](https://img.shields.io/github/v/release/ParhamAl/EconomyCore?style=for-the-badge&color=00b894&label=Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ParhamAl/EconomyCore/total?style=for-the-badge&color=0984e3&label=Downloads)](https://github.com/ParhamAl/EconomyCore/releases)
-![DonutSMP Ready](https://img.shields.io/badge/Style-DonutSMP%20Ready-8e44ad?style=for-the-badge)
-![Tests Passing](https://img.shields.io/badge/Tests-33%2F33%20Passing-2ecc71?style=for-the-badge)
+[![Release](https://img.shields.io/github/v/release/ParhamAl/EconomyCore?style=for-the-badge&labelColor=161b22&color=10b981&label=Release)](https://github.com/ParhamAl/EconomyCore/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ParhamAl/EconomyCore/total?style=for-the-badge&labelColor=161b22&color=06b6d4&label=Downloads)](https://github.com/ParhamAl/EconomyCore/releases)
+![Minecraft](https://img.shields.io/badge/MC-1.16.5--26.x-8b5cf6?style=for-the-badge&labelColor=161b22&logo=minecraft&logoColor=white)
+[![AGPL-3.0 License](https://img.shields.io/badge/License-AGPL--3.0-6366f1?style=for-the-badge&labelColor=161b22)](LICENSE)
 
-![Minecraft](https://img.shields.io/badge/Minecraft-1.16.5%20--%201.21.11%2B%20%2F%2026.x-5865F2?style=for-the-badge&logo=minecraft&logoColor=white)
-![Java 17+](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Storage](https://img.shields.io/badge/DB-MariaDB%20%E2%80%A2%20MySQL%20%E2%80%A2%20SQLite%20%E2%80%A2%20MongoDB-0f4c75?style=for-the-badge)
-[![AGPL-3.0 License](https://img.shields.io/badge/License-AGPL--3.0-2980b9?style=for-the-badge)](LICENSE)
+![Java 17+](https://img.shields.io/badge/Java-17%2B-f59e0b?style=for-the-badge&labelColor=161b22&logo=openjdk&logoColor=white)
+![DonutSMP Style](https://img.shields.io/badge/Style-DonutSMP-a855f7?style=for-the-badge&labelColor=161b22)
+![Storage](https://img.shields.io/badge/DB-MariaDB%20%7C%20SQLite%20%7C%20Mongo-0ea5e9?style=for-the-badge&labelColor=161b22)
+![Tests Passing](https://img.shields.io/badge/Tests-35%2F35-10b981?style=for-the-badge&labelColor=161b22)
 
 <br />
 
-[![English](https://img.shields.io/badge/Lang-English-1f6feb?style=flat-square)](README.md)
-[![Persian](https://img.shields.io/badge/%D8%B2%D8%A8%D8%A7%D9%86-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-238636?style=flat-square)](README_FA.md)
-[![Download v1.1.1](https://img.shields.io/badge/Download-v1.1.1%20JAR-8957e5?style=flat-square&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
-[![Changelog](https://img.shields.io/badge/Changelog-v1.1.1-0ea5e9?style=flat-square)](CHANGELOG.md)
-[![Report Bug](https://img.shields.io/badge/Report-Bug-da3633?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=bug_report.md)
-[![Request Feature](https://img.shields.io/badge/Request-Feature-d29922?style=flat-square)](https://github.com/ParhamAl/EconomyCore/issues/new?template=feature_request.md)
+[![Download v1.1.2](https://img.shields.io/badge/Download-v1.1.2%20JAR-8b5cf6?style=flat-square&labelColor=161b22&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
+[![Changelog](https://img.shields.io/badge/Changelog-v1.1.2-06b6d4?style=flat-square&labelColor=161b22)](CHANGELOG.md)
+[![Report Bug](https://img.shields.io/badge/Report-Bug-ef4444?style=flat-square&labelColor=161b22)](https://github.com/ParhamAl/EconomyCore/issues/new?template=bug_report.md)
+[![Request Feature](https://img.shields.io/badge/Request-Feature-f59e0b?style=flat-square&labelColor=161b22)](https://github.com/ParhamAl/EconomyCore/issues/new?template=feature_request.md)
+
+<br />
+
+🌐 **English** · [فارسی (Persian)](README_FA.md)
 
 <br />
 
@@ -39,7 +41,7 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 
 <div align="center">
 
-> All screenshots below are **100% real in-game captures** from **EconomyCore v1.1.1** running on Paper 1.20.4.
+> All screenshots below are **100% real in-game captures** from **EconomyCore v1.1.2** running on Paper 1.20.4.
 
 <table>
   <tr>
@@ -94,13 +96,13 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 - **Anti-Dupe & Atomic Economy** — Hardened against dupes across `/sell`, Amethyst Sell Axe, Billford, Auction House, Buy Orders, and canonical-lock currency transfers.
 - **8 Built-in Languages** — Per-player `/language` GUI picker for **English (`en`), Persian (`fa`), Russian (`ru`), Chinese (`zh`), Spanish (`es`), German (`de`), Turkish (`tr`), and Arabic (`ar`)**.
 - **Mathematically Balanced Economy** — Every money shop item is verified above the maximum theoretical sell multiplier (`4.8x = 3.0x Sell Level × 1.6x Dynamic Swing`) to prevent buy/sell arbitrage.
-- **Stress-Tested & Verified** — **33/33 JUnit 5 automated tests passing** + live **100-fake-player Paper 1.20.4 stress test** at stable **20.0 TPS** with **zero errors**.
+- **Stress-Tested & Verified** — **35/35 JUnit 5 automated tests passing** + live **wire-protocol Scoreboard/Tablist smoke test** + **100-fake-player Paper 1.20.4 stress test** at stable **20.0 TPS** with **zero errors**.
 
 ---
 
 ## 📊 Comparison
 
-| Feature | Closed Commercial Alternatives | EconomyCore v1.1.1 |
+| Feature | Closed Commercial Alternatives | EconomyCore v1.1.2 |
 | :--- | :--- | :--- |
 | **Licensing / DRM** | External loader + license key | **100% Open-Source (AGPL-3.0), Zero DRM** |
 | **Folia Support** | Partial / limited | **Native Global / Region / Entity / Async Scheduler** |
@@ -353,7 +355,7 @@ src/main/java/com/economycore/
 - **Recommended Soft Dependencies:** `Vault`, `LuckPerms`, `PlaceholderAPI`, `PacketEvents`
 
 ### Quick Install
-1. Download `EconomyCore-1.1.1.jar` from the **[Latest Release](https://github.com/ParhamAl/EconomyCore/releases/latest)**.
+1. Download `EconomyCore-1.1.2.jar` from the **[Latest Release](https://github.com/ParhamAl/EconomyCore/releases/latest)**.
 2. Drop it into your server's `plugins/` folder.
 3. Start the server once to auto-generate all **21 configuration & language files**.
 4. Configure `database.yml`, `config.yml`, `shop.yml`, `worth.yml`, and `scoreboard.yml`.
@@ -365,12 +367,13 @@ git clone https://github.com/ParhamAl/EconomyCore.git
 cd EconomyCore
 mvn clean test package
 ```
-Output JAR: `target/EconomyCore-1.1.1.jar`
+Output JAR: `target/EconomyCore-1.1.2.jar`
 
 ### Release Audit Summary
 - **69 Java source files** compiled cleanly with Java 17
 - **Zero direct** `InventoryView.getTopInventory()` / `org.bukkit.Sound` / `net.md_5.bungee` bytecode references
-- **33/33 JUnit 5 tests passing** (`0 Failures, 0 Errors, 0 Skipped`)
+- **35/35 JUnit 5 tests passing** (`0 Failures, 0 Errors, 0 Skipped`)
+- **Live wire-protocol smoke test:** all 5 Scoreboard & Tablist packets verified on Paper 1.20.4
 - **Live 100-fake-player Paper 1.20.4 stress test:** stable **20.0 TPS**, **0 errors**
 
 ---
