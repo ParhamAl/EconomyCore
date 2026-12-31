@@ -20,8 +20,8 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 
 <br />
 
-[![Download v1.1.2](https://img.shields.io/badge/Download-v1.1.2%20JAR-8b5cf6?style=flat-square&labelColor=161b22&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
-[![Changelog](https://img.shields.io/badge/Changelog-v1.1.2-06b6d4?style=flat-square&labelColor=161b22)](CHANGELOG.md)
+[![Download v1.1.3](https://img.shields.io/badge/Download-v1.1.3%20JAR-8b5cf6?style=flat-square&labelColor=161b22&logo=github)](https://github.com/ParhamAl/EconomyCore/releases/latest)
+[![Changelog](https://img.shields.io/badge/Changelog-v1.1.3-06b6d4?style=flat-square&labelColor=161b22)](CHANGELOG.md)
 [![Report Bug](https://img.shields.io/badge/Report-Bug-ef4444?style=flat-square&labelColor=161b22)](https://github.com/ParhamAl/EconomyCore/issues/new?template=bug_report.md)
 [![Request Feature](https://img.shields.io/badge/Request-Feature-f59e0b?style=flat-square&labelColor=161b22)](https://github.com/ParhamAl/EconomyCore/issues/new?template=feature_request.md)
 
@@ -31,7 +31,7 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 
 <br />
 
-[GUIs](#-in-game-gui-showcase) · [Overview](#-why-economycore) · [Comparison](#-comparison) · [Features](#-core-feature-modules) · [Shop](#-video-accurate-shop-layout) · [Commands](#-commands--permissions-all-62-commands) · [Placeholders](#-placeholderapi-placeholders) · [Database](#-database--cross-server-sync) · [Install](#-build-audit--installation)
+[GUIs](#-in-game-gui-showcase) · [Overview](#-why-economycore) · [Compatibility](#%EF%B8%8F-server-software--version-compatibility) · [Features](#-core-feature-modules) · [Amethyst & Economy](#-amethyst-tools-dynamic-pricing--anti-dupe) · [Setup](#%EF%B8%8F-5-minute-admin-quick-setup--luckperms) · [Configs](#%EF%B8%8F-configuration-files-reference-all-21-files) · [Commands](#%EF%B8%8F-commands--permissions-all-62-commands) · [Integrations](#-soft-dependencies--integrations) · [FAQ](#-faq--troubleshooting)
 
 </div>
 
@@ -41,7 +41,7 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 
 <div align="center">
 
-> All screenshots below are **100% real in-game captures** from **EconomyCore v1.1.2** running on Paper 1.20.4.
+> All screenshots below are **100% real in-game captures** from **EconomyCore v1.1.3** running on Paper 1.20.4.
 
 <table>
   <tr>
@@ -89,7 +89,7 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 
 **EconomyCore** is a single-JAR, production-hardened All-in-One plugin built to deliver the fast, sleek **EconomySMP / DonutSMP** experience—clean 27-slot small-caps GUIs, hex gradients, animated scoreboards, rank-sorted tablists, namespaced sound design, dynamic supply/demand pricing, and competitive PvP tools—with **zero DRM, zero backdoors, and full open-source freedom**.
 
-- **100% Open-Source & DRM-Free** — No license servers, no Discord key checks, no external loader plugins.
+- **100% Open-Source & DRM-Free** — No license servers, no Discord key checks, no external loader plugins. Licensed under **GNU AGPL-3.0**.
 - **Universal Platform & Version Support** — Runs natively on **CraftBukkit, Bukkit, Spigot, Paper, Purpur, Pufferfish, Folia, and Canvas** across **1.16.5 – 1.21.11+ / 26.x** without ViaVersion or direct `net.md_5.bungee` imports.
 - **Folia-Native Thread Safety** — Custom `TaskScheduler` routes every task cleanly across Global, Region, Entity, and Async schedulers.
 - **Production Database Suite** — First-class **MariaDB** (auto-loaded native driver + HikariCP tuning), **MySQL**, **SQLite (WAL mode)**, and **MongoDB**, plus optional **Redis Pub/Sub** cross-server sync.
@@ -100,12 +100,28 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 
 ---
 
+## 🖥️ Server Software & Version Compatibility
+
+| Server Software | MC Versions | Scheduler | Scoreboard Backend | Tablist Backend | Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Paper** | `1.16.5 – 1.21.11+ / 26.x` | Paper Async/Main | Adventure `Component` *(unlimited hex)* | Native Adventure + LP Sort | **Recommended single-server** |
+| **Purpur / Pufferfish** | `1.16.5 – 1.21.11+ / 26.x` | Paper Async/Main | Adventure `Component` *(unlimited hex)* | Native Adventure + LP Sort | Full parity with Paper |
+| **Folia** | `1.20 – 1.21.11+ / 26.x` | Global / Region / Entity / Async | **PacketEvents** (`ScoreFormat.blankScore()`) | Native Header/Footer *(+ PE fallback)* | Install **PacketEvents** for sidebar |
+| **Canvas** | `1.20 – 1.21.11+ / 26.x` | Folia-compatible | **PacketEvents** | Native Header/Footer *(+ PE fallback)* | Tested against Folia scheduler API |
+| **Spigot** | `1.16.5 – 1.21.11+ / 26.x` | Bukkit Scheduler | Safe Legacy *(128-char title, 64/64 split)* | Legacy Header/Footer + LP Sort | No Adventure required |
+| **CraftBukkit / Bukkit** | `1.16.5 – 1.21.11+ / 26.x` | Bukkit Scheduler | Safe Legacy *(128-char title, 64/64 split)* | Legacy Header/Footer + LP Sort | Zero `net.md_5.bungee` imports |
+
+> 💡 Run `/economycore debugscoreboard [player]` on any server software to verify your active backend, `SCOREBOARD_VISIBILITY`, objective name, line count, and tablist header/footer lengths immediately.
+
+---
+
 ## 📊 Comparison
 
-| Feature | Closed Commercial Alternatives | EconomyCore v1.1.2 |
+| Feature | Closed Commercial Alternatives | EconomyCore v1.1.3 |
 | :--- | :--- | :--- |
 | **Licensing / DRM** | External loader + license key | **100% Open-Source (AGPL-3.0), Zero DRM** |
 | **Folia Support** | Partial / limited | **Native Global / Region / Entity / Async Scheduler** |
+| **Folia Scoreboard & Tablist** | Often broken or missing | **Native PacketEvents + Adventure backend** |
 | **Multi-Language** | Single language | **8 built-in locales + per-player `/language` GUI** |
 | **Auction House (`/ah`)** | Requires extra plugin | **Built-in** (categories, sort, search, tax, claim box) |
 | **Buy Orders (`/orders`)** | Requires extra plugin | **Built-in** (escrow, partial fills, My Orders, claim box) |
@@ -136,6 +152,46 @@ Built for **CraftBukkit · Bukkit · Spigot · Paper · Purpur · Pufferfish · 
 
 ---
 
+## 💎 Amethyst Tools, Dynamic Pricing & Anti-Dupe
+
+### Timed Amethyst Tools (24h Live Countdown, Non-Bobbing in Hand)
+
+Every tool can be purchased from `/shop` → **Shard Shop (Page 2/2)** or granted via `/economycore amethyst <player> <type> [seconds]`:
+
+| Type Key | Display Name | Special Ability | Default Enchantments |
+| :--- | :--- | :--- | :--- |
+| `PICKAXE` | **Amethyst Drill** | Mines **9 blocks (3×3)** per break *(excludes dirt/sand/gravel/spawners)* | `MENDING:1`, `EFFICIENCY:5`, `UNBREAKING:3` |
+| `AXE` | **Amethyst Tree Chopper** | Fells up to **64 connected logs** + leaves instantly | `MENDING:1`, `EFFICIENCY:5`, `UNBREAKING:3`, `SILK_TOUCH:1` |
+| `SELLAXE` | **Amethyst Sell Axe** | Instantly sells every sellable item inside a clicked chest | `MENDING:1`, `EFFICIENCY:5`, `UNBREAKING:3` |
+| `SHOVEL` | **Amethyst Shovel** | Excavates **9 soft blocks (3×3)** per break *(grass, dirt, sand, gravel, clay)* | `MENDING:1`, `EFFICIENCY:5`, `UNBREAKING:3` |
+| `BUCKET` | **Amethyst Bucket** | Drains **27 water blocks** at once in a 3×3×3 area | — |
+| `BOOSTER` | **Shard Booster** | Grants **4× passive & AFK Shard production** for 24 hours | — |
+
+> Live countdown lore is updated via **PacketEvents** on **non-held inventory slots** (and in open GUIs), so the held tool **never bobs or resets mining progress** in your hand!
+
+### Dynamic Market Pricing & Zero-Arbitrage Math
+
+EconomyCore combines two systems to keep your server's economy alive and exploit-proof:
+1. **9-Category × 20-Level Sell Multipliers (`/sellmulti`):** Players progress individually in `CROPS`, `ORES`, `MOBS`, `NATURAL`, `ARMOR_AND_TOOLS`, `FISH`, `BOOK`, `POTIONS`, and `BLOCKS`, climbing up to a **`3.0x`** sell multiplier.
+2. **Global Supply & Demand Decay (`DYNAMIC-PRICING`):**
+   - `MIN-MULTIPLIER: 0.20` — Prevents items from dropping to zero value.
+   - `MAX-MULTIPLIER: 1.60` — Rewards scarce, under-sold items.
+   - `SELL-IMPACT: 0.00005` — Large bulk dumps gradually lower an item's market price.
+   - `RECOVERY-PER-MINUTE: 0.015` — Prices smoothly bounce back over time.
+   - `NOISE: 0.01` — Subtle organic fluctuation so the market feels alive.
+3. **Zero-Arbitrage Guarantee:** Every money-shop item is verified by `EconomyBalanceTest` to cost strictly more than `baseWorth × 4.8` (`3.0x Sell Level × 1.6x Dynamic Swing`), mathematically eliminating infinite buy-sell loops.
+
+### 🔒 Anti-Dupe & Thread-Safety Guarantees
+
+- **`/sell` GUI:** Guarded with an `AtomicBoolean` + inventory `clear()` **before** crediting money.
+- **Amethyst Sell Axe:** Checks `EquipmentSlot.HAND`, expiration timestamp, chest viewer count, and uses `synchronized (inv)` + `clear()` before payout.
+- **Billford Trader:** Active trade lock (`activeTrades`) + verified item removal before granting rewards.
+- **Auction House & Buy Orders:** `claimedIds` guard on Claim Box withdrawals, `synchronized (order)` on partial fills, full escrow locking and automatic refunds on expiry/cancel.
+- **Economy Transfers (`/pay`):** Canonical UUID lock ordering (deadlock-free) + `Double.isFinite` & non-negative validation.
+- **Folia Safety:** All player, region, world, and async work runs on the right scheduler via `TaskScheduler` (`runEntity`, `runLocation`, `runGlobal`, `runAsync`).
+
+---
+
 ## 🛍️ Video-Accurate `/shop` Layout
 
 EconomyCore reproduces the exact clean **27-slot layout** with empty air backgrounds (zero distracting glass filler):
@@ -152,6 +208,162 @@ EconomyCore reproduces the exact clean **27-slot layout** with empty air backgro
   - **Page 1 (`9–17`):** `PIG`, `COW`, `ZOMBIE`, `SPIDER`, `SKELETON`, `CREEPER`, `ZOMBIFIED_PIGLIN`, `BLAZE`, and `IRON_GOLEM` Spawners.
   - **Page 2 (`10–15`):** All 6 Amethyst Tools (`DRILL`, `AXE`, `SELLAXE`, `SHOVEL`, `BUCKET`, `BOOSTER`) with live 24-hour timers.
 - **Confirmation Menu (`27 slots`):** `remove 64 / 10 / 1` (`9–11`), item preview (`13`), `add 1 / 10 / max` (`15–17`), Cancel (`21`), Confirm (`23`) — stays open after buying so you can rapidly stock up on Totems and supplies.
+
+---
+
+## 🛠️ 5-Minute Admin Quick-Setup & LuckPerms
+
+After dropping `EconomyCore-1.1.3.jar` into `plugins/` and restarting once, stand in-game as OP (`economy.admin`) and run:
+
+```text
+# 1. Core server locations
+/setspawn
+/setafk
+/setafkarena
+
+# 2. Selection wand for cuboids & portals (Left-click Pos1, Right-click Pos2)
+/economycore wand
+/portal create afk_portal afk
+/setrtpzone create spawn_rtp
+/setnohome create spawn_nohome
+
+# 3. Spawn rotating Billford trader NPC & create physical chest shops
+/economycore spawnnpc billford
+/shopchest create
+
+# 4. Verify Scoreboard & Tablist live for yourself or any player
+/economycore debugscoreboard
+```
+
+### Recommended LuckPerms Rank Setup
+
+```text
+# Give default players 2 homes (enabled by default in plugin.yml)
+lp group default permission set economy.home.slot.2 true
+
+# Example VIP rank perks
+lp group vip permission set economy.command.nightvision true
+lp group vip permission set economy.command.phantom true
+lp group vip permission set economy.command.tpauto true
+lp group vip permission set economy.home.slot.5 true
+
+# Example MVP / Media rank perks
+lp group mvp permission set economy.command.findplayer true
+lp group mvp permission set economy.rtp.bypass true
+lp group mvp permission set economy.home.slot.10 true
+lp group mvp permission set economy.teleport.instant true
+
+# Staff / Admin
+lp group admin permission set economy.admin true
+lp group admin permission set economy.combat.bypass true
+```
+
+---
+
+## ⚙️ Configuration Files Reference (All 21 Files)
+
+All configuration files **auto-migrate** on startup whenever new default keys are added in updates — no manual YAML merging needed!
+
+| File | Purpose |
+| :--- | :--- |
+| `config.yml` | Language defaults, starting balance/shards, AFK/Keyall, Combat Manager, PvP multipliers, Dynamic Pricing, Tablist, Lunar Client, Amethyst Tools, and all **62 command toggles/aliases/permissions** |
+| `database.yml` | Storage selector (`SQLITE`, `MARIADB`, `MYSQL`, `MONGODB`) + optional **Redis Pub/Sub** |
+| `scoreboard.yml` | Sidebar toggle, animated gradient title frames, update ticks, line template, `{team}` & `{shard_booster}` dynamic rows |
+| `shop.yml` | 27/54-slot shop categories, prices, slots, Shard Shop Spawners & Amethyst Tools |
+| `worth.yml` | Base sell worth entries (`251` pre-balanced items, potions, books, shulker calculation) |
+| `auction.yml` | `/ah` listing limit, tax percent, listing fee, min/max price, expiration hours |
+| `orders.yml` | `/orders` default active order limit and expiration hours |
+| `billford.yml` | Rotating trader interval, required items, item rewards, and console `COMMANDS` rewards |
+| `rtp.yml` | Per-world min/max RTP radius, warmup, cooldowns, max attempts, and denied worlds |
+| `sounds.yml` | Namespaced sound keys (`sound\|volume\|pitch`) for every GUI, command, teleport, shop & amethyst action |
+| `menus.yml` | Small-caps menu styling and layout settings |
+| `death-messages.yml` | Customizable PvP and environmental death messages |
+| `plugin.yml` | Plugin metadata, Folia flag, auto-loaded MariaDB/MySQL JDBC libraries, permissions |
+| `languages/{en,fa,ru,zh,es,de,tr,ar}.yml` | **8 complete locale files** selectable per-player via `/language` |
+
+<details>
+<summary><strong>📄 Example Config Snippets (MariaDB + Redis, Billford, Auction, Orders, RTP)</strong></summary>
+
+#### `database.yml` — Production MariaDB + Redis Cross-Server Sync
+```yaml
+DATABASE: "MARIADB"
+
+MARIADB:
+  HOST: "127.0.0.1"
+  PORT: 3306
+  DATABASE: "economycore"
+  USERNAME: "economy"
+  PASSWORD: "change-me"
+  SSL: false
+  POOL-SIZE: 10
+
+REDIS:
+  ENABLED: true
+  HOST: "127.0.0.1"
+  PORT: 6379
+  PASSWORD: ""
+  CHANNEL: "economycore:sync"
+```
+
+#### `billford.yml` — Item + Console Command Rewards
+```yaml
+ACTIVE-INDEX: 0
+INTERVAL-DAYS: 3
+TRADES:
+  "1":
+    REQUIRED:
+      - "DIAMOND:16"
+      - "GOLD_INGOT:32"
+    REWARD:
+      MATERIAL: "NETHERITE_INGOT"
+      AMOUNT: 2
+      GIVE-ITEM: true
+      NAME: "&#6BF18Dʙɪʟʟꜰᴏʀᴅ ʀᴇᴡᴀʀᴅ"
+      LORE:
+        - "&7Traded with Billford!"
+      COMMANDS:
+        - "eco give %player% 5000"
+```
+
+#### `auction.yml` & `orders.yml`
+```yaml
+# auction.yml
+AUCTION:
+  DEFAULT-LISTING-LIMIT: 5
+  TAX-PERCENT: 5.0
+  LISTING-FEE: 0.0
+  MIN-PRICE: 1.0
+  MAX-PRICE: 100000000000.0
+  DURATION-HOURS: 48
+
+# orders.yml
+ORDERS:
+  DEFAULT-LIMIT: 5
+  DURATION-HOURS: 72
+```
+
+#### `rtp.yml`
+```yaml
+PLAYERS-IN-RTP: 3
+MAX-ATTEMPTS: 16
+WARMUP-SECONDS: 3
+DEFAULT-COOLDOWN: 60
+WORLDS:
+  WORLD:
+    MIN-RADIUS: 500
+    MAX-RADIUS: 5000
+    COOLDOWN: 60
+  WORLD_NETHER:
+    MIN-RADIUS: 250
+    MAX-RADIUS: 2500
+    COOLDOWN: 90
+  WORLD_THE_END:
+    MIN-RADIUS: 500
+    MAX-RADIUS: 4000
+    COOLDOWN: 120
+```
+
+</details>
 
 ---
 
@@ -249,7 +461,7 @@ Every command can be toggled on/off, given custom aliases, or reassigned a LuckP
 
 | Command | Aliases | Description |
 | :--- | :--- | :--- |
-| `/economycore <subcommand>` | `ec`, `donutcore` | `reload`, `wand`, `amethyst`, `givespawner`, `setworth`, `nextbillford`, `keyall`, `clearlag`, `wipe`, `transactions`, `kds`, `crystalDamage`, `anchorDamage`, `saveProfiles`, `saveTeams`, `setSpawnLocation`, `setAfkLocation`, `spawnnpc billford` |
+| `/economycore <subcommand>` | `ec`, `donutcore` | `reload`, `debugscoreboard`, `wand`, `amethyst`, `givespawner`, `setworth`, `nextbillford`, `keyall`, `clearlag`, `wipe`, `transactions`, `kds`, `eco`, `crystalDamage`, `anchorDamage`, `saveProfiles`, `saveTeams`, `setSpawnLocation`, `setAfkLocation`, `spawnnpc billford` |
 | `/economy` | `eco`, `balmanager`, `moneymanager` | Give, take, set, or inspect player balances |
 | `/shardmanager` | — | Manage player shards & multipliers |
 | `/profilemanager` | `pm` | View & manage player profiles (`view <player>` GUI) |
@@ -298,6 +510,21 @@ Every command can be toggled on/off, given custom aliases, or reassigned a LuckP
 
 ---
 
+## 🔌 Soft Dependencies & Integrations
+
+All integrations are **optional** (`softdepend`) — EconomyCore starts cleanly with zero extra plugins installed:
+
+| Plugin | What It Unlocks |
+| :--- | :--- |
+| **Vault** | Registers EconomyCore as the server's primary economy provider for every Vault-compatible plugin |
+| **LuckPerms** | Rank prefixes/suffixes in chat & tablist, weight-based tablist sorting, and rank-gated commands |
+| **PlaceholderAPI** | Registers the full `%economy_*%` expansion for external holograms, menus & chat plugins |
+| **PacketEvents** | Live packet Worth lore (with Shulker Box contents), non-bobbing Amethyst tool timers & **Folia sidebar Scoreboard** |
+| **Lunar Client (`Apollo`)** | Optional reflection-based Team View markers & Rich Presence (`EconomySMP`) |
+| **SmartSpawner / FancyNPCs** | Optional soft integration hooks when present |
+
+---
+
 ## 🗄️ Database & Cross-Server Sync
 
 Configure your storage backend in `database.yml`:
@@ -322,7 +549,7 @@ src/main/java/com/economycore/
 │   └── CommandRegistry.java        # Dynamic CommandMap registration, aliases & tab-complete
 ├── compat/                         # Universal cross-version & Folia compatibility layer
 │   ├── ColorUtil.java              # Hex (&#RRGGBB), gradients, MiniMessage subset & small-caps
-│   ├── CompatUtil.java             # Material, enchantment, particle, InventoryView & shulker resolvers
+│   ├── CompatUtil.java             # Material, enchant, particle, InventoryView, Adventure & legacy split
 │   ├── NumberFormatUtil.java       # Short/comma formatting, k/m/b parsing, durations & bars
 │   └── TaskScheduler.java          # Unified CraftBukkit/Spigot/Paper/Folia scheduler
 ├── config/
@@ -340,7 +567,7 @@ src/main/java/com/economycore/
 ├── manager/                        # 22 cohesive feature managers (Economy, Sell, Shop, AH, Orders...)
 ├── gui/                            # 8 holder-based, click-safe GUI classes (zero title matching)
 ├── listener/                       # 6 event listeners (Lifecycle, PvP, Amethyst, ShopChest, World, Chat)
-└── hook/                           # 6 soft-dep hooks (Vault, PAPI, LuckPerms, PacketEvents, Lunar)
+└── hook/                           # 7 soft-dep hooks (Vault, PAPI, LP, PacketEvents Worth & Scoreboard, Lunar)
 ```
 
 </details>
@@ -355,7 +582,7 @@ src/main/java/com/economycore/
 - **Recommended Soft Dependencies:** `Vault`, `LuckPerms`, `PlaceholderAPI`, `PacketEvents`
 
 ### Quick Install
-1. Download `EconomyCore-1.1.2.jar` from the **[Latest Release](https://github.com/ParhamAl/EconomyCore/releases/latest)**.
+1. Download `EconomyCore-1.1.3.jar` from the **[Latest Release](https://github.com/ParhamAl/EconomyCore/releases/latest)**.
 2. Drop it into your server's `plugins/` folder.
 3. Start the server once to auto-generate all **21 configuration & language files**.
 4. Configure `database.yml`, `config.yml`, `shop.yml`, `worth.yml`, and `scoreboard.yml`.
@@ -367,7 +594,7 @@ git clone https://github.com/ParhamAl/EconomyCore.git
 cd EconomyCore
 mvn clean test package
 ```
-Output JAR: `target/EconomyCore-1.1.2.jar`
+Output JAR: `target/EconomyCore-1.1.3.jar`
 
 ### Release Audit Summary
 - **69 Java source files** compiled cleanly with Java 17
@@ -375,6 +602,52 @@ Output JAR: `target/EconomyCore-1.1.2.jar`
 - **35/35 JUnit 5 tests passing** (`0 Failures, 0 Errors, 0 Skipped`)
 - **Live wire-protocol smoke test:** all 5 Scoreboard & Tablist packets verified on Paper 1.20.4
 - **Live 100-fake-player Paper 1.20.4 stress test:** stable **20.0 TPS**, **0 errors**
+
+---
+
+## ❓ FAQ & Troubleshooting
+
+<details>
+<summary><strong>Scoreboard isn't showing on Folia 1.20–26.x — how do I enable it?</strong></summary>
+
+Folia disables direct Bukkit scoreboard mutations across regions. Install **PacketEvents** alongside EconomyCore, restart, and EconomyCore automatically activates its native `PacketEventsScoreboardBackend` with hidden red numbers (`ScoreFormat.blankScore()`). Run `/economycore debugscoreboard` to confirm!
+
+</details>
+
+<details>
+<summary><strong>Why do new players start with $0 and 0 Shards?</strong></summary>
+
+By design, EconomyCore prevents free-currency exploits (`STARTING-BALANCE: 0.0`, `STARTING-SHARDS: 0` in `config.yml`). You can change those values anytime if your server wants a starter bonus.
+
+</details>
+
+<details>
+<summary><strong>Do I need ViaVersion or a custom Resource Pack?</strong></summary>
+
+No. EconomyCore uses pure cross-version reflection (`CompatUtil`), namespaced sounds, and standard Unicode without requiring any Resource Pack or ViaVersion to run on `1.16.5 – 1.21.11+ / 26.x`.
+
+</details>
+
+<details>
+<summary><strong>Can I disable or rename commands to avoid conflicts with other plugins?</strong></summary>
+
+Yes! Every one of the **62 commands** has its own `ENABLED`, `ALIASES`, and `PERMISSION` entry under `COMMANDS:` in `config.yml`. Set `ENABLED: false` to disable a command completely.
+
+</details>
+
+<details>
+<summary><strong>How do I switch from SQLite to MariaDB?</strong></summary>
+
+Stop the server, create an empty MariaDB database, set `DATABASE: "MARIADB"` and your credentials in `database.yml`, then start the server. EconomyCore auto-loads the native MariaDB JDBC driver (`3.3.3`) via `plugin.yml` and builds all tables automatically.
+
+</details>
+
+<details>
+<summary><strong>What does the GNU AGPL-3.0 license mean for my server?</strong></summary>
+
+You are free to use, modify, and run EconomyCore on any Minecraft server (including commercial servers) for free! If you distribute modified versions of EconomyCore or run modified source as a networked service, you must share your source changes under the same **AGPL-3.0** license. See [LICENSE](LICENSE) for full terms.
+
+</details>
 
 ---
 
